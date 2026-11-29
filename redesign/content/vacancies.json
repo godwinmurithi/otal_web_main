@@ -1,0 +1,4 @@
+{
+ "_doc": "Approved vacancies only (spec 01 P07, 02 Careers). Fields: slug, title, department, location, employment_type (FULL_TIME|PART_TIME|CONTRACTOR|INTERN|TEMPORARY), posted (YYYY-MM-DD), deadline (YYYY-MM-DD), summary, responsibilities[], qualifications[], instructions, approved_by. Roles past their deadline are built as closed pages (noindex, no application form). An empty list shows the honest no-vacancies state.",
+ "vacancies": []
+}

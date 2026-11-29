@@ -18,7 +18,7 @@ def build():
     technology.research(); technology.technology()
     insights.insights()
     company.profiles(); company.responsibility(); company.company()
-    careers.internships(); careers.careers()
+    careers.internships(); careers.careers(); careers.vacancy_pages()
     partners.partners(); academy.academy(); contact.contact(); trust.trust(); blog.blog()
     system.proposal(); system.notfound(); system.directory()
     release.write()

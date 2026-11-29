@@ -1,0 +1,4 @@
+{"vacancies":[
+ {"slug":"test-open-role","title":"Test open role","department":"Engineering","location":"Nairobi","employment_type":"FULL_TIME","posted":"2026-11-01","deadline":"2099-12-31","summary":"Fixture: an open role.","responsibilities":["Do things"],"qualifications":["Know things"],"instructions":"Apply below.","approved_by":"fixture"},
+ {"slug":"test-closed-role","title":"Test closed role","department":"Engineering","location":"Nairobi","employment_type":"CONTRACTOR","posted":"2026-01-01","deadline":"2026-02-01","summary":"Fixture: a closed role.","responsibilities":["Did things"],"qualifications":["Knew things"],"instructions":"Closed.","approved_by":"fixture"}
+]}

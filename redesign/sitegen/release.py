@@ -23,7 +23,7 @@ LEGACY = {"index01.html":"index.html","service-details.html":"solutions.html","s
           "blog/young-blonde-woman-looking-around-on-terrace/":"blog/",
           # WordPress events calendar -> Insights events (past events need migrating, see implementation-status W3 P06)
           "blog/events/":"insights.html#events","blog/events/month/":"insights.html#events","blog/events/today/":"insights.html#events","blog/events/list/":"insights.html#events",
-          "blog/event/autocad-training/":"insights.html#events","blog/event/automating-gis-workflows-in-qgis/":"insights.html#events","blog/event/editing-tin-surfaces-with-boundaries-breakline/":"insights.html#events"}
+          "blog/event/autocad-training/":"insights.html#autocad-training","blog/event/automating-gis-workflows-in-qgis/":"insights.html#automating-gis-workflows-in-qgis","blog/event/editing-tin-surfaces-with-boundaries-breakline/":"insights.html#editing-tin-surfaces-with-boundaries-breakline"}
 WP_PREFIX_REDIRECTS = {"blog/category/":"blog/","blog/tag/":"blog/","blog/author/":"blog/","blog/events/":"insights.html#events","blog/event/":"insights.html#events"}
 for _c in ["business","gis-and-mapping","gis-and-mapping/page/2","gis-and-surveying-industry-insights-orion-terrametrics","gis-and-surveying-industry-insights-orion-terrametrics/page/2","land-surveying","learning-hub-gis-resources","remote-sensing","sustainable-development","technology"]:
     LEGACY[f"blog/category/{_c}/"] = "blog/"
