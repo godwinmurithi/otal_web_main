@@ -1,6 +1,6 @@
 {
- "when": "2026-11-29T17:48:20.241Z",
- "origin": "http://127.0.0.1:37707",
+ "when": "2026-11-29T18:09:04.588Z",
+ "origin": "http://127.0.0.1:42953",
  "base": "/company/",
  "viewports": [
   [
@@ -26,7 +26,12 @@
    "desc": "Orion TerraMetrics combines geospatial engineering, Earth observation, artificial intelligence and enterprise technology for governments, enterprises and development institutions.",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 1618381,
+   "bytes": 1618898,
+   "initial": {
+    "total": 1069282,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -34,10 +39,15 @@
    "page": "solutions.html",
    "overflow": 0,
    "title": "Solutions | Orion TerraMetrics",
-   "desc": "Survey, location analytics, Earth observation, digital operations, enterprise data platforms and advisory from Orion TerraMetrics.",
+   "desc": "Surveying, GIS and spatial analytics, remote sensing, geospatial digital transformation, spatial data infrastructure and consulting from Orion TerraMetrics.",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 769745,
+   "bytes": 770325,
+   "initial": {
+    "total": 770325,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -48,7 +58,12 @@
    "desc": "Every investment, permit and design starts with the ground truth. Our surveyors and drone pilots measure it to the centimetre, so engineers, lawyers and bo",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 590665,
+   "bytes": 502820,
+   "initial": {
+    "total": 490846,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -59,7 +74,12 @@
    "desc": "Where should the next branch, clinic or pipeline go? Who is affected, what is changing, what should happen next? We turn location data into clear, defensib",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 683101,
+   "bytes": 594645,
+   "initial": {
+    "total": 594645,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -70,7 +90,12 @@
    "desc": "Satellites, drones and airborne LiDAR let you see any place, at any scale, over time. We turn that imagery into early warnings, verified facts and monitori",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 1073242,
+   "bytes": 984720,
+   "initial": {
+    "total": 984720,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -81,7 +106,12 @@
    "desc": "Paper forms and scattered spreadsheets hide what is really happening. We put field teams, assets and reporting onto one live platform, so leaders see today",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 856301,
+   "bytes": 767759,
+   "initial": {
+    "total": 767759,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -92,7 +122,12 @@
    "desc": "When every department keeps its own version of the map, decisions conflict. We build the platforms, registries and governance that give an entire organisat",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 696921,
+   "bytes": 608383,
+   "initial": {
+    "total": 608383,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -103,7 +138,12 @@
    "desc": "Before the first survey or system, leaders need a clear plan. We help you find where location intelligence creates the most value, design the programme, bu",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 682484,
+   "bytes": 604344,
+   "initial": {
+    "total": 604344,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -114,7 +154,12 @@
    "desc": "Location intelligence for every sector: government, banking, insurance, retail, real estate, telecoms, mining, logistics, utilities, health, agriculture, environment and more.",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 704242,
+   "bytes": 704759,
+   "initial": {
+    "total": 704759,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -125,7 +170,12 @@
    "desc": "Ministries, counties and agencies use our surveys, registries and platforms to plan, administer land and serve citizens with data they can defend.",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 846622,
+   "bytes": 847139,
+   "initial": {
+    "total": 847139,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -136,7 +186,12 @@
    "desc": "Engineers and contractors rely on our survey control, LiDAR and asset data from feasibility to handover.",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 609144,
+   "bytes": 609661,
+   "initial": {
+    "total": 609661,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -147,7 +202,12 @@
    "desc": "Water, power and gas operators use our asset registries, network models and inspection data to cut losses, plan maintenance and justify capital spend.",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 680982,
+   "bytes": 681499,
+   "initial": {
+    "total": 681499,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -158,7 +218,12 @@
    "desc": "Health departments, faith-based networks and private providers use OrionGIS and our field teams to map facilities, report routinely and see where services ",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 595705,
+   "bytes": 596222,
+   "initial": {
+    "total": 596222,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -169,7 +234,12 @@
    "desc": "Development partners and NGOs use our field data collection, spatial targeting and live dashboards to put resources where need is greatest and prove the re",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 561721,
+   "bytes": 562238,
+   "initial": {
+    "total": 562238,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -180,7 +250,12 @@
    "desc": "Conservation bodies, researchers and planners use our Earth observation and analysis to track change, quantify climate risk and report against commitments.",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 1017175,
+   "bytes": 1017692,
+   "initial": {
+    "total": 1017692,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -191,7 +266,12 @@
    "desc": "Universities, research groups and education authorities use OrionGIS, the Global Data Index and the Orion Academy for teaching, research and planning where",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 873773,
+   "bytes": 874290,
+   "initial": {
+    "total": 874290,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -202,7 +282,12 @@
    "desc": "Banks, microfinance institutions and fintechs use location intelligence to grow their networks where customers are, price risk on real ground conditions an",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 718272,
+   "bytes": 718789,
+   "initial": {
+    "total": 718789,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -213,7 +298,12 @@
    "desc": "Insurers and reinsurers use our Earth observation and spatial analysis to understand exposure, design index products and verify claims without sending a te",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 603821,
+   "bytes": 588312,
+   "initial": {
+    "total": 588312,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -224,7 +314,12 @@
    "desc": "Retailers, FMCG companies and distributors use location intelligence to choose sites, size catchments, balance sales territories and reach every outlet in ",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 836445,
+   "bytes": 836962,
+   "initial": {
+    "total": 836962,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -235,7 +330,12 @@
    "desc": "Developers, investors and property managers use our surveys and spatial analysis to buy the right land, plan what it can carry and manage portfolios with c",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 537144,
+   "bytes": 537661,
+   "initial": {
+    "total": 537661,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -246,7 +346,12 @@
    "desc": "Mobile operators, tower companies and fibre builders use our surveys and analysis to site infrastructure, plan routes and keep network asset records accura",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 623450,
+   "bytes": 623967,
+   "initial": {
+    "total": 623967,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -257,7 +362,12 @@
    "desc": "Mining, quarrying and oil and gas operators use our UAV LiDAR, volumetrics and Earth observation to measure production, manage concessions and meet environ",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 488147,
+   "bytes": 488664,
+   "initial": {
+    "total": 488664,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -268,7 +378,12 @@
    "desc": "Transport authorities, logistics firms and fleet operators use location intelligence to place depots, plan routes and deliver to places that have no formal",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 610025,
+   "bytes": 610542,
+   "initial": {
+    "total": 610542,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -279,7 +394,12 @@
    "desc": "Agribusinesses, processors and programmes use satellite and drone analysis, farm mapping and field forms to manage land at plot or landscape scale and prov",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 717370,
+   "bytes": 717887,
+   "initial": {
+    "total": 717887,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -290,7 +410,12 @@
    "desc": "Institutions Orion TerraMetrics works with: county governments, national agencies, health networks, universities and enterprises.",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 539208,
+   "bytes": 539725,
+   "initial": {
+    "total": 539725,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -301,7 +426,12 @@
    "desc": "Projects delivered by Orion TerraMetrics: surveys, LiDAR, location analytics, Earth observation, digital operations and data platforms.",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 792136,
+   "bytes": 792653,
+   "initial": {
+    "total": 688107,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -312,7 +442,12 @@
    "desc": "The 41 hospitals and health centres of a faith-based health network report monthly outpatient and inpatient data on OrionGIS mobile forms. Live dashboards ",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 596565,
+   "bytes": 597082,
+   "initial": {
+    "total": 597082,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -323,7 +458,12 @@
    "desc": "A school registry plus monthly and termly routine reporting for a faith-based education department, collected by field staff on OrionGIS forms and summaris",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 832614,
+   "bytes": 833131,
+   "initial": {
+    "total": 833131,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -334,7 +474,12 @@
    "desc": "Full-area LiDAR and photogrammetric mapping for a 199.98-acre industrial park, delivering DEMs, DSMs, and orthomosaics with RTK/GCP ground control to suppo",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 594500,
+   "bytes": 595017,
+   "initial": {
+    "total": 595017,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -345,7 +490,12 @@
    "desc": "Directed a detailed 12-acre campus tree inventory and topographic survey for a design firm: spatial datasets for environmental management and campus develo",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 966664,
+   "bytes": 967181,
+   "initial": {
+    "total": 967181,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -356,7 +506,12 @@
    "desc": "Construction setting-out and building surveys for residential developments, providing precise control for foundation works, structural alignment, and finis",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 657590,
+   "bytes": 658107,
+   "initial": {
+    "total": 658107,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -367,7 +522,12 @@
    "desc": "UAV-based LiDAR and thermal imaging of a 4km high-voltage transmission corridor, identifying heat stress, insulator defects, conductor sagging, and encroac",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 600796,
+   "bytes": 601313,
+   "initial": {
+    "total": 601313,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -378,7 +538,12 @@
    "desc": "Precision UAV LiDAR surveys with ground control for accurate bulk material stockpile volume computation, supporting production tracking and inventory manag",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 593980,
+   "bytes": 594497,
+   "initial": {
+    "total": 594497,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -389,7 +554,12 @@
    "desc": "Comprehensive surveys for a 7km industrial road project: OGL topographic surveys, geometric design support, setting-out, excavation control, and finished l",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 574385,
+   "bytes": 574902,
+   "initial": {
+    "total": 574902,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -400,7 +570,12 @@
    "desc": "Complete asset inventory and topographic survey of a major urban road corridor for infrastructure planning and capital works programming.",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 850548,
+   "bytes": 851065,
+   "initial": {
+    "total": 851065,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -411,7 +586,12 @@
    "desc": "High-resolution UAV mapping for land registration and title adjudication in peri-urban Kenya, enabling systematic land tenure documentation at scale.",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 730725,
+   "bytes": 731242,
+   "initial": {
+    "total": 731242,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -422,7 +602,12 @@
    "desc": "Spatial analysis and resettlement planning support for a metropolitan services improvement programme, covering thousands of affected households.",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 839289,
+   "bytes": 839806,
+   "initial": {
+    "total": 839806,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -433,7 +618,12 @@
    "desc": "Comprehensive hydrogeological survey for an international NGO, guiding rural water access infrastructure, supporting underserved communities across Kenya's",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 875621,
+   "bytes": 876138,
+   "initial": {
+    "total": 876138,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -444,7 +634,12 @@
    "desc": "Full GIS-based asset inventory and network digitization for a major water utility, enabling proactive maintenance and dramatically reducing non-revenue wat",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 594670,
+   "bytes": 595187,
+   "initial": {
+    "total": 595187,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -455,7 +650,12 @@
    "desc": "Full GIS asset registry and utility network model for a national water development agency, mapping 5 dams (113.1M m³ capacity), 12 treatment plants, and 1,",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 889008,
+   "bytes": 889525,
+   "initial": {
+    "total": 889525,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -466,7 +666,12 @@
    "desc": "Real-time Business Intelligence Platform for a county government health department: baseline survey and geo-mapping of 178 health facilities across 5 PCNs,",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 616115,
+   "bytes": 616632,
+   "initial": {
+    "total": 616632,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -477,7 +682,12 @@
    "desc": "Geospatial digital transformation for an NGO health network: 42 facilities geo-mapped and integrated into OrionGIS for streamlined routine reporting, real-",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 447946,
+   "bytes": 448463,
+   "initial": {
+    "total": 448463,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -488,7 +698,12 @@
    "desc": "Nationwide GIS platform integrating IoT sensors, real-time traffic, utilities, and environmental data for smart city management and government decision-mak",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 698895,
+   "bytes": 699412,
+   "initial": {
+    "total": 699412,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -499,7 +714,12 @@
    "desc": "Real-time GIS system tracking disease outbreaks across national borders, integrating health, mobility, and climate data for early warning and response.",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 561130,
+   "bytes": 561647,
+   "initial": {
+    "total": 561647,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -510,7 +730,12 @@
    "desc": "Built a full county-level SDI with geoportal, asset registers, and executive dashboards for land, water, and public health management, serving county gover",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 703299,
+   "bytes": 703816,
+   "initial": {
+    "total": 703816,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -521,7 +746,12 @@
    "desc": "Secure, spatially-indexed land ownership platform providing transparent parcel records, title history, and boundary data for millions of registered parcels",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 626961,
+   "bytes": 627478,
+   "initial": {
+    "total": 627478,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -532,7 +762,12 @@
    "desc": "Multi-temporal satellite and UAV analysis of large-scale wheat and maize zones, generating NDVI, NDRE, and soil moisture indices for precision agronomic in",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 516606,
+   "bytes": 517123,
+   "initial": {
+    "total": 517123,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -543,7 +778,12 @@
    "desc": "Multi-decade land cover change detection and urban growth modelling for a fast-growing metropolitan region, informing city-wide planning and infrastructure",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 578014,
+   "bytes": 578531,
+   "initial": {
+    "total": 578531,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -554,7 +794,12 @@
    "desc": "Airborne LiDAR data acquisition and processing delivering bare-earth DTMs and high-density point clouds for geological assessment and pipeline route planni",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 564111,
+   "bytes": 564628,
+   "initial": {
+    "total": 564628,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -565,7 +810,12 @@
    "desc": "Research and innovation at Orion TerraMetrics: GeoAI, automated cartography and open data at scale.",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 750364,
+   "bytes": 750881,
+   "initial": {
+    "total": 750881,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -576,7 +826,12 @@
    "desc": "OrionGIS is an AI-powered geospatial workspace: ask questions in plain words, get finished maps and analysis, collect from the field and run live dashboards.",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 1514896,
+   "bytes": 1515413,
+   "initial": {
+    "total": 1504771,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -587,7 +842,12 @@
    "desc": "News, articles, research and events from Orion TerraMetrics.",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 956913,
+   "bytes": 960588,
+   "initial": {
+    "total": 960588,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -598,7 +858,12 @@
    "desc": "Company and product announcements, media enquiries and brand assets from Orion TerraMetrics.",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 179623,
+   "bytes": 180140,
+   "initial": {
+    "total": 180140,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -609,7 +874,12 @@
    "desc": "Godwin Murithi, Chief Executive Officer of Orion TerraMetrics Africa Limited.",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 192972,
+   "bytes": 193489,
+   "initial": {
+    "total": 193489,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -620,7 +890,12 @@
    "desc": "Open data, skills and public-interest work at Orion TerraMetrics.",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 253757,
+   "bytes": 254274,
+   "initial": {
+    "total": 254274,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -631,7 +906,12 @@
    "desc": "About Orion TerraMetrics Africa Limited: an AI-native location intelligence company in Nairobi. Our story, mission, values and leadership.",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 511890,
+   "bytes": 512407,
+   "initial": {
+    "total": 512407,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -642,7 +922,12 @@
    "desc": "The leadership team of Orion TerraMetrics Africa Limited.",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 616724,
+   "bytes": 617241,
+   "initial": {
+    "total": 617241,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -653,7 +938,12 @@
    "desc": "Internships and industrial attachments at Orion TerraMetrics for geomatics, GIS, surveying and computer science students.",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 439077,
+   "bytes": 439594,
+   "initial": {
+    "total": 439594,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -664,7 +954,12 @@
    "desc": "Careers at Orion TerraMetrics: geospatial engineering, software, AI, business development, internships and attachments.",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 192138,
+   "bytes": 192787,
+   "initial": {
+    "total": 192787,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -675,7 +970,12 @@
    "desc": "Technology, delivery, institutional and development partnerships with Orion TerraMetrics.",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 408339,
+   "bytes": 408856,
+   "initial": {
+    "total": 408856,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -686,7 +986,12 @@
    "desc": "Professional geospatial training from Orion TerraMetrics: GIS, remote sensing, surveying and corporate training.",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 645692,
+   "bytes": 646209,
+   "initial": {
+    "total": 646209,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -697,7 +1002,12 @@
    "desc": "A free beginner GIS course in QGIS from the Orion Academy.",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 640864,
+   "bytes": 641381,
+   "initial": {
+    "total": 641381,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -708,7 +1018,12 @@
    "desc": "Enrol in the Orion Academy course Introduction to GIS Using QGIS.",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 181083,
+   "bytes": 181600,
+   "initial": {
+    "total": 181600,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -719,7 +1034,12 @@
    "desc": "Contact Orion TerraMetrics: discuss a project, request a proposal, book a consultation, partnerships and media.",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 491567,
+   "bytes": 492084,
+   "initial": {
+    "total": 492084,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -730,7 +1050,12 @@
    "desc": "Security, privacy, ethics and the policies that govern Orion TerraMetrics.",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 179700,
+   "bytes": 180217,
+   "initial": {
+    "total": 180217,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -741,7 +1066,12 @@
    "desc": "How Orion TerraMetrics collects, uses and protects personal data under the Kenya Data Protection Act, 2019.",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 179608,
+   "bytes": 180125,
+   "initial": {
+    "total": 180125,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -752,7 +1082,12 @@
    "desc": "How the Orion TerraMetrics website uses cookies and analytics.",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 178759,
+   "bytes": 179276,
+   "initial": {
+    "total": 179276,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -763,7 +1098,12 @@
    "desc": "Terms for using the Orion TerraMetrics website.",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 178851,
+   "bytes": 179368,
+   "initial": {
+    "total": 179368,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -774,7 +1114,12 @@
    "desc": "Our commitment to an accessible website, targeting WCAG 2.2 AA.",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 178883,
+   "bytes": 179400,
+   "initial": {
+    "total": 179400,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -785,7 +1130,12 @@
    "desc": "How Orion TerraMetrics protects client and project data.",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 178946,
+   "bytes": 179463,
+   "initial": {
+    "total": 179463,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -796,7 +1146,12 @@
    "desc": "The standards Orion TerraMetrics holds itself to.",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 178754,
+   "bytes": 179271,
+   "initial": {
+    "total": 179271,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -807,7 +1162,12 @@
    "desc": "Articles on GIS, surveying, remote sensing and location intelligence from Orion TerraMetrics.",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 1282301,
+   "bytes": 1282818,
+   "initial": {
+    "total": 1282818,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -818,7 +1178,12 @@
    "desc": "You have probably sent a zipped folder to a colleague with four files inside it — a .shp, a .shx, a .dbf, and a .prj — and then received a panicked message",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 442204,
+   "bytes": 443363,
+   "initial": {
+    "total": 290941,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -829,7 +1194,12 @@
    "desc": "Introduction to Drone LiDAR Surveying in Kenya Kenya’s infrastructure development faces a persistent challenge: obtaining accurate terrain data across dive",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 423727,
+   "bytes": 424904,
+   "initial": {
+    "total": 348460,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -840,7 +1210,12 @@
    "desc": "Understanding Desktop GIS Software: Core Functions Desktop GIS software transforms raw geographic data into actionable intelligence, serving as the corners",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 457343,
+   "bytes": 458481,
+   "initial": {
+    "total": 232149,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -851,7 +1226,12 @@
    "desc": "Introduction to Custom GIS Development The geographic information systems market stands at a critical inflection point. While global geospatial analytics r",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 452567,
+   "bytes": 453701,
+   "initial": {
+    "total": 286551,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -862,7 +1242,12 @@
    "desc": "Understanding the Basics of Sectional Property Survey When property owners or developers need to divide a single piece of land into multiple, individually ",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 517419,
+   "bytes": 518553,
+   "initial": {
+    "total": 240745,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -873,7 +1258,12 @@
    "desc": "Introduction: What is Surveying and Why Does It Matter? From the property lines defining your home to the skyscrapers shaping our cities and the roads conn",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 791869,
+   "bytes": 793003,
+   "initial": {
+    "total": 397745,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -884,7 +1274,12 @@
    "desc": "Introduction: Reshaping Geospatial with Cloud Power The world of Geographic Information Systems (GIS) is undergoing a monumental shift. For decades, geospa",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 438820,
+   "bytes": 439980,
+   "initial": {
+    "total": 230504,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -895,7 +1290,12 @@
    "desc": "In a world driven by data, location has become the universal key to unlocking deeper insights. From optimizing supply chains to mitigating climate change, ",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 439893,
+   "bytes": 441072,
+   "initial": {
+    "total": 231596,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -906,7 +1306,12 @@
    "desc": "Introduction: The Evolving Geospatial Landscape Geographic Information Systems (GIS) have moved far beyond the static, two-dimensional maps of the past. On",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 424695,
+   "bytes": 425869,
+   "initial": {
+    "total": 216393,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -917,7 +1322,12 @@
    "desc": "Introduction: Navigating the Modern GIS Landscape In a world increasingly driven by data, location is the unifying thread that connects disparate informati",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 440499,
+   "bytes": 441671,
+   "initial": {
+    "total": 232195,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -928,7 +1338,12 @@
    "desc": "Introduction: The Geospatial Revolution and Your Career In an age where your smartphone knows the fastest route to a new restaurant and global supply chain",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 452367,
+   "bytes": 453574,
+   "initial": {
+    "total": 244098,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -939,7 +1354,12 @@
    "desc": "Geographic Information Systems (GIS) : The Invisible Force Behind Your Connected World From the moment you check the traffic on your morning commute to the",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 475747,
+   "bytes": 476975,
+   "initial": {
+    "total": 267499,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -950,7 +1370,12 @@
    "desc": "Unveiling the Power of Geographic Information Systems (GIS) In a world increasingly driven by data, understanding the “where” is just as critical as the “w",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 475187,
+   "bytes": 476418,
+   "initial": {
+    "total": 266942,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -961,7 +1386,12 @@
    "desc": "Ever wondered how your food delivery app knows exactly where you are, or how emergency responders find the fastest route during a crisis? The answer lies i",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 601183,
+   "bytes": 602324,
+   "initial": {
+    "total": 392848,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -972,7 +1402,12 @@
    "desc": "Learn how a profession in geospatial technology offers impactful opportunities to shape the future of sustainability in the region.",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 260036,
+   "bytes": 261235,
+   "initial": {
+    "total": 202681,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -983,7 +1418,12 @@
    "desc": "Learn how spatial data and mapping technologies are creating a blueprint for sustainable growth and conservation across the region.",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 260864,
+   "bytes": 262045,
+   "initial": {
+    "total": 225565,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -994,7 +1434,12 @@
    "desc": "Every page on the Orion TerraMetrics website.",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 187243,
+   "bytes": 187760,
+   "initial": {
+    "total": 187760,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -1005,7 +1450,12 @@
    "desc": "Orion TerraMetrics combines geospatial engineering, Earth observation, artificial intelligence and enterprise technology for governments, enterprises and development institutions.",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 1508145,
+   "bytes": 1508662,
+   "initial": {
+    "total": 815902,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -1013,10 +1463,15 @@
    "page": "solutions.html",
    "overflow": 0,
    "title": "Solutions | Orion TerraMetrics",
-   "desc": "Survey, location analytics, Earth observation, digital operations, enterprise data platforms and advisory from Orion TerraMetrics.",
+   "desc": "Surveying, GIS and spatial analytics, remote sensing, geospatial digital transformation, spatial data infrastructure and consulting from Orion TerraMetrics.",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 481217,
+   "bytes": 481797,
+   "initial": {
+    "total": 457045,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -1027,7 +1482,12 @@
    "desc": "Every investment, permit and design starts with the ground truth. Our surveyors and drone pilots measure it to the centimetre, so engineers, lawyers and bo",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 590665,
+   "bytes": 502820,
+   "initial": {
+    "total": 202076,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -1038,7 +1498,12 @@
    "desc": "Where should the next branch, clinic or pipeline go? Who is affected, what is changing, what should happen next? We turn location data into clear, defensib",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 430981,
+   "bytes": 342525,
+   "initial": {
+    "total": 342525,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -1049,7 +1514,12 @@
    "desc": "Satellites, drones and airborne LiDAR let you see any place, at any scale, over time. We turn that imagery into early warnings, verified facts and monitori",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 557248,
+   "bytes": 468726,
+   "initial": {
+    "total": 456752,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -1060,7 +1530,12 @@
    "desc": "Paper forms and scattered spreadsheets hide what is really happening. We put field teams, assets and reporting onto one live platform, so leaders see today",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 433561,
+   "bytes": 345019,
+   "initial": {
+    "total": 333045,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -1071,7 +1546,12 @@
    "desc": "When every department keeps its own version of the map, decisions conflict. We build the platforms, registries and governance that give an entire organisat",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 465839,
+   "bytes": 377301,
+   "initial": {
+    "total": 377301,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -1082,7 +1562,12 @@
    "desc": "Before the first survey or system, leaders need a clear plan. We help you find where location intelligence creates the most value, design the programme, bu",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 329210,
+   "bytes": 240428,
+   "initial": {
+    "total": 228454,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -1093,7 +1578,12 @@
    "desc": "Location intelligence for every sector: government, banking, insurance, retail, real estate, telecoms, mining, logistics, utilities, health, agriculture, environment and more.",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 582032,
+   "bytes": 582549,
+   "initial": {
+    "total": 463663,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -1104,7 +1594,12 @@
    "desc": "Ministries, counties and agencies use our surveys, registries and platforms to plan, administer land and serve citizens with data they can defend.",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 594502,
+   "bytes": 595019,
+   "initial": {
+    "total": 444961,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -1115,7 +1610,12 @@
    "desc": "Engineers and contractors rely on our survey control, LiDAR and asset data from feasibility to handover.",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 532500,
+   "bytes": 533017,
+   "initial": {
+    "total": 533017,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -1126,7 +1626,12 @@
    "desc": "Water, power and gas operators use our asset registries, network models and inspection data to cut losses, plan maintenance and justify capital spend.",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 568486,
+   "bytes": 569003,
+   "initial": {
+    "total": 454349,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -1137,7 +1642,12 @@
    "desc": "Health departments, faith-based networks and private providers use OrionGIS and our field teams to map facilities, report routinely and see where services ",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 446925,
+   "bytes": 447442,
+   "initial": {
+    "total": 447442,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -1148,7 +1658,12 @@
    "desc": "Development partners and NGOs use our field data collection, spatial targeting and live dashboards to put resources where need is greatest and prove the re",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 445487,
+   "bytes": 446004,
+   "initial": {
+    "total": 446004,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -1159,7 +1674,12 @@
    "desc": "Conservation bodies, researchers and planners use our Earth observation and analysis to track change, quantify climate risk and report against commitments.",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 460769,
+   "bytes": 461286,
+   "initial": {
+    "total": 448508,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -1170,7 +1690,12 @@
    "desc": "Universities, research groups and education authorities use OrionGIS, the Global Data Index and the Orion Academy for teaching, research and planning where",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 412761,
+   "bytes": 413278,
+   "initial": {
+    "total": 413278,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -1181,7 +1706,12 @@
    "desc": "Banks, microfinance institutions and fintechs use location intelligence to grow their networks where customers are, price risk on real ground conditions an",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 354356,
+   "bytes": 354873,
+   "initial": {
+    "total": 354873,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -1192,7 +1722,12 @@
    "desc": "Insurers and reinsurers use our Earth observation and spatial analysis to understand exposure, design index products and verify claims without sending a te",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 370159,
+   "bytes": 370676,
+   "initial": {
+    "total": 370676,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -1203,7 +1738,12 @@
    "desc": "Retailers, FMCG companies and distributors use location intelligence to choose sites, size catchments, balance sales territories and reach every outlet in ",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 398497,
+   "bytes": 399014,
+   "initial": {
+    "total": 399014,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -1214,7 +1754,12 @@
    "desc": "Developers, investors and property managers use our surveys and spatial analysis to buy the right land, plan what it can carry and manage portfolios with c",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 370702,
+   "bytes": 371219,
+   "initial": {
+    "total": 371219,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -1225,7 +1770,12 @@
    "desc": "Mobile operators, tower companies and fibre builders use our surveys and analysis to site infrastructure, plan routes and keep network asset records accura",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 351956,
+   "bytes": 352473,
+   "initial": {
+    "total": 352473,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -1236,7 +1786,12 @@
    "desc": "Mining, quarrying and oil and gas operators use our UAV LiDAR, volumetrics and Earth observation to measure production, manage concessions and meet environ",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 372403,
+   "bytes": 372920,
+   "initial": {
+    "total": 372920,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -1247,7 +1802,12 @@
    "desc": "Transport authorities, logistics firms and fleet operators use location intelligence to place depots, plan routes and deliver to places that have no formal",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 383991,
+   "bytes": 384508,
+   "initial": {
+    "total": 384508,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -1258,7 +1818,12 @@
    "desc": "Agribusinesses, processors and programmes use satellite and drone analysis, farm mapping and field forms to manage land at plot or landscape scale and prov",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 366820,
+   "bytes": 367337,
+   "initial": {
+    "total": 367337,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -1269,7 +1834,12 @@
    "desc": "Institutions Orion TerraMetrics works with: county governments, national agencies, health networks, universities and enterprises.",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 539208,
+   "bytes": 539725,
+   "initial": {
+    "total": 539725,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -1280,7 +1850,12 @@
    "desc": "Projects delivered by Orion TerraMetrics: surveys, LiDAR, location analytics, Earth observation, digital operations and data platforms.",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 718228,
+   "bytes": 718745,
+   "initial": {
+    "total": 345847,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -1291,7 +1866,12 @@
    "desc": "The 41 hospitals and health centres of a faith-based health network report monthly outpatient and inpatient data on OrionGIS mobile forms. Live dashboards ",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 447785,
+   "bytes": 448302,
+   "initial": {
+    "total": 420228,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -1302,7 +1882,12 @@
    "desc": "A school registry plus monthly and termly routine reporting for a faith-based education department, collected by field staff on OrionGIS forms and summaris",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 371602,
+   "bytes": 372119,
+   "initial": {
+    "total": 372119,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -1313,7 +1898,12 @@
    "desc": "Full-area LiDAR and photogrammetric mapping for a 199.98-acre industrial park, delivering DEMs, DSMs, and orthomosaics with RTK/GCP ground control to suppo",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 520592,
+   "bytes": 521109,
+   "initial": {
+    "total": 490657,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -1324,7 +1914,12 @@
    "desc": "Directed a detailed 12-acre campus tree inventory and topographic survey for a design firm: spatial datasets for environmental management and campus develo",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 505652,
+   "bytes": 506169,
+   "initial": {
+    "total": 474001,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -1335,7 +1930,12 @@
    "desc": "Construction setting-out and building surveys for residential developments, providing precise control for foundation works, structural alignment, and finis",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 509900,
+   "bytes": 510417,
+   "initial": {
+    "total": 510417,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -1346,7 +1946,12 @@
    "desc": "UAV-based LiDAR and thermal imaging of a 4km high-voltage transmission corridor, identifying heat stress, insulator defects, conductor sagging, and encroac",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 520744,
+   "bytes": 521261,
+   "initial": {
+    "total": 490809,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -1357,7 +1962,12 @@
    "desc": "Precision UAV LiDAR surveys with ground control for accurate bulk material stockpile volume computation, supporting production tracking and inventory manag",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 520710,
+   "bytes": 521227,
+   "initial": {
+    "total": 490775,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -1368,7 +1978,12 @@
    "desc": "Comprehensive surveys for a 7km industrial road project: OGL topographic surveys, geometric design support, setting-out, excavation control, and finished l",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 510811,
+   "bytes": 511328,
+   "initial": {
+    "total": 511328,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -1379,7 +1994,12 @@
    "desc": "Complete asset inventory and topographic survey of a major urban road corridor for infrastructure planning and capital works programming.",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 511320,
+   "bytes": 511837,
+   "initial": {
+    "total": 479669,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -1390,7 +2010,12 @@
    "desc": "High-resolution UAV mapping for land registration and title adjudication in peri-urban Kenya, enabling systematic land tenure documentation at scale.",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 500865,
+   "bytes": 501382,
+   "initial": {
+    "total": 490740,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -1401,7 +2026,12 @@
    "desc": "Spatial analysis and resettlement planning support for a metropolitan services improvement programme, covering thousands of affected households.",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 486015,
+   "bytes": 486532,
+   "initial": {
+    "total": 458458,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -1412,7 +2042,12 @@
    "desc": "Comprehensive hydrogeological survey for an international NGO, guiding rural water access infrastructure, supporting underserved communities across Kenya's",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 555523,
+   "bytes": 556040,
+   "initial": {
+    "total": 511102,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -1423,7 +2058,12 @@
    "desc": "Full GIS-based asset inventory and network digitization for a major water utility, enabling proactive maintenance and dramatically reducing non-revenue wat",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 494318,
+   "bytes": 494835,
+   "initial": {
+    "total": 494835,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -1434,7 +2074,12 @@
    "desc": "Full GIS asset registry and utility network model for a national water development agency, mapping 5 dams (113.1M m³ capacity), 12 treatment plants, and 1,",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 511206,
+   "bytes": 511723,
+   "initial": {
+    "total": 499579,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -1445,7 +2090,12 @@
    "desc": "Real-time Business Intelligence Platform for a county government health department: baseline survey and geo-mapping of 178 health facilities across 5 PCNs,",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 467335,
+   "bytes": 467852,
+   "initial": {
+    "total": 446492,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -1456,7 +2106,12 @@
    "desc": "Geospatial digital transformation for an NGO health network: 42 facilities geo-mapped and integrated into OrionGIS for streamlined routine reporting, real-",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 353072,
+   "bytes": 353589,
+   "initial": {
+    "total": 353589,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -1467,7 +2122,12 @@
    "desc": "Nationwide GIS platform integrating IoT sensors, real-time traffic, utilities, and environmental data for smart city management and government decision-mak",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 474849,
+   "bytes": 475366,
+   "initial": {
+    "total": 475366,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -1478,7 +2138,12 @@
    "desc": "Real-time GIS system tracking disease outbreaks across national borders, integrating health, mobility, and climate data for early warning and response.",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 438920,
+   "bytes": 439437,
+   "initial": {
+    "total": 418077,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -1489,7 +2154,12 @@
    "desc": "Built a full county-level SDI with geoportal, asset registers, and executive dashboards for land, water, and public health management, serving county gover",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 479253,
+   "bytes": 479770,
+   "initial": {
+    "total": 479770,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -1500,7 +2170,12 @@
    "desc": "Secure, spatially-indexed land ownership platform providing transparent parcel records, title history, and boundary data for millions of registered parcels",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 479271,
+   "bytes": 479788,
+   "initial": {
+    "total": 479788,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -1511,7 +2186,12 @@
    "desc": "Multi-temporal satellite and UAV analysis of large-scale wheat and maize zones, generating NDVI, NDRE, and soil moisture indices for precision agronomic in",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 423964,
+   "bytes": 424481,
+   "initial": {
+    "total": 424481,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -1522,7 +2202,12 @@
    "desc": "Multi-decade land cover change detection and urban growth modelling for a fast-growing metropolitan region, informing city-wide planning and infrastructure",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 512690,
+   "bytes": 513207,
+   "initial": {
+    "total": 502565,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -1533,7 +2218,12 @@
    "desc": "Airborne LiDAR data acquisition and processing delivering bare-earth DTMs and high-density point clouds for geological assessment and pipeline route planni",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 490203,
+   "bytes": 490720,
+   "initial": {
+    "total": 458552,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -1544,7 +2234,12 @@
    "desc": "Research and innovation at Orion TerraMetrics: GeoAI, automated cartography and open data at scale.",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 234370,
+   "bytes": 234887,
+   "initial": {
+    "total": 234887,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -1555,7 +2250,12 @@
    "desc": "OrionGIS is an AI-powered geospatial workspace: ask questions in plain words, get finished maps and analysis, collect from the field and run live dashboards.",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 1150980,
+   "bytes": 1151497,
+   "initial": {
+    "total": 1088703,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -1566,7 +2266,12 @@
    "desc": "News, articles, research and events from Orion TerraMetrics.",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 603639,
+   "bytes": 607314,
+   "initial": {
+    "total": 607314,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -1577,7 +2282,12 @@
    "desc": "Company and product announcements, media enquiries and brand assets from Orion TerraMetrics.",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 179623,
+   "bytes": 180140,
+   "initial": {
+    "total": 180140,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -1588,7 +2298,12 @@
    "desc": "Godwin Murithi, Chief Executive Officer of Orion TerraMetrics Africa Limited.",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 192972,
+   "bytes": 193489,
+   "initial": {
+    "total": 193489,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -1599,7 +2314,12 @@
    "desc": "Open data, skills and public-interest work at Orion TerraMetrics.",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 229417,
+   "bytes": 229934,
+   "initial": {
+    "total": 229934,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -1610,7 +2330,12 @@
    "desc": "About Orion TerraMetrics Africa Limited: an AI-native location intelligence company in Nairobi. Our story, mission, values and leadership.",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 302030,
+   "bytes": 302547,
+   "initial": {
+    "total": 302547,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -1621,7 +2346,12 @@
    "desc": "The leadership team of Orion TerraMetrics Africa Limited.",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 263450,
+   "bytes": 263967,
+   "initial": {
+    "total": 263967,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -1632,7 +2362,12 @@
    "desc": "Internships and industrial attachments at Orion TerraMetrics for geomatics, GIS, surveying and computer science students.",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 229217,
+   "bytes": 229734,
+   "initial": {
+    "total": 229734,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -1643,7 +2378,12 @@
    "desc": "Careers at Orion TerraMetrics: geospatial engineering, software, AI, business development, internships and attachments.",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 192138,
+   "bytes": 192787,
+   "initial": {
+    "total": 192787,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -1654,7 +2394,12 @@
    "desc": "Technology, delivery, institutional and development partnerships with Orion TerraMetrics.",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 209885,
+   "bytes": 210402,
+   "initial": {
+    "total": 210402,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -1665,7 +2410,12 @@
    "desc": "Professional geospatial training from Orion TerraMetrics: GIS, remote sensing, surveying and corporate training.",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 226432,
+   "bytes": 226949,
+   "initial": {
+    "total": 226949,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -1676,7 +2426,12 @@
    "desc": "A free beginner GIS course in QGIS from the Orion Academy.",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 221604,
+   "bytes": 222121,
+   "initial": {
+    "total": 222121,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -1687,7 +2442,12 @@
    "desc": "Enrol in the Orion Academy course Introduction to GIS Using QGIS.",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 181083,
+   "bytes": 181600,
+   "initial": {
+    "total": 181600,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -1698,7 +2458,12 @@
    "desc": "Contact Orion TerraMetrics: discuss a project, request a proposal, book a consultation, partnerships and media.",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 203039,
+   "bytes": 203556,
+   "initial": {
+    "total": 203556,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -1709,7 +2474,12 @@
    "desc": "Security, privacy, ethics and the policies that govern Orion TerraMetrics.",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 179700,
+   "bytes": 180217,
+   "initial": {
+    "total": 180217,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -1720,7 +2490,12 @@
    "desc": "How Orion TerraMetrics collects, uses and protects personal data under the Kenya Data Protection Act, 2019.",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 179608,
+   "bytes": 180125,
+   "initial": {
+    "total": 180125,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -1731,7 +2506,12 @@
    "desc": "How the Orion TerraMetrics website uses cookies and analytics.",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 178759,
+   "bytes": 179276,
+   "initial": {
+    "total": 179276,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -1742,7 +2522,12 @@
    "desc": "Terms for using the Orion TerraMetrics website.",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 178851,
+   "bytes": 179368,
+   "initial": {
+    "total": 179368,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -1753,7 +2538,12 @@
    "desc": "Our commitment to an accessible website, targeting WCAG 2.2 AA.",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 178883,
+   "bytes": 179400,
+   "initial": {
+    "total": 179400,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -1764,7 +2554,12 @@
    "desc": "How Orion TerraMetrics protects client and project data.",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 178946,
+   "bytes": 179463,
+   "initial": {
+    "total": 179463,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -1775,7 +2570,12 @@
    "desc": "The standards Orion TerraMetrics holds itself to.",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 178754,
+   "bytes": 179271,
+   "initial": {
+    "total": 179271,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -1786,7 +2586,12 @@
    "desc": "Articles on GIS, surveying, remote sensing and location intelligence from Orion TerraMetrics.",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 929027,
+   "bytes": 929544,
+   "initial": {
+    "total": 657844,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -1797,7 +2602,12 @@
    "desc": "You have probably sent a zipped folder to a colleague with four files inside it — a .shp, a .shx, a .dbf, and a .prj — and then received a panicked message",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 442204,
+   "bytes": 443363,
+   "initial": {
+    "total": 290941,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -1808,7 +2618,12 @@
    "desc": "Introduction to Drone LiDAR Surveying in Kenya Kenya’s infrastructure development faces a persistent challenge: obtaining accurate terrain data across dive",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 423727,
+   "bytes": 424904,
+   "initial": {
+    "total": 348460,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -1819,7 +2634,12 @@
    "desc": "Understanding Desktop GIS Software: Core Functions Desktop GIS software transforms raw geographic data into actionable intelligence, serving as the corners",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 457343,
+   "bytes": 458481,
+   "initial": {
+    "total": 232149,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -1830,7 +2650,12 @@
    "desc": "Introduction to Custom GIS Development The geographic information systems market stands at a critical inflection point. While global geospatial analytics r",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 452567,
+   "bytes": 453701,
+   "initial": {
+    "total": 286551,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -1841,7 +2666,12 @@
    "desc": "Understanding the Basics of Sectional Property Survey When property owners or developers need to divide a single piece of land into multiple, individually ",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 517419,
+   "bytes": 518553,
+   "initial": {
+    "total": 240745,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -1852,7 +2682,12 @@
    "desc": "Introduction: What is Surveying and Why Does It Matter? From the property lines defining your home to the skyscrapers shaping our cities and the roads conn",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 791869,
+   "bytes": 793003,
+   "initial": {
+    "total": 397745,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -1863,7 +2698,12 @@
    "desc": "Introduction: Reshaping Geospatial with Cloud Power The world of Geographic Information Systems (GIS) is undergoing a monumental shift. For decades, geospa",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 438820,
+   "bytes": 439980,
+   "initial": {
+    "total": 230504,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -1874,7 +2714,12 @@
    "desc": "In a world driven by data, location has become the universal key to unlocking deeper insights. From optimizing supply chains to mitigating climate change, ",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 439893,
+   "bytes": 441072,
+   "initial": {
+    "total": 231596,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -1885,7 +2730,12 @@
    "desc": "Introduction: The Evolving Geospatial Landscape Geographic Information Systems (GIS) have moved far beyond the static, two-dimensional maps of the past. On",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 424695,
+   "bytes": 425869,
+   "initial": {
+    "total": 216393,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -1896,7 +2746,12 @@
    "desc": "Introduction: Navigating the Modern GIS Landscape In a world increasingly driven by data, location is the unifying thread that connects disparate informati",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 440499,
+   "bytes": 441671,
+   "initial": {
+    "total": 232195,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -1907,7 +2762,12 @@
    "desc": "Introduction: The Geospatial Revolution and Your Career In an age where your smartphone knows the fastest route to a new restaurant and global supply chain",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 452367,
+   "bytes": 453574,
+   "initial": {
+    "total": 244098,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -1918,7 +2778,12 @@
    "desc": "Geographic Information Systems (GIS) : The Invisible Force Behind Your Connected World From the moment you check the traffic on your morning commute to the",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 475747,
+   "bytes": 476975,
+   "initial": {
+    "total": 267499,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -1929,7 +2794,12 @@
    "desc": "Unveiling the Power of Geographic Information Systems (GIS) In a world increasingly driven by data, understanding the “where” is just as critical as the “w",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 475187,
+   "bytes": 476418,
+   "initial": {
+    "total": 266942,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -1940,7 +2810,12 @@
    "desc": "Ever wondered how your food delivery app knows exactly where you are, or how emergency responders find the fastest route during a crisis? The answer lies i",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 601183,
+   "bytes": 602324,
+   "initial": {
+    "total": 392848,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -1951,7 +2826,12 @@
    "desc": "Learn how a profession in geospatial technology offers impactful opportunities to shape the future of sustainability in the region.",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 260036,
+   "bytes": 261235,
+   "initial": {
+    "total": 202681,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -1962,7 +2842,12 @@
    "desc": "Learn how spatial data and mapping technologies are creating a blueprint for sustainable growth and conservation across the region.",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 260864,
+   "bytes": 262045,
+   "initial": {
+    "total": 225565,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   },
   {
@@ -1973,7 +2858,12 @@
    "desc": "Every page on the Orion TerraMetrics website.",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 187243,
+   "bytes": 187760,
+   "initial": {
+    "total": 187760,
+    "js": 18526,
+    "css": 37629
+   },
    "axe": []
   }
  ]

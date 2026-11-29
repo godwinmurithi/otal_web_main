@@ -60,7 +60,7 @@ address{font-style:normal}
 .split,.split-media,.contact-grid,.case-grid,.art-grid{display:grid;gap:var(--s10);grid-template-columns:1fr 1fr;align-items:center}
 .split.wide-left,.contact-grid,.case-grid,.art-grid{grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);align-items:start}
 @media (max-width:900px){.split,.split-media,.contact-grid,.case-grid,.art-grid,.split.wide-left{grid-template-columns:1fr;gap:var(--s8)}}
-.prose{max-width:760px} .prose h2{margin-top:var(--s10)} .prose h3{margin-top:var(--s8)}
+.prose{max-width:760px} .wrap.prose{max-width:var(--max)} .wrap.prose > *{max-width:760px} .prose h2{margin-top:var(--s10)} .prose h3{margin-top:var(--s8)}
 .prose a,.art a,.notice a,main p a:not(.btn):not(.text-link):not(.arrow-link){text-decoration:underline}
 .muted,.dim{color:var(--muted)}
 

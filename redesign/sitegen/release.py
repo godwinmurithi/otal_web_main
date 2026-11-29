@@ -6,7 +6,7 @@ import datetime, html.parser
 from .core import *
 from .layout import canonical_path
 
-RELEASES = ROOT / "releases"
+RELEASES = Path(os.environ.get("RELEASES", ROOT / "releases"))
 KEEP = 5
 
 # Legacy routes (spec 01 §5): every indexed URL of the old static site and of the WordPress
@@ -95,9 +95,9 @@ def _write_into(rel):
     (rel/"robots.txt").write_text("User-agent: *\nDisallow: /\n" if PREVIEW else f"User-agent: *\nAllow: /\nSitemap: {SITE}sitemap.xml\n")
 
 def _switch(target):
-    tmp = ROOT / ".dist-next"
+    tmp = DIST.parent / (".next-" + DIST.name)
     if tmp.is_symlink() or tmp.exists(): tmp.unlink()
-    tmp.symlink_to(target.relative_to(ROOT))
+    tmp.symlink_to(os.path.relpath(target, DIST.parent))
     if DIST.exists() and not DIST.is_symlink(): shutil.rmtree(DIST)   # one-time migration from a plain directory
     os.replace(tmp, DIST)                                              # atomic rename over the old symlink
 

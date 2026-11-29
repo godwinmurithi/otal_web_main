@@ -42,3 +42,26 @@ def directory():
 
 def notfound():
     page("404.html","Page not found","The page you were looking for is not here.", phero("Error 404","We could not find that page.","It may have moved when we rebuilt the site. Try search, the site directory or one of these.",[("Not found",None)])+f'<section class="section"><div class="wrap grid g4"><a class="card" href="{u("solutions.html")}"><h3>Solutions</h3></a><a class="card" href="{u("portfolio.html")}"><h3>Our work</h3></a><a class="card" href="{u("directory.html")}"><h3>Site directory</h3></a><a class="card" href="{u("contact.html")}"><h3>Contact us</h3></a></div></section>', "Error", index=False)
+
+def styleguide():
+    """D03 component reference: preview builds only, noindex, never in production or the sitemap."""
+    if not PREVIEW: return
+    sw = "".join(f'<li><span style="display:block;height:64px;border-radius:4px;border:1px solid var(--border);background:{v}"></span><b>{n}</b><br><code>{v}</code></li>' for n, v in [("Navy","#07334f"),("Deep navy","#04253a"),("Brand green","#0e9637"),("Action green","#0a7a2c"),("Gold","#d4af37"),("Surface","#f4f7f9"),("Border","#dfe5eb"),("White","#ffffff")])
+    body = phero("System", "Style guide", "Tokens and components with their states (D03). Preview only: excluded from production and search.", [("Style guide", None)])
+    body += f'''<section class="section"><div class="wrap">
+<h2>Colour</h2><ul class="g4 grid" style="list-style:none;padding:0">{sw}</ul>
+<h2 style="margin-top:var(--s10)">Type</h2><p style="font:800 var(--h1-home)/1.1 var(--font-h);color:var(--text);margin:0">Homepage H1</p><p style="font:800 var(--h1)/1.15 var(--font-h);color:var(--text)">Interior H1</p><p style="font:800 var(--h2)/1.2 var(--font-h);color:var(--text)">Heading 2</p><p style="font:700 var(--h3)/1.3 var(--font-h);color:var(--text)">Heading 3</p><p style="font-size:var(--intro)">Intro paragraph, 17 to 19 px.</p><p>Body text, 16 px with 1.6 line height. <a href="#buttons">An inline link</a> is underlined.</p><p class="meta">Metadata, 13 px</p>
+<h2 id="buttons" style="margin-top:var(--s10)">Buttons and links</h2>
+<div class="actions"><a class="btn btn-primary" href="#buttons">Primary</a><a class="btn btn-secondary" href="#buttons">Secondary</a><button class="btn btn-primary" disabled>Disabled</button><button class="btn btn-primary" aria-busy="true" disabled>Sending…</button><a class="text-link" href="#buttons">Text link</a></div>
+<p class="muted" style="margin-top:var(--s3)">States: hover darkens or fills; keyboard focus shows a 3 px gold outline; disabled is 60% opacity with a progress cursor.</p>
+<div style="background:var(--navy);padding:var(--s6);margin-top:var(--s4);border-radius:4px" class="actions"><a class="btn btn-primary" href="#buttons">Primary on dark</a><a class="btn btn-secondary btn-on-dark" href="#buttons">Secondary on dark</a></div>
+<h2 style="margin-top:var(--s10)">Form controls</h2>
+<form class="form" novalidate><div class="field"><label for="sg-a">Default field</label><input id="sg-a"></div><div class="field invalid"><label for="sg-b">Field with error</label><input id="sg-b" aria-invalid="true" aria-describedby="sg-b-e"><div class="err" id="sg-b-e">Enter a valid email address.</div></div>
+<div class="field"><label for="sg-c">Select</label><select id="sg-c"><option>Option</option></select></div><div class="field"><label for="sg-d">Disabled</label><input id="sg-d" disabled value="Not editable"></div>
+<fieldset class="full" style="border:0;padding:0;margin:0"><legend>Radio choice</legend><div class="choice"><label><input type="radio" name="sg" checked> Selected</label><label><input type="radio" name="sg"> Option</label></div></fieldset>
+<div class="form-status ok full">Success message after the server accepts a submission.</div><div class="form-status bad full">Error message that says what to do next.</div></form>
+<h2 style="margin-top:var(--s10)">Notices and approvals</h2><p class="notice">Notice: information the reader should not miss.</p>{gate("styleguide.demo", "<p>Unapproved content: dashed gold outline in preview, omitted in production.</p>")}
+<h2 style="margin-top:var(--s10)">Accordion</h2><details class="faq"><summary>Question</summary><p>Answer.</p></details>
+<h2 style="margin-top:var(--s10)">Empty state</h2><div class="card"><p style="margin:0"><b>No vacancies are open right now.</b> An empty state says what is missing and what to do instead.</p></div>
+</div></section>'''
+    page("styleguide.html", "Style guide", "Design tokens and component states for the Orion TerraMetrics corporate site (preview only).", body, "System", index=False)

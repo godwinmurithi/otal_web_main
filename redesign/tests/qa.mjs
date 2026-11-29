@@ -56,6 +56,9 @@ for (const [vw, vh] of VIEWPORTS) {
     pg.on('response', r => { if (r.status() >= 400 && r.url().startsWith(ORIGIN + BASE)) errs.push(`HTTP ${r.status()} ${r.url()}`); });
     const resp = await pg.goto(ORIGIN + BASE + p, { waitUntil: 'networkidle' });
     if (!resp || resp.status() !== 200) errs.push(`page status ${resp && resp.status()}`);
+    // N03 budgets, measured at initial load (before lazy images are forced): transfer 1.5 MB, JS 100 KB, CSS 60 KB.
+    const initial = await pg.evaluate(() => { const r = performance.getEntriesByType('resource'); const sum = f => r.filter(f).reduce((s, x) => s + (x.transferSize || x.encodedBodySize || 0), 0);
+      return { total: sum(() => true) + (performance.getEntriesByType('navigation')[0]?.transferSize || 0), js: sum(x => x.initiatorType === 'script' || /\.js(\?|$)/.test(x.name)), css: sum(x => /\.css(\?|$)/.test(x.name)) }; });
     await pg.evaluate(() => document.querySelectorAll('img[loading=lazy]').forEach(i => i.loading = 'eager'));
     await pg.evaluate(async () => { for (let y = 0; y < document.body.scrollHeight; y += 700) { scrollTo(0, y); await new Promise(r => setTimeout(r, 40)); } scrollTo(0, 0); });
     await pg.waitForLoadState('networkidle');
@@ -68,6 +71,11 @@ for (const [vw, vh] of VIEWPORTS) {
     }));
     const where = `${tag} /${p}`;
     if (info.overflow > 1) add('blocker', where, `horizontal overflow ${info.overflow}px`);
+    if (vw < 600) {
+      if (initial.total > 1.5e6) add('blocker', where, `initial mobile transfer ${(initial.total / 1e6).toFixed(2)} MB > 1.5 MB budget`);
+      if (initial.js > 100e3) add('blocker', where, `initial JS ${(initial.js / 1e3).toFixed(0)} KB > 100 KB budget`);
+      if (initial.css > 60e3) add('blocker', where, `initial CSS ${(initial.css / 1e3).toFixed(0)} KB > 60 KB budget`);
+    }
     errs.forEach(e => add('blocker', where, e));
     if (info.h1 !== 1) add('blocker', where, `${info.h1} h1 elements (expected 1)`);
     if (info.deadLinks) add('blocker', where, `${info.deadLinks} links without a real href`);
@@ -89,7 +97,7 @@ for (const [vw, vh] of VIEWPORTS) {
       await pg.screenshot({ path: `${SHOTS}/${name}-full.png`, fullPage: true });
       await pg.screenshot({ path: `${SHOTS}/${name}-first.png` });
     }
-    results.push({ viewport: tag, page: p, ...info, axe });
+    results.push({ viewport: tag, page: p, ...info, initial, axe });
     await pg.close();
   }
   await ctx.close();

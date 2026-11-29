@@ -4,6 +4,8 @@ Spec: `docs/specs/website-upgrade-2026-11-29/` (01 engineering baseline, 02 desi
 Branch: `spec-implementation` (not merged; nothing deployed to orionterrametrics.co.ke). Preview: https://orionterrametrics.com/company/ (noindex).
 Baseline evidence: `docs/w0-baseline.md`.
 
+**Latest QA (29 Nov 2026, 18:02 UTC, Chromium, 1440 and 390 px):** `node qa.mjs`: 89 public pages x 2 viewports, 109 internal links, **0 blockers** (baseline on master: 164). `node interactions.mjs`: **7/7 pass**. Homepage initial mobile load 816 KB, 19 KB JS and 38 KB CSS; heaviest page (technology) 1.09 MB. Budgets: 1.5 MB, 100 KB, 60 KB. (The 7.55 MB baseline was measured after forcing every lazy image at desktop width, so the two figures are not like for like.) Reports: `redesign/reports/qa/qa-report.json`.
+
 Status values: **pass** (evidence recorded), **partial** (some parts done; what remains is listed), **blocked** (owner or dependency named), **not started**, **n/a** (rationale given). Nothing is marked pass on the strength of an automated scan alone where the spec asks for manual or human checks.
 
 How to reproduce:
@@ -38,7 +40,7 @@ python3 build.py --rollback                                       # switch dist 
 |---|---|---|---|
 | D01 | Tokens, type scale, self-hosted fonts | partial | Tokens and clamp scale in `site.css`; fonts self-hosted from `assets/fonts` (variable Nunito Sans 700-800, Roboto 400-700, latin). Contrast verified by axe on every page (see QA). Remaining: contrast check of every interactive state |
 | D02 | Layout grid, spacing, radius, no gratuitous effects | partial | 1320 px max, 4 px spacing tokens, 4 px radius, shadows on overlays only, no marquee or auto-slider. Remaining: human visual approval |
-| D03 | Component states and style guide page | not started | Style guide page (noindex) still to build |
+| D03 | Component states and style guide page | partial | `styleguide.html` (preview builds only, noindex, never in production): colour, type scale, buttons with hover/focus/disabled/loading, fields with error and disabled, radios, success/error messages, notices, approval marker, accordion, empty state. Remaining: tabs, filters, pagination, tables, uploads and dialogs on the page |
 | D04 | Header, mega menus, drawer, footer | partial | Utility bar 34 px; 6 menus per 02 §3, click and keyboard, Escape/outside/tab-out close, focus return, `aria-current`; drawer at ≤1180 px with scroll lock; footer columns per 02 §3. Remaining: test at 1024 and 1180 px and with a screen reader |
 
 ## Homepage (01 §4, 02 §4)
@@ -61,12 +63,12 @@ python3 build.py --rollback                                       # switch dist 
 | ID | Status | Notes |
 |---|---|---|
 | P01 Company | partial | About has story (`#story`), mission (`#mission`, gated draft), leadership. Verified history milestones, responsibility detail and locations hours to be confirmed |
-| P02 Solutions | partial | Renamed to spec names. Missing per-page sections: customer challenges, verified equipment, deliverables list, FAQs, method detail for each discipline (02 §5) |
+| P02 Solutions | partial | Six pages in the 02 §5 order: challenges, capabilities, method guidance (survey method selection; GIS, EO, transformation, SDI and advisory methods), deliverables, case studies, related industries, FAQs, "Discuss your requirements". New copy in `content/solutions.json`, gated `solutions.copy` (technical leads). **Verified equipment omitted** until the equipment list is confirmed (operations) |
 | P03 Industries | partial | Hub grouped; proven vs potential labelled; unproven pages headed "Potential applications"; sector CTA "Talk to a sector specialist". Sector-specific buyer problems per 02 §5 to write |
 | P04 Our work | partial | Featured section; multi-select capability, sector, technology filters in the URL; count; clear all; empty state. Geography filter blocked: projects have no location field (data). Case-study pages lack challenge/approach/deliverables/results sections. Attribution audit (Outer Ring Road, NaMSIP, World Vision, industrial park, water utilities, Trans Nzoia) open: management |
 | P05 Technology | partial | Products with real screenshots and external links. Responsible AI page not written |
-| P06 Insights | partial | 16 WordPress posts migrated with original URLs. Three past WordPress events (AutoCAD training, QGIS automation, TIN surfaces) redirect to `insights.html#events` but are not migrated. Canonical blog ownership (WordPress vs generated) is a founder decision before cutover |
-| P07 Careers | blocked | Honest no-vacancies state. Vacancy records, job pages, CV upload and expiry need the backend (W5) |
+| P06 Insights | partial | 16 WordPress posts migrated with original URLs; migrated article markup repaired (tel links, empty links, table overflow). Three real past events (Geospatial for Africa Series, Apr-May 2026) migrated to `content/events.json` with Event JSON-LD; each old event URL 301s to its own anchor. Article author/reading-time JSON-LD and canonical blog ownership (founder decision) open |
+| P07 Careers | partial / blocked | `content/vacancies.json` (empty = honest no-vacancies state). Open roles get a page with all spec fields, JobPosting JSON-LD, an application form and a candidate privacy notice; roles past their deadline build as closed pages (noindex, no form, out of listing, sitemap and search). Verified with `tests/fixtures/vacancies.json`. **Blocked:** private CV upload and server-side rejection of expired applications need the backend (W5). Recruitment process gated `careers.process` (HR) |
 | P08 Partners / P09 Academy | partial | Partner types and enquiry; academy catalogue. Course syllabus "verify against the live course" open |
 | P10 Contact | partial | Routes by enquiry type, verified office details from the current site |
 | P11 Trust | blocked | Policies are drafts, gated `policies`; legal review |
@@ -84,10 +86,10 @@ python3 build.py --rollback                                       # switch dist 
 | T01 generator | partial | Modular `sitegen/`; pinned test deps; schema validation of content still to add |
 | T02 corporate API | blocked | Options to decide: (a) small separate service on the same host with its own DB schema, (b) Orion Central module behind isolation review. Founder decision |
 | T03 / T04 data model and admin | blocked | Follows T02 |
-| N01 SEO | partial | Unique titles/descriptions (QA-checked), canonicals, BreadcrumbList, page-specific OG, sitemap of indexable pages, legacy redirects incl. 35 WordPress routes (`redirects.json` + `redirects.nginx`). Article/JobPosting/Event structured data and Search Console plan open |
+| N01 SEO | partial | Unique titles/descriptions (QA-checked), canonicals, BreadcrumbList, page-specific OG, sitemap of indexable pages, legacy redirects incl. 35 WordPress routes (`redirects.json` + `redirects.nginx`). BlogPosting (with original WordPress authors), JobPosting and Event structured data added. Search Console cutover plan in `docs/deploy-runbook.md` |
 | N02 accessibility | partial | axe WCAG 2.2 AA scan on every page in CI-style QA. Manual keyboard and screen-reader checks not yet done; no conformance claimed |
-| N03 performance | partial | Fonts self-hosted, responsive images. Field data impossible before launch; lab budget check to add to QA |
-| N04 security | not started | Headers/CSP belong to the serving config at cutover; inline handlers removed so a strict CSP is possible |
+| N03 performance | partial | Fonts self-hosted; responsive images with srcset/sizes/width/height; `qa.mjs` fails any page over the mobile initial budgets (1.5 MB transfer, 100 KB JS, 60 KB CSS), measured before lazy images load. Field data is only possible after launch |
+| N04 security | partial | `deploy/corporate-site.nginx.conf` (not applied): HSTS, CSP with `script-src 'self'`, nosniff, referrer, frame and permissions policies, internal files hidden. Inline JS and handlers removed. Remaining: backend controls (CSRF, rate limits, uploads, MFA), dependency audit, backup/restore test |
 
 ## Release gates (01 §10, 03 §4)
 
@@ -100,4 +102,4 @@ python3 build.py --rollback                                       # switch dist 
 | W4 content and asset approvals | blocked: management, marketing, legal |
 | W5 backend | blocked: architecture decision |
 | W6 full QA | partial: Chromium only; Firefox and WebKit not installed on this host |
-| W7 staging, W8 production | not started: need explicit approval |
+| W7 staging, W8 production | not started: need explicit approval. Runbook: `docs/deploy-runbook.md`. `BASE=/ PREVIEW=0 python3 build.py` **refuses to run** while `policies` or `placeholder.images` are unapproved, and omits every other unapproved item (verified: 0 pending markers, style guide absent, only 404 and proposal noindex) |

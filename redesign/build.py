@@ -12,7 +12,18 @@ from sitegen.core import PAGES, DIST, BASE, PREVIEW
 from sitegen.pages import home, solutions, industries, work, technology, insights, company, careers, partners, academy, contact, trust, blog, system
 from sitegen import release
 
+# Content that must be approved before any production build (01 §11 release blockers):
+# draft policies cannot be published and placeholder photography cannot reach production.
+PRODUCTION_REQUIRED = ["policies", "placeholder.images"]
+
 def build():
+    if not PREVIEW:
+        import os
+        from sitegen.core import approved, APPROVALS
+        missing = [k for k in PRODUCTION_REQUIRED if not approved(k)]
+        if missing and os.environ.get("ALLOW_BLOCKED") != "1":
+            for k in missing: print(f"  RELEASE BLOCKER {k}: {APPROVALS[k]['needs']} (owner: {APPROVALS[k]['owner']})")
+            raise SystemExit("production build refused: approve the items above in content/approvals.json (ALLOW_BLOCKED=1 builds for inspection only)")
     home.home(); solutions.solutions(); industries.industries()
     work.clients(); work.portfolio()
     technology.research(); technology.technology()
@@ -20,7 +31,7 @@ def build():
     company.profiles(); company.responsibility(); company.company()
     careers.internships(); careers.careers(); careers.vacancy_pages()
     partners.partners(); academy.academy(); contact.contact(); trust.trust(); blog.blog()
-    system.proposal(); system.notfound(); system.directory()
+    system.proposal(); system.notfound(); system.styleguide(); system.directory()
     release.write()
     print(f"built {len(PAGES)} pages into {DIST} (BASE={BASE}, preview={PREVIEW})")
 

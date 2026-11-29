@@ -5,7 +5,7 @@ import sys
 from data import COM, PROJECTS, SOLUTIONS, INDUSTRIES, PRODUCTS, CLIENTS, COURSES, ON_ORIONGIS
 
 ROOT = Path(__file__).resolve().parent.parent
-DIST = ROOT / "dist"
+DIST = Path(os.environ.get("DIST", ROOT / "dist"))           # override for side builds (e.g. production checks)
 BASE = os.environ.get("BASE", "/company/")
 PREVIEW = os.environ.get("PREVIEW", "1") == "1"
 SITE = "https://orionterrametrics.co.ke/"

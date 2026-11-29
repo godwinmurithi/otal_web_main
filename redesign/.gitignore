@@ -4,6 +4,6 @@ __pycache__/
 .release/
 node_modules/
 releases/
-.dist-next
+.next-dist
 reports/qa/shots/
 *-full.png
