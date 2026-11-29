@@ -40,3 +40,6 @@ Run 2026-11-29 ~19:00 UTC: headless, Linux (Ubuntu 24.04), build with `BASE=/com
 
 ## Limits
 These are headless engines on Linux. They are not real Safari on macOS or iOS, Firefox or Chrome on Windows, or touch devices. A real-device check and a **screen-reader pass (NVDA/VoiceOver) are still open and need a human**.
+
+## Test flake fixed (2026-11-29 19:36 UTC)
+In one run of 8, under load straight after QA, K1 at 1180 px failed with "skip link did not target #main": the test read the URL right after Enter, before the hash had updated. The check now waits up to 2 s for `location.hash === '#main'`. The check that focus lands inside `main` is unchanged. Six reruns before the change all passed.

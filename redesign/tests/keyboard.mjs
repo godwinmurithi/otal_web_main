@@ -50,7 +50,7 @@ for (const w of WIDTHS) {
     const f = await focused(pg); ok(/Skip to content/.test(f.d), 'first Tab stop is ' + f.d);
     ok(await pg.evaluate(() => document.activeElement.getBoundingClientRect().top >= 0), 'skip link not on screen when focused');
     await pg.keyboard.press('Enter');
-    ok(/#main$/.test(pg.url()), 'skip link did not target #main');
+    ok(await pg.waitForFunction(() => location.hash === '#main', null, { timeout: 2000 }).then(() => true, () => false), 'skip link did not target #main');
     await pg.keyboard.press(TAB); const n = await focused(pg);
     ok(n.inMain, 'Tab after skip link should land inside main, got ' + n.d);
   });
