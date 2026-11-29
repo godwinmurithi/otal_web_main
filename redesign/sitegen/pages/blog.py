@@ -11,7 +11,7 @@ def blog():
     page("blog/index.html","Blog","Articles on GIS, surveying, remote sensing and location intelligence from Orion TerraMetrics.", body, "Insights", True)
     for i, r in enumerate(POSTS):
         rel = [x for x in POSTS if x is not r and set(x["categories"]) & set(r["categories"])][:3]
-        art = r["html"].replace("{BASE}", BASE)
+        art = clean_article(r["html"].replace("{BASE}", BASE))
         for old, new in BLOG_SLUG_FIX.items(): art = art.replace(f"{BASE}blog/{old}/", f"{BASE}blog/{new}/")
         body = f'''<section class="art-hero"><div class="wrap art-head">{crumbs([("Insights","insights.html"),("Blog","blog/"),(r["title"][:40]+("…" if len(r["title"])>40 else ""),None)])}<p class="tag">{" · ".join(e(c) for c in r["categories"]) or "Article"}</p><h1>{e(r["title"])}</h1><p class="meta">Orion TerraMetrics · {fdate(r["date"])} · {r["minutes"]} min read</p></div>
 {f'<figure class="art-cover wrap"><img src="{u(r["cover"])}" alt="" fetchpriority="high"></figure>' if r["cover"] else ""}</section>

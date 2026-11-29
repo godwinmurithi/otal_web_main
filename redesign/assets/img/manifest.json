@@ -1,0 +1,508 @@
+{
+"about-team": {
+"w": 1493,
+"h": 1647,
+"variants": [
+480,
+800,
+1200
+]
+},
+"awwda": {
+"w": 1600,
+"h": 788,
+"variants": [
+480,
+800,
+1200
+]
+},
+"campus": {
+"w": 500,
+"h": 334,
+"variants": [
+480
+]
+},
+"county-sdi": {
+"w": 1600,
+"h": 797,
+"variants": [
+480,
+800,
+1200
+]
+},
+"crop-narok": {
+"w": 1024,
+"h": 576,
+"variants": [
+480,
+800
+]
+},
+"disease": {
+"w": 826,
+"h": 465,
+"variants": [
+480,
+800
+]
+},
+"esia": {
+"w": 1280,
+"h": 720,
+"variants": [
+480,
+800,
+1200
+]
+},
+"godwin": {
+"w": 800,
+"h": 758,
+"variants": [
+480
+]
+},
+"infra-plan": {
+"w": 1600,
+"h": 857,
+"variants": [
+480,
+800,
+1200
+]
+},
+"kilimanjaro-relief": {
+"w": 590,
+"h": 726,
+"variants": [
+480
+]
+},
+"landadmin": {
+"w": 1380,
+"h": 1211,
+"variants": [
+480,
+800,
+1200
+]
+},
+"lidar": {
+"w": 800,
+"h": 450,
+"variants": [
+480
+]
+},
+"mount-kenya-slope": {
+"w": 590,
+"h": 726,
+"variants": [
+480
+]
+},
+"mwea-crop-vigour": {
+"w": 590,
+"h": 726,
+"variants": [
+480
+]
+},
+"nairobi-landcover": {
+"w": 590,
+"h": 726,
+"variants": [
+480
+]
+},
+"naivasha-sentinel2": {
+"w": 596,
+"h": 705,
+"variants": [
+480
+]
+},
+"namsip": {
+"w": 1500,
+"h": 844,
+"variants": [
+480,
+800,
+1200
+]
+},
+"ngo-health": {
+"w": 1600,
+"h": 723,
+"variants": [
+480,
+800,
+1200
+]
+},
+"nicholas": {
+"w": 800,
+"h": 883,
+"variants": [
+480
+]
+},
+"parcels": {
+"w": 483,
+"h": 322,
+"variants": [
+480
+]
+},
+"ph-agri": {
+"w": 1600,
+"h": 1200,
+"variants": [
+480,
+800,
+1200
+]
+},
+"ph-dam": {
+"w": 1600,
+"h": 1200,
+"variants": [
+480,
+800,
+1200
+]
+},
+"ph-dev": {
+"w": 1600,
+"h": 1063,
+"variants": [
+480,
+800,
+1200
+]
+},
+"ph-dusk": {
+"w": 1600,
+"h": 1068,
+"variants": [
+480,
+800,
+1200
+]
+},
+"ph-edu": {
+"w": 1600,
+"h": 1200,
+"variants": [
+480,
+800,
+1200
+]
+},
+"ph-energy": {
+"w": 1600,
+"h": 900,
+"variants": [
+480,
+800,
+1200
+]
+},
+"ph-env": {
+"w": 1600,
+"h": 1600,
+"variants": [
+480,
+800,
+1200
+]
+},
+"ph-estate": {
+"w": 1600,
+"h": 738,
+"variants": [
+480,
+800,
+1200
+]
+},
+"ph-govt": {
+"w": 1600,
+"h": 1067,
+"variants": [
+480,
+800,
+1200
+]
+},
+"ph-health": {
+"w": 1600,
+"h": 1067,
+"variants": [
+480,
+800,
+1200
+]
+},
+"ph-hero": {
+"w": 1920,
+"h": 1200,
+"variants": [
+480,
+800,
+1200
+]
+},
+"ph-infra": {
+"w": 1600,
+"h": 1112,
+"variants": [
+480,
+800,
+1200
+]
+},
+"ph-insur": {
+"w": 1600,
+"h": 1065,
+"variants": [
+480,
+800,
+1200
+]
+},
+"ph-logi": {
+"w": 1600,
+"h": 1067,
+"variants": [
+480,
+800,
+1200
+]
+},
+"ph-mining": {
+"w": 1600,
+"h": 1079,
+"variants": [
+480,
+800,
+1200
+]
+},
+"ph-retail": {
+"w": 1600,
+"h": 1200,
+"variants": [
+480,
+800,
+1200
+]
+},
+"ph-space": {
+"w": 1600,
+"h": 1063,
+"variants": [
+480,
+800,
+1200
+]
+},
+"ph-tele": {
+"w": 1600,
+"h": 1200,
+"variants": [
+480,
+800,
+1200
+]
+},
+"po-valley-false-colour": {
+"w": 590,
+"h": 726,
+"variants": [
+480
+]
+},
+"powerlines": {
+"w": 720,
+"h": 469,
+"variants": [
+480
+]
+},
+"prod-api-docs": {
+"w": 1600,
+"h": 833,
+"variants": [
+480,
+800,
+1200
+]
+},
+"prod-forms-draft": {
+"w": 1120,
+"h": 820,
+"variants": [
+480,
+800
+]
+},
+"prod-insights-qa": {
+"w": 1325,
+"h": 962,
+"variants": [
+480,
+800,
+1200
+]
+},
+"prod-orionai-peru": {
+"w": 1055,
+"h": 900,
+"variants": [
+480,
+800
+]
+},
+"prod-projects": {
+"w": 1600,
+"h": 833,
+"variants": [
+480,
+800,
+1200
+]
+},
+"remote-sensing": {
+"w": 720,
+"h": 480,
+"variants": [
+480
+]
+},
+"residential": {
+"w": 1453,
+"h": 782,
+"variants": [
+480,
+800,
+1200
+]
+},
+"ringroad": {
+"w": 1200,
+"h": 1600,
+"variants": [
+480,
+800
+]
+},
+"roads": {
+"w": 1200,
+"h": 612,
+"variants": [
+480,
+800
+]
+},
+"satellite": {
+"w": 475,
+"h": 261,
+"variants": []
+},
+"sdi": {
+"w": 1279,
+"h": 720,
+"variants": [
+480,
+800,
+1200
+]
+},
+"smartcity": {
+"w": 1280,
+"h": 720,
+"variants": [
+480,
+800,
+1200
+]
+},
+"stockpile": {
+"w": 600,
+"h": 374,
+"variants": [
+480
+]
+},
+"survey-field": {
+"w": 290,
+"h": 174,
+"variants": []
+},
+"surveying": {
+"w": 540,
+"h": 360,
+"variants": [
+480
+]
+},
+"transnzoia": {
+"w": 1600,
+"h": 789,
+"variants": [
+480,
+800,
+1200
+]
+},
+"urban-sprawl": {
+"w": 800,
+"h": 517,
+"variants": [
+480
+]
+},
+"utility-twin": {
+"w": 462,
+"h": 257,
+"variants": []
+},
+"water-utility": {
+"w": 826,
+"h": 465,
+"variants": [
+480,
+800
+]
+},
+"wf-discover": {
+"w": 1600,
+"h": 833,
+"variants": [
+480,
+800,
+1200
+]
+},
+"wf-map": {
+"w": 1600,
+"h": 800,
+"variants": [
+480,
+800,
+1200
+]
+},
+"worldvision": {
+"w": 960,
+"h": 1280,
+"variants": [
+480,
+800
+]
+}
+}

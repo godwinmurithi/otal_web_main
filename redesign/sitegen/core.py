@@ -16,8 +16,18 @@ PAGES = []   # (path, title, desc, category, html)
 
 def e(s): return H.escape(str(s), quote=True)
 def u(p): return BASE + p
+IMG_MANIFEST = json.loads((ROOT/"assets/img/manifest.json").read_text()) if (ROOT/"assets/img/manifest.json").exists() else {}
 def img(name, alt, cls="", eager=False, sizes=""):
-    return f'<img src="{u("assets/img/"+name+".webp")}" alt="{e(alt)}"{" class=%s" % chr(34)+cls+chr(34) if cls else ""} {"fetchpriority=high" if eager else "loading=lazy"} decoding="async">'
+    """Responsive image (A01, N03): srcset from tools/make_variants.py, intrinsic width/height against layout shift,
+    high priority only for the primary hero (eager), lazy below the fold."""
+    m = IMG_MANIFEST.get(name)
+    src = u("assets/img/"+name+".webp")
+    attrs = ""
+    if m:
+        srcset = ", ".join([f'{u("assets/img/w/"+name+"-"+str(w)+".webp")} {w}w' for w in m["variants"]] + [f'{src} {m["w"]}w'])
+        sizes = sizes or ("100vw" if eager else "(max-width: 760px) 100vw, (max-width: 1200px) 50vw, 33vw")
+        attrs = f' srcset="{srcset}" sizes="{sizes}" width="{m["w"]}" height="{m["h"]}"'
+    return f'<img src="{src}"{attrs} alt="{e(alt)}"{" class=%s" % chr(34)+cls+chr(34) if cls else ""} {"fetchpriority=high" if eager else "loading=lazy"} decoding="async">'
 def logo(name, alt, h=""):
     return f'<img src="{u("assets/logos/"+name)}" alt="{e(alt)}" loading="lazy">'
 

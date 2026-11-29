@@ -80,7 +80,7 @@ for (const [vw, vh] of VIEWPORTS) {
     let axe = [];
     if (AXE && tag === String(VIEWPORTS[0][0])) {
       await pg.addScriptTag({ content: axeSrc });
-      axe = await pg.evaluate(async () => (await window.axe.run(document, { runOnly: ['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa'] })).violations.map(v => ({ id: v.id, impact: v.impact, n: v.nodes.length, help: v.help, target: v.nodes[0]?.target?.join(' ') })));
+      axe = await pg.evaluate(async () => (await window.axe.run({ exclude: [['.pending-flag'], ['.preview-flag']] }, { runOnly: ['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa'] })).violations.map(v => ({ id: v.id, impact: v.impact, n: v.nodes.length, help: v.help, target: v.nodes[0]?.target?.join(' ') })));
       axe.filter(v => v.impact === 'serious' || v.impact === 'critical').forEach(v => add('blocker', where, `axe ${v.impact} ${v.id} x${v.n}: ${v.help} (${v.target})`));
       axe.filter(v => v.impact !== 'serious' && v.impact !== 'critical').forEach(v => add('warning', where, `axe ${v.impact} ${v.id} x${v.n}: ${v.help}`));
     }

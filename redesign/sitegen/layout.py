@@ -120,7 +120,6 @@ def page(path, title, desc, body, cat="Page", featured=False, keywords="", index
 <title>{e(full)}</title><meta name="description" content="{e(desc)}"><link rel="canonical" href="{canonical}">
 {robots}<meta property="og:title" content="{e(full)}"><meta property="og:description" content="{e(desc)}"><meta property="og:type" content="{"article" if cat=="Article" else "website"}"><meta property="og:url" content="{canonical}"><meta property="og:image" content="{og_image(body)}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="{u('assets/favicon.png')}"><link rel="apple-touch-icon" href="{u('assets/apple-touch-icon.png')}">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@600;700;800&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{u('assets/site.css')}">{ldh}</head>
 <body>{header(path)}<main id="main">{body}</main>{footer()}{contact_launcher()}{'<a class="preview-flag" href="'+u('proposal.html')+'">Preview · read the proposal</a>' if PREVIEW else ''}<script src="{u('assets/site.js')}" defer></script></body></html>'''
     PAGES.append((path, title, desc, cat, featured, keywords, doc, index))

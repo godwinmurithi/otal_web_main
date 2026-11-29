@@ -62,6 +62,13 @@ def pcard(p):
     slug,title,tag,svc,ind,image,summary,m,ml = p
     return f'<a class="xcard" href="{u("projects/"+slug+".html")}" data-tags="{"|".join(svc+ind)}" data-cap="{" ".join(svc)}" data-sector="{" ".join(ind)}" data-tech="{"oriongis" if slug in ON_ORIONGIS else "other"}"><figure>{img(pimg(p), title)}</figure>{'<span class="on-og">Built on OrionGIS</span>' if slug in ON_ORIONGIS else ''}<div><span class="tag">{e(tag)}</span><h3>{e(title)}</h3>{gate("project.metrics", f"<p class=m><b>{e(m)}</b> {e(ml)}</p>")}</div></a>'
 
+def clean_article(html):
+    """Repair migrated WordPress markup: phone 'links' without href become tel: links, empty links are dropped."""
+    html = re.sub(r'<a>(\W*Call (\+[\d ]+))</a>', lambda m: f'<a href="tel:{m.group(2).replace(" ","")}">{m.group(1)}</a>', html)
+    html = re.sub(r'<a(?![^>]*href)[^>]*>(.*?)</a>', r'\1', html, flags=re.S)
+    html = re.sub(r'<a [^>]*>\s*</a>', '', html)
+    return html
+
 def rail(projects, title="Selected projects", sub="", link=("All projects","portfolio.html")):
     slides = "".join(f'<li>{pcard(p)}</li>' for p in projects)
     return f'''<section class="section work"><div class="wrap"><div class="work-head"><div><h2>{e(title)}</h2>{f"<p>{e(sub)}</p>" if sub else ""}</div><div class="work-nav"><button class="icon-btn" data-scroll="-1" aria-label="Previous">←</button><button class="icon-btn" data-scroll="1" aria-label="Next">→</button><a class="arrow-link" href="{u(link[1])}">{e(link[0])}</a></div></div></div><ul class="rail" tabindex="0">{slides}</ul></section>'''

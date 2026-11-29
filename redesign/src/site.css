@@ -84,7 +84,7 @@ address{font-style:normal}
 .icon{width:40px;height:40px;color:var(--green);margin-bottom:var(--s3)} .icon svg{width:100%;height:100%}
 
 /* labels and meta */
-.eyebrow-k,.hx-kicker{font:700 var(--meta)/1.4 var(--font-h);letter-spacing:.08em;text-transform:uppercase;color:var(--green);margin:0 0 var(--s3)}
+.eyebrow-k,.hx-kicker{font:700 var(--meta)/1.4 var(--font-h);letter-spacing:.08em;text-transform:uppercase;color:var(--action);margin:0 0 var(--s3)}
 .label{font:700 var(--meta)/1.4 var(--font-h);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0}
 .meta,.tag{font:500 var(--meta)/1.4 var(--font-b);color:var(--muted);margin:0 0 var(--s2);display:block}
 .eyebrow{font:700 var(--meta) var(--font-h);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
@@ -341,7 +341,7 @@ a.card{text-decoration:none;color:inherit} a.card:hover{border-color:var(--navy)
 .art-head{max-width:900px}
 .art-hero .crumbs{color:var(--muted)} .art-hero .crumbs a{color:var(--action)}
 .art-cover{margin-top:var(--s8)} .art-cover img{width:100%;max-height:520px;object-fit:cover;border-radius:var(--radius)}
-.art{font-size:1.0625rem} .art img{border-radius:var(--radius);margin:var(--s6) 0}
+.art{font-size:1.0625rem;overflow-wrap:anywhere} .art table{display:block;max-width:100%;overflow-x:auto;border-collapse:collapse} .art td,.art th{border:1px solid var(--border);padding:var(--s2)} .art iframe,.art video{max-width:100%} .art pre{overflow-x:auto} .art img{border-radius:var(--radius);margin:var(--s6) 0}
 .art-side > div{position:sticky;top:96px;background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:var(--s6)}
 .art-ch{margin-top:var(--s4);font-size:.9375rem}
 

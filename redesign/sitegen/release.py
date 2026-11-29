@@ -66,10 +66,10 @@ def validate(rel):
 
 def _write_into(rel):
     (rel/"assets").mkdir(parents=True)
-    for d in ["img", "logos", "blog", "og"]:
+    for d in ["img", "logos", "blog", "og", "fonts"]:  # img includes w/ variants
         if (ROOT/"assets"/d).exists(): shutil.copytree(ROOT/"assets"/d, rel/"assets"/d)
     for f in ["OrionLogo.svg","OrionLogo.png","favicon.png","apple-touch-icon.png"]: shutil.copy(ROOT/"assets"/f, rel/"assets"/f)
-    shutil.copy(ROOT/"src/site.css", rel/"assets/site.css"); shutil.copy(ROOT/"src/site.js", rel/"assets/site.js")
+    (rel/"assets/site.css").write_text((ROOT/"src/fonts.css").read_text() + (ROOT/"src/site.css").read_text()); shutil.copy(ROOT/"src/site.js", rel/"assets/site.js")
     idx = []
     for path, title, desc, cat, featured, kw, doc, index in PAGES:
         out = rel/path; out.parent.mkdir(parents=True, exist_ok=True); out.write_text(doc)
