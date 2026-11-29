@@ -1,6 +1,6 @@
 {
- "when": "2026-11-29T19:13:42.675Z",
- "origin": "http://127.0.0.1:43717",
+ "when": "2026-11-29T19:54:31.545Z",
+ "origin": "http://127.0.0.1:44521",
  "base": "/company/",
  "viewports": [
   [
@@ -26,9 +26,9 @@
    "desc": "Orion TerraMetrics combines geospatial engineering, Earth observation, artificial intelligence and enterprise technology for governments, enterprises and development institutions.",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 1623532,
+   "bytes": 1623602,
    "initial": {
-    "total": 1073916,
+    "total": 1073986,
     "js": 20189,
     "css": 39862
    },
@@ -58,9 +58,9 @@
    "desc": "Every investment, permit and design starts with the ground truth. Our surveyors and drone pilots measure it to the centimetre, so engineers, lawyers and bo",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 506742,
+   "bytes": 506786,
    "initial": {
-    "total": 494768,
+    "total": 494812,
     "js": 20189,
     "css": 39862
    },
@@ -74,9 +74,9 @@
    "desc": "Where should the next branch, clinic or pipeline go? Who is affected, what is changing, what should happen next? We turn location data into clear, defensib",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 598959,
+   "bytes": 599003,
    "initial": {
-    "total": 598959,
+    "total": 599003,
     "js": 20189,
     "css": 39862
    },
@@ -170,9 +170,9 @@
    "desc": "Ministries, counties and agencies use our surveys, registries and platforms to plan, administer land and serve citizens with data they can defend.",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 851089,
+   "bytes": 851133,
    "initial": {
-    "total": 851089,
+    "total": 851133,
     "js": 20189,
     "css": 39862
    },
@@ -186,9 +186,9 @@
    "desc": "Engineers and contractors rely on our survey control, LiDAR and asset data from feasibility to handover.",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 613613,
+   "bytes": 613657,
    "initial": {
-    "total": 613613,
+    "total": 613657,
     "js": 20189,
     "css": 39862
    },
@@ -250,9 +250,9 @@
    "desc": "Conservation bodies, researchers and planners use our Earth observation and analysis to track change, quantify climate risk and report against commitments.",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 1021637,
+   "bytes": 981225,
    "initial": {
-    "total": 1021637,
+    "total": 981225,
     "js": 20189,
     "css": 39862
    },
@@ -410,9 +410,9 @@
    "desc": "Institutions Orion TerraMetrics works with: county governments, national agencies, health networks, universities and enterprises.",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 543621,
+   "bytes": 543725,
    "initial": {
-    "total": 543621,
+    "total": 543725,
     "js": 20189,
     "css": 39862
    },
@@ -426,9 +426,9 @@
    "desc": "Projects delivered by Orion TerraMetrics: surveys, LiDAR, location analytics, Earth observation, digital operations and data platforms.",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 796549,
+   "bytes": 796593,
    "initial": {
-    "total": 692003,
+    "total": 692047,
     "js": 20189,
     "css": 39862
    },
@@ -442,9 +442,9 @@
    "desc": "The 41 hospitals and health centres of a faith-based health network report monthly outpatient and inpatient data on OrionGIS mobile forms. Live dashboards ",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 603105,
+   "bytes": 603149,
    "initial": {
-    "total": 603105,
+    "total": 603149,
     "js": 20189,
     "css": 39862
    },
@@ -474,9 +474,9 @@
    "desc": "Full-area LiDAR and photogrammetric mapping for a 199.98-acre industrial park, delivering DEMs, DSMs, and orthomosaics with RTK/GCP ground control to suppo",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 599403,
+   "bytes": 599447,
    "initial": {
-    "total": 599403,
+    "total": 599447,
     "js": 20189,
     "css": 39862
    },
@@ -490,9 +490,9 @@
    "desc": "Directed a detailed 12-acre campus tree inventory and topographic survey for a design firm: spatial datasets for environmental management and campus develo",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 971567,
+   "bytes": 971611,
    "initial": {
-    "total": 971567,
+    "total": 971611,
     "js": 20189,
     "css": 39862
    },
@@ -506,9 +506,9 @@
    "desc": "Construction setting-out and building surveys for residential developments, providing precise control for foundation works, structural alignment, and finis",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 662493,
+   "bytes": 662537,
    "initial": {
-    "total": 662493,
+    "total": 662537,
     "js": 20189,
     "css": 39862
    },
@@ -522,9 +522,9 @@
    "desc": "UAV-based LiDAR and thermal imaging of a 4km high-voltage transmission corridor, identifying heat stress, insulator defects, conductor sagging, and encroac",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 605699,
+   "bytes": 605743,
    "initial": {
-    "total": 605699,
+    "total": 605743,
     "js": 20189,
     "css": 39862
    },
@@ -538,9 +538,9 @@
    "desc": "Precision UAV LiDAR surveys with ground control for accurate bulk material stockpile volume computation, supporting production tracking and inventory manag",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 598883,
+   "bytes": 598927,
    "initial": {
-    "total": 598883,
+    "total": 598927,
     "js": 20189,
     "css": 39862
    },
@@ -554,9 +554,9 @@
    "desc": "Comprehensive surveys for a 7km industrial road project: OGL topographic surveys, geometric design support, setting-out, excavation control, and finished l",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 579288,
+   "bytes": 579332,
    "initial": {
-    "total": 579288,
+    "total": 579332,
     "js": 20189,
     "css": 39862
    },
@@ -570,9 +570,9 @@
    "desc": "Complete asset inventory and topographic survey of a major urban road corridor for infrastructure planning and capital works programming.",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 855451,
+   "bytes": 790232,
    "initial": {
-    "total": 855451,
+    "total": 790232,
     "js": 20189,
     "css": 39862
    },
@@ -586,9 +586,9 @@
    "desc": "High-resolution UAV mapping for land registration and title adjudication in peri-urban Kenya, enabling systematic land tenure documentation at scale.",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 735628,
+   "bytes": 735672,
    "initial": {
-    "total": 735628,
+    "total": 735672,
     "js": 20189,
     "css": 39862
    },
@@ -602,9 +602,9 @@
    "desc": "Spatial analysis and resettlement planning support for a metropolitan services improvement programme, covering thousands of affected households.",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 844192,
+   "bytes": 844296,
    "initial": {
-    "total": 844192,
+    "total": 844296,
     "js": 20189,
     "css": 39862
    },
@@ -618,9 +618,9 @@
    "desc": "Comprehensive hydrogeological survey for an international NGO, guiding rural water access infrastructure, supporting underserved communities across Kenya's",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 880524,
+   "bytes": 880548,
    "initial": {
-    "total": 880524,
+    "total": 880548,
     "js": 20189,
     "css": 39862
    },
@@ -634,9 +634,9 @@
    "desc": "Full GIS-based asset inventory and network digitization for a major water utility, enabling proactive maintenance and dramatically reducing non-revenue wat",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 599573,
+   "bytes": 599617,
    "initial": {
-    "total": 599573,
+    "total": 599617,
     "js": 20189,
     "css": 39862
    },
@@ -650,9 +650,9 @@
    "desc": "Full GIS asset registry and utility network model for a national water development agency, mapping 5 dams (113.1M m³ capacity), 12 treatment plants, and 1,",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 893911,
+   "bytes": 894025,
    "initial": {
-    "total": 893911,
+    "total": 894025,
     "js": 20189,
     "css": 39862
    },
@@ -666,9 +666,9 @@
    "desc": "Real-time Business Intelligence Platform for a county government health department: baseline survey and geo-mapping of 178 health facilities across 5 PCNs,",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 621000,
+   "bytes": 621104,
    "initial": {
-    "total": 621000,
+    "total": 621104,
     "js": 20189,
     "css": 39862
    },
@@ -698,9 +698,9 @@
    "desc": "Nationwide GIS platform integrating IoT sensors, real-time traffic, utilities, and environmental data for smart city management and government decision-mak",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 703798,
+   "bytes": 703842,
    "initial": {
-    "total": 703798,
+    "total": 703842,
     "js": 20189,
     "css": 39862
    },
@@ -714,9 +714,9 @@
    "desc": "Real-time GIS system tracking disease outbreaks across national borders, integrating health, mobility, and climate data for early warning and response.",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 566033,
+   "bytes": 566077,
    "initial": {
-    "total": 566033,
+    "total": 566077,
     "js": 20189,
     "css": 39862
    },
@@ -730,9 +730,9 @@
    "desc": "Built a full county-level SDI with geoportal, asset registers, and executive dashboards for land, water, and public health management, serving county gover",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 708202,
+   "bytes": 708246,
    "initial": {
-    "total": 708202,
+    "total": 708246,
     "js": 20189,
     "css": 39862
    },
@@ -746,9 +746,9 @@
    "desc": "Secure, spatially-indexed land ownership platform providing transparent parcel records, title history, and boundary data for millions of registered parcels",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 631864,
+   "bytes": 631908,
    "initial": {
-    "total": 631864,
+    "total": 631908,
     "js": 20189,
     "css": 39862
    },
@@ -778,9 +778,9 @@
    "desc": "Multi-decade land cover change detection and urban growth modelling for a fast-growing metropolitan region, informing city-wide planning and infrastructure",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 582917,
+   "bytes": 582961,
    "initial": {
-    "total": 582917,
+    "total": 582961,
     "js": 20189,
     "css": 39862
    },
@@ -794,9 +794,9 @@
    "desc": "Airborne LiDAR data acquisition and processing delivering bare-earth DTMs and high-density point clouds for geological assessment and pipeline route planni",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 569014,
+   "bytes": 569058,
    "initial": {
-    "total": 569014,
+    "total": 569058,
     "js": 20189,
     "css": 39862
    },
@@ -826,7 +826,7 @@
    "desc": "OrionGIS is an AI-powered geospatial workspace: ask questions in plain words, get finished maps and analysis, collect from the field and run live dashboards.",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 1508704,
+   "bytes": 1519346,
    "initial": {
     "total": 1508704,
     "js": 20189,
@@ -1450,9 +1450,9 @@
    "desc": "Orion TerraMetrics combines geospatial engineering, Earth observation, artificial intelligence and enterprise technology for governments, enterprises and development institutions.",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 1513296,
+   "bytes": 1513366,
    "initial": {
-    "total": 820536,
+    "total": 820606,
     "js": 20189,
     "css": 39862
    },
@@ -1482,9 +1482,9 @@
    "desc": "Every investment, permit and design starts with the ground truth. Our surveyors and drone pilots measure it to the centimetre, so engineers, lawyers and bo",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 506742,
+   "bytes": 506786,
    "initial": {
-    "total": 205998,
+    "total": 206042,
     "js": 20189,
     "css": 39862
    },
@@ -1498,9 +1498,9 @@
    "desc": "Where should the next branch, clinic or pipeline go? Who is affected, what is changing, what should happen next? We turn location data into clear, defensib",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 346839,
+   "bytes": 346883,
    "initial": {
-    "total": 346839,
+    "total": 346883,
     "js": 20189,
     "css": 39862
    },
@@ -1594,9 +1594,9 @@
    "desc": "Ministries, counties and agencies use our surveys, registries and platforms to plan, administer land and serve citizens with data they can defend.",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 598969,
+   "bytes": 599013,
    "initial": {
-    "total": 448911,
+    "total": 448955,
     "js": 20189,
     "css": 39862
    },
@@ -1610,9 +1610,9 @@
    "desc": "Engineers and contractors rely on our survey control, LiDAR and asset data from feasibility to handover.",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 536969,
+   "bytes": 537013,
    "initial": {
-    "total": 536969,
+    "total": 537013,
     "js": 20189,
     "css": 39862
    },
@@ -1834,9 +1834,9 @@
    "desc": "Institutions Orion TerraMetrics works with: county governments, national agencies, health networks, universities and enterprises.",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 543621,
+   "bytes": 543725,
    "initial": {
-    "total": 543621,
+    "total": 543725,
     "js": 20189,
     "css": 39862
    },
@@ -1850,9 +1850,9 @@
    "desc": "Projects delivered by Orion TerraMetrics: surveys, LiDAR, location analytics, Earth observation, digital operations and data platforms.",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 722641,
+   "bytes": 722685,
    "initial": {
-    "total": 349743,
+    "total": 349787,
     "js": 20189,
     "css": 39862
    },
@@ -1866,9 +1866,9 @@
    "desc": "The 41 hospitals and health centres of a faith-based health network report monthly outpatient and inpatient data on OrionGIS mobile forms. Live dashboards ",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 454325,
+   "bytes": 454369,
    "initial": {
-    "total": 426251,
+    "total": 426295,
     "js": 20189,
     "css": 39862
    },
@@ -1898,9 +1898,9 @@
    "desc": "Full-area LiDAR and photogrammetric mapping for a 199.98-acre industrial park, delivering DEMs, DSMs, and orthomosaics with RTK/GCP ground control to suppo",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 525495,
+   "bytes": 525539,
    "initial": {
-    "total": 495043,
+    "total": 495087,
     "js": 20189,
     "css": 39862
    },
@@ -1914,9 +1914,9 @@
    "desc": "Directed a detailed 12-acre campus tree inventory and topographic survey for a design firm: spatial datasets for environmental management and campus develo",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 510555,
+   "bytes": 510599,
    "initial": {
-    "total": 478387,
+    "total": 478431,
     "js": 20189,
     "css": 39862
    },
@@ -1930,9 +1930,9 @@
    "desc": "Construction setting-out and building surveys for residential developments, providing precise control for foundation works, structural alignment, and finis",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 514803,
+   "bytes": 514847,
    "initial": {
-    "total": 514803,
+    "total": 514847,
     "js": 20189,
     "css": 39862
    },
@@ -1946,9 +1946,9 @@
    "desc": "UAV-based LiDAR and thermal imaging of a 4km high-voltage transmission corridor, identifying heat stress, insulator defects, conductor sagging, and encroac",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 525647,
+   "bytes": 525691,
    "initial": {
-    "total": 495195,
+    "total": 495239,
     "js": 20189,
     "css": 39862
    },
@@ -1962,9 +1962,9 @@
    "desc": "Precision UAV LiDAR surveys with ground control for accurate bulk material stockpile volume computation, supporting production tracking and inventory manag",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 525613,
+   "bytes": 525657,
    "initial": {
-    "total": 495161,
+    "total": 495205,
     "js": 20189,
     "css": 39862
    },
@@ -1978,9 +1978,9 @@
    "desc": "Comprehensive surveys for a 7km industrial road project: OGL topographic surveys, geometric design support, setting-out, excavation control, and finished l",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 515714,
+   "bytes": 515758,
    "initial": {
-    "total": 515714,
+    "total": 515758,
     "js": 20189,
     "css": 39862
    },
@@ -1994,9 +1994,9 @@
    "desc": "Complete asset inventory and topographic survey of a major urban road corridor for infrastructure planning and capital works programming.",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 516223,
+   "bytes": 516322,
    "initial": {
-    "total": 484055,
+    "total": 484154,
     "js": 20189,
     "css": 39862
    },
@@ -2010,9 +2010,9 @@
    "desc": "High-resolution UAV mapping for land registration and title adjudication in peri-urban Kenya, enabling systematic land tenure documentation at scale.",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 505768,
+   "bytes": 505812,
    "initial": {
-    "total": 495126,
+    "total": 495170,
     "js": 20189,
     "css": 39862
    },
@@ -2026,9 +2026,9 @@
    "desc": "Spatial analysis and resettlement planning support for a metropolitan services improvement programme, covering thousands of affected households.",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 490918,
+   "bytes": 491022,
    "initial": {
-    "total": 462844,
+    "total": 462948,
     "js": 20189,
     "css": 39862
    },
@@ -2042,9 +2042,9 @@
    "desc": "Comprehensive hydrogeological survey for an international NGO, guiding rural water access infrastructure, supporting underserved communities across Kenya's",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 560426,
+   "bytes": 560450,
    "initial": {
-    "total": 515488,
+    "total": 515512,
     "js": 20189,
     "css": 39862
    },
@@ -2058,9 +2058,9 @@
    "desc": "Full GIS-based asset inventory and network digitization for a major water utility, enabling proactive maintenance and dramatically reducing non-revenue wat",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 499221,
+   "bytes": 499265,
    "initial": {
-    "total": 499221,
+    "total": 499265,
     "js": 20189,
     "css": 39862
    },
@@ -2074,9 +2074,9 @@
    "desc": "Full GIS asset registry and utility network model for a national water development agency, mapping 5 dams (113.1M m³ capacity), 12 treatment plants, and 1,",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 516109,
+   "bytes": 516223,
    "initial": {
-    "total": 503965,
+    "total": 504079,
     "js": 20189,
     "css": 39862
    },
@@ -2090,9 +2090,9 @@
    "desc": "Real-time Business Intelligence Platform for a county government health department: baseline survey and geo-mapping of 178 health facilities across 5 PCNs,",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 472220,
+   "bytes": 472324,
    "initial": {
-    "total": 450860,
+    "total": 450964,
     "js": 20189,
     "css": 39862
    },
@@ -2122,9 +2122,9 @@
    "desc": "Nationwide GIS platform integrating IoT sensors, real-time traffic, utilities, and environmental data for smart city management and government decision-mak",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 479752,
+   "bytes": 479796,
    "initial": {
-    "total": 479752,
+    "total": 479796,
     "js": 20189,
     "css": 39862
    },
@@ -2138,9 +2138,9 @@
    "desc": "Real-time GIS system tracking disease outbreaks across national borders, integrating health, mobility, and climate data for early warning and response.",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 443823,
+   "bytes": 443867,
    "initial": {
-    "total": 422463,
+    "total": 422507,
     "js": 20189,
     "css": 39862
    },
@@ -2154,9 +2154,9 @@
    "desc": "Built a full county-level SDI with geoportal, asset registers, and executive dashboards for land, water, and public health management, serving county gover",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 484156,
+   "bytes": 484200,
    "initial": {
-    "total": 484156,
+    "total": 484200,
     "js": 20189,
     "css": 39862
    },
@@ -2170,9 +2170,9 @@
    "desc": "Secure, spatially-indexed land ownership platform providing transparent parcel records, title history, and boundary data for millions of registered parcels",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 484174,
+   "bytes": 484218,
    "initial": {
-    "total": 484174,
+    "total": 484218,
     "js": 20189,
     "css": 39862
    },
@@ -2202,9 +2202,9 @@
    "desc": "Multi-decade land cover change detection and urban growth modelling for a fast-growing metropolitan region, informing city-wide planning and infrastructure",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 517593,
+   "bytes": 517637,
    "initial": {
-    "total": 506951,
+    "total": 506995,
     "js": 20189,
     "css": 39862
    },
@@ -2218,9 +2218,9 @@
    "desc": "Airborne LiDAR data acquisition and processing delivering bare-earth DTMs and high-density point clouds for geological assessment and pipeline route planni",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 495106,
+   "bytes": 495150,
    "initial": {
-    "total": 462938,
+    "total": 462982,
     "js": 20189,
     "css": 39862
    },

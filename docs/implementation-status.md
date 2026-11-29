@@ -10,7 +10,7 @@ Baseline evidence: `docs/w0-baseline.md`. Strategy alignment (Brand & Voice Guid
 
 **Complete (checked, evidence below)**
 - Release-safe build: one renderer per page type, atomic releases with rollback command, portable QA that fails on blockers (R01, R07). Production build refuses while policies or placeholder photos are unapproved.
-- Spec homepage, navigation, solution, industry, portfolio, events and vacancy templates are built. Preview: https://orionterrametrics.com/company/ (noindex), republished 19:14 UTC from 251a4bf7.
+- Spec homepage, navigation, solution, industry, portfolio, events and vacancy templates are built. Preview: https://orionterrametrics.com/company/ (noindex), republished 19:55 UTC (release 20261129T194806401456Z, from ccfd3364; pipeline QA 0 blockers, interactions 9/9, keyboard 27/27).
 - QA: 89 pages at all six spec viewports (320, 390, 768, 1024, 1440, 1920), **0 blockers**, axe WCAG 2.2 AA on every page (Chromium only).
 - **Cross-browser:** interaction tests 9/9 in **Chromium 153, Firefox 141 and WebKit 26** (`redesign/reports/matrix/`).
 - **Automated keyboard checks** (not a screen-reader pass): 27/27 in all three engines at 1440, 1180 and 1024 px. They found and fixed 6 bugs: mega menu stayed open on Tab, dead rail arrows, rail misaligned at ≥1320 px (it also made an old test pass falsely), Firefox rail arrow keys, unnamed rails, no Home/End on tabs.
