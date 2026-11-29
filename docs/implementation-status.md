@@ -30,6 +30,7 @@ Baseline evidence: `docs/w0-baseline.md`. Strategy alignment (Brand & Voice Guid
 - **T02: where the CMS/corporate API lives.** Recommendation: a separate small service with its own database (`docs/cms-plan.md` §5).
 - Sign-offs in `redesign/content/approvals.json` (all 12 items are draft or review): logos and display permissions, case metrics (incl. 41 vs 42 facilities), differentiation and brand claims, mission, policies (legal), recruitment process (HR), solution copy (technical leads), case write-ups (project leads), real photography incl. an authentic 1920 px+ aerial hero (marketing).
 - Verified equipment list (operations); OrionGIS product naming; analytics and consent choice; attribution audit of named projects (P04).
+- Note: `clients.html` listed client names without a gate. It is now gated by `home.logos`, and five image URLs that identified clients were renamed.
 - Approval to merge PR #2, then staging (W7) and production (W8). Nothing is merged and orionterrametrics.co.ke is untouched.
 
 Status values: **pass** (evidence recorded), **partial** (some parts done; what remains is listed), **blocked** (owner or dependency named), **not started**, **n/a** (rationale given). Nothing is marked pass on the strength of an automated scan alone where the spec asks for manual or human checks.
@@ -74,7 +75,7 @@ python3 build.py --rollback                                       # switch dist 
 | ID | Status | Evidence / blocker |
 |---|---|---|
 | H01 hero | partial | Copy, eyebrow and CTAs exactly as specified. Image: no authentic high-resolution aerial photo in the repository (largest real photo 1493 px). Uses NASA public-domain Rift Valley image, captioned as illustrative. Blocked on A01 (marketing) |
-| H02 logos | blocked | Static strip labelled "Clients and partners" directly after the hero; gated `home.logos` until relationships and permissions are confirmed (management) |
+| H02 logos | blocked | Static strip labelled "Clients and partners" directly after the hero; gated `home.logos` until relationships and permissions are confirmed (management). The name and logo grid on `clients.html` was **not** gated before; it now sits behind the same key, and production shows a one-line pointer to the portfolio instead. Five image files whose names identified clients or programmes were renamed to neutral names (URLs and OG images included) |
 | H03 capabilities | pass | Four cards, 4/2/1 columns, images from project work, links to solution pages |
 | H04 sectors | pass | Six tiles; each shows published-project count or "Potential applications"; all-industries link |
 | H05 cases | partial | Featured split (challenge, outcome) + two cards. Metrics gated `project.metrics` (unverified) |
