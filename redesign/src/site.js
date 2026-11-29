@@ -9,7 +9,7 @@
   });
   document.addEventListener("click",function(e){if(!e.target.closest(".nav"))closeAll();});
   // Tab out of an open menu closes it
-  document.addEventListener("focusin",function(e){if(!e.target.closest(".nav > li"))closeAll();});
+  document.addEventListener("focusin",function(e){var li=e.target.closest(".nav > li");if(!li){closeAll();return;}var own=li.querySelector(".nav-top");tops.forEach(function(b){if(b!==own&&b.getAttribute("aria-expanded")==="true")closeAll(own);});});
   document.addEventListener("keydown",function(e){if(e.key!=="Escape")return;var open=tops.filter(function(b){return b.getAttribute("aria-expanded")==="true"})[0];closeAll();if(open)open.focus();});
   // Mobile drawer: scroll lock, focus into the drawer, Escape and toggle close it and return focus.
   var mt=document.querySelector(".menu-toggle"),drawer=document.getElementById("main-nav");
@@ -105,8 +105,14 @@
     a.addEventListener("mouseenter",show);a.addEventListener("focus",show);});}
   // Project rails (R04): each pair of arrows scrolls only the rail in its own section.
   var reduce=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
+  // Arrows are hidden when the rail does not overflow, and aria-disabled (still focusable) at either end.
   [].forEach.call(document.querySelectorAll("[data-scroll]"),function(b){var sec=b.closest("section"),rail=sec&&sec.querySelector(".rail");
-    b.addEventListener("click",function(){if(!rail)return;var w=rail.querySelector("li");rail.scrollBy({left:(+b.dataset.scroll)*((w?w.offsetWidth:400)+22)*2,behavior:reduce?"auto":"smooth"});});});
+    b.addEventListener("click",function(){if(!rail||b.getAttribute("aria-disabled")==="true")return;var w=rail.querySelector("li");rail.scrollBy({left:(+b.dataset.scroll)*((w?w.offsetWidth:400)+22)*2,behavior:reduce?"auto":"smooth"});});});
+  [].forEach.call(document.querySelectorAll(".rail"),function(rail){var sec=rail.closest("section"),bs=sec?[].slice.call(sec.querySelectorAll("[data-scroll]")):[];if(!bs.length)return;
+    function upd(){var max=rail.scrollWidth-rail.clientWidth,fits=max<=1;bs.forEach(function(b){b.hidden=fits;var end=+b.dataset.scroll<0?rail.scrollLeft<=1:rail.scrollLeft>=max-1;b.setAttribute("aria-disabled",String(!fits&&end));});}
+    rail.addEventListener("scroll",upd,{passive:true});window.addEventListener("resize",upd);window.addEventListener("load",upd);if(window.ResizeObserver)new ResizeObserver(upd).observe(rail);upd();});
+  // Arrow keys on a focused rail move one card (engines differ on keyboard scrolling with mandatory snap).
+  [].forEach.call(document.querySelectorAll(".rail"),function(rail){rail.addEventListener("keydown",function(e){if(e.target!==rail||(e.key!=="ArrowRight"&&e.key!=="ArrowLeft"))return;e.preventDefault();var w=rail.querySelector("li");rail.scrollBy({left:(e.key==="ArrowRight"?1:-1)*((w?w.offsetWidth:300)+22),behavior:reduce?"auto":"smooth"});});});
 })();
 (function(){
   // "Talk to us" launcher

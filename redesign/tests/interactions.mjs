@@ -100,13 +100,19 @@ await test('P04 portfolio filters: URL state, count, AND across groups, empty st
   ok(await visible() === await pg.$$eval('[data-pf-grid] > a', a => a.length), 'unknown filter values should be ignored');
 });
 
-await test('R04 rails: arrows scroll only their own rail', null, async pg => {
+await test('R04 rails: arrows scroll only their own rail; arrows hidden when the rail fits', null, async pg => {
+  await pg.goto(BASE + 'surveying.html', { waitUntil: 'networkidle' });
+  const sec = pg.locator('section.work').first();
+  const all0 = await pg.$$eval('.rail', r => r.map(x => x.scrollLeft));
+  ok(await sec.locator('.rail').evaluate(r => r.scrollLeft) === 0, 'rail does not start at its first card');
+  ok(await sec.locator('[data-scroll="-1"]').getAttribute('aria-disabled') === 'true', 'Previous should be aria-disabled at the start');
+  await sec.locator('[data-scroll="1"]').click(); await pg.waitForTimeout(900);
+  const own = await sec.locator('.rail').evaluate(r => r.scrollLeft); ok(own > 100, 'Next did not scroll its own rail: ' + own);
+  const all1 = await pg.$$eval('.rail', r => r.map(x => x.scrollLeft));
+  ok(all1.filter((l, k) => l !== all0[k]).length === 1, 'expected exactly one rail to move: ' + JSON.stringify([all0, all1]));
+  ok(await sec.locator('[data-scroll="-1"]').getAttribute('aria-disabled') === 'false', 'Previous still disabled after scrolling');
   await pg.goto(BASE + 'technology.html', { waitUntil: 'networkidle' });
-  const rails = await pg.$$('.rail'); ok(rails.length >= 2, 'need two rails on the technology page');
-  const sec = pg.locator('section:has([data-scroll])').first();
-  await sec.locator('[data-scroll="1"]').click(); await pg.waitForTimeout(400);
-  const lefts = await pg.$$eval('.rail', r => r.map(x => x.scrollLeft));
-  ok(lefts.filter(l => l > 0).length === 1, 'expected exactly one rail to scroll, got ' + JSON.stringify(lefts));
+  ok(await pg.$$eval('section.work [data-scroll]', b => b.every(x => x.hidden)), 'arrows shown on a rail that does not overflow');
 });
 
 await test('D05 style guide tabs: arrow keys, Home/End, one panel visible, scoped to its tablist', null, async pg => {

@@ -259,7 +259,7 @@ a.card{text-decoration:none;color:inherit} a.card:hover{border-color:var(--navy)
 .work-head h2{margin:0} .work-head p{margin:var(--s2) 0 0}
 .work-nav{display:flex;gap:var(--s2);align-items:center}
 .rail{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(280px,340px);gap:var(--gap);overflow-x:auto;scroll-snap-type:x mandatory;list-style:none;margin:0;padding:0 var(--gutter) var(--s4);scroll-padding:0 var(--gutter)}
-@media (min-width:1320px){.rail{padding-left:calc((100vw - var(--max))/2 + var(--gutter))}}
+@media (min-width:1320px){.rail{padding-left:calc((100vw - var(--max))/2 + var(--gutter));scroll-padding-left:calc((100vw - var(--max))/2 + var(--gutter))}}
 .rail > li{scroll-snap-align:start}
 .rail-wide{grid-auto-columns:minmax(300px,440px)}
 .rail-wide figure img{border-radius:var(--radius);aspect-ratio:4/3;object-fit:cover}
@@ -453,3 +453,5 @@ a.card{text-decoration:none;color:inherit} a.card:hover{border-color:var(--navy)
 .table-wrap{max-width:100%;overflow-x:auto} .data-table{border-collapse:collapse;width:100%;min-width:480px} .data-table caption{text-align:left;font-weight:700;margin-bottom:var(--s2)}
 .data-table th,.data-table td{border-bottom:1px solid var(--border);padding:var(--s3);text-align:left} .data-table thead th{border-bottom:2px solid var(--navy)}
 .hint{color:var(--muted);font-size:.875rem;margin:var(--s1) 0 0}
+.icon-btn[hidden]{display:none}
+.icon-btn[aria-disabled=true]{opacity:.45;cursor:default}

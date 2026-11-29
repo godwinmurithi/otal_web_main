@@ -5,7 +5,7 @@ PASS D04 mobile drawer: opens, locks scroll, Escape closes
 PASS H06 technology tabs: arrow keys move selection, one panel visible, no autoplay
 PASS R04 contact prefill: allowlisted value selects, malformed and unknown values are ignored
 PASS P04 portfolio filters: URL state, count, AND across groups, empty state, clear all
-PASS R04 rails: arrows scroll only their own rail
+PASS R04 rails: arrows scroll only their own rail; arrows hidden when the rail fits
 PASS D05 style guide tabs: arrow keys, Home/End, one panel visible, scoped to its tablist
 PASS W2 case pages: full write-up renders; unwritten case shows "Case write-up to come" in preview
 firefox: 9/9 passed

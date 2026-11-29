@@ -71,7 +71,7 @@ def clean_article(html):
 
 def rail(projects, title="Selected projects", sub="", link=("All projects","portfolio.html")):
     slides = "".join(f'<li>{pcard(p)}</li>' for p in projects)
-    return f'''<section class="section work"><div class="wrap"><div class="work-head"><div><h2>{e(title)}</h2>{f"<p>{e(sub)}</p>" if sub else ""}</div><div class="work-nav"><button class="icon-btn" data-scroll="-1" aria-label="Previous">←</button><button class="icon-btn" data-scroll="1" aria-label="Next">→</button><a class="arrow-link" href="{u(link[1])}">{e(link[0])}</a></div></div></div><ul class="rail" tabindex="0">{slides}</ul></section>'''
+    return f'''<section class="section work"><div class="wrap"><div class="work-head"><div><h2>{e(title)}</h2>{f"<p>{e(sub)}</p>" if sub else ""}</div><div class="work-nav"><button class="icon-btn" data-scroll="-1" aria-label="Previous">←</button><button class="icon-btn" data-scroll="1" aria-label="Next">→</button><a class="arrow-link" href="{u(link[1])}">{e(link[0])}</a></div></div></div><ul class="rail" tabindex="0" aria-label="{e(title)}">{slides}</ul></section>'''
 
 def statement(big, small="", link=None, id=None):
     return f'<section class="section stmt stmt-sm"{f" id={id}" if id else ""}><div class="wrap stmt-grid"><h2 class="stmt-h">{big}</h2><div class="stmt-p">{f"<p>{e(small)}</p>" if small else ""}{f"<a class=arrow-link href={chr(34)+u(link[1])+chr(34)}>{e(link[0])}</a>" if link else ""}</div></div></section>'
