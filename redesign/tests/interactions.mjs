@@ -1,12 +1,23 @@
-// Interaction tests (R04, R05, D04, H06, P04). Exit 1 on any failure.  node interactions.mjs
-import { chromium } from 'playwright-core';
+// Interaction tests (R04, R05, D04, H06, P04, D05 tabs, W2 case pages). Exit 1 on any failure.
+//   node interactions.mjs                 (chromium headless shell from the shared cache)
+//   BROWSER=firefox node interactions.mjs (firefox/webkit from PLAYWRIGHT_BROWSERS_PATH, default /root/.cache/ms-playwright-corp)
+// Never run `playwright install` into the shared ~/.cache/ms-playwright from these tests: it deletes other versions' browsers.
 import os from 'node:os'; import fs from 'node:fs'; import path from 'node:path';
 import { start } from './serve.mjs';
 
-const cache = path.join(os.homedir(), '.cache/ms-playwright');
-const exe = process.env.CHROME || fs.readdirSync(cache).sort().reverse().map(d => path.join(cache, d, 'chrome-headless-shell-linux64/chrome-headless-shell')).find(fs.existsSync);
+const ENGINE = process.env.BROWSER || 'chromium';
+if (!['chromium', 'firefox', 'webkit'].includes(ENGINE)) { console.error('BROWSER must be chromium, firefox or webkit'); process.exit(2); }
+if (ENGINE !== 'chromium') process.env.PLAYWRIGHT_BROWSERS_PATH ||= '/root/.cache/ms-playwright-corp';
+const pw = await import('playwright-core');
+let launchOpts = {};
+if (ENGINE === 'chromium') {
+  const cache = path.join(os.homedir(), '.cache/ms-playwright');
+  const exe = process.env.CHROME || fs.readdirSync(cache).sort().reverse().map(d => path.join(cache, d, 'chrome-headless-shell-linux64/chrome-headless-shell')).find(fs.existsSync);
+  launchOpts = { executablePath: exe };
+}
 const srv = await start(0); const BASE = `http://127.0.0.1:${srv.address().port}${process.env.BASE || '/company/'}`;
-const browser = await chromium.launch({ executablePath: exe });
+const browser = await pw[ENGINE].launch(launchOpts);
+console.log(`engine ${ENGINE} ${browser.version()}`);
 const results = [];
 async function test(name, vp, fn) {
   const ctx = await browser.newContext({ viewport: vp || { width: 1440, height: 900 } }); const pg = await ctx.newPage(); const errs = [];
@@ -98,8 +109,41 @@ await test('R04 rails: arrows scroll only their own rail', null, async pg => {
   ok(lefts.filter(l => l > 0).length === 1, 'expected exactly one rail to scroll, got ' + JSON.stringify(lefts));
 });
 
+await test('D05 style guide tabs: arrow keys, Home/End, one panel visible, scoped to its tablist', null, async pg => {
+  await pg.goto(BASE + 'styleguide.html', { waitUntil: 'networkidle' });
+  const sel = () => pg.$$eval('#sgt-1, #sgt-2, #sgt-3', b => b.map(x => x.getAttribute('aria-selected')).join());
+  const panels = () => pg.$$eval('#sgp-1, #sgp-2, #sgp-3', p => p.filter(x => !x.hidden && getComputedStyle(x).display !== 'none').map(x => x.id).join());
+  const techBefore = await pg.$$eval('[role=tab][aria-selected=true]', b => b.length);
+  await pg.focus('#sgt-1'); await pg.keyboard.press('ArrowRight');
+  ok(await sel() === 'false,true,false', 'ArrowRight did not select tab 2: ' + await sel());
+  ok(await pg.evaluate(() => document.activeElement.id === 'sgt-2'), 'focus did not move to tab 2');
+  ok(await panels() === 'sgp-2', 'expected only panel 2 visible, got ' + await panels());
+  ok(await pg.getAttribute('#sgt-2', 'tabindex') !== '-1' && await pg.getAttribute('#sgt-1', 'tabindex') === '-1', 'roving tabindex not updated');
+  await pg.keyboard.press('ArrowLeft'); await pg.keyboard.press('ArrowLeft');
+  ok(await sel() === 'false,false,true' && await panels() === 'sgp-3', 'ArrowLeft did not wrap to the last tab');
+  await pg.keyboard.press('Home'); ok(await sel() === 'true,false,false', 'Home did not select the first tab');
+  await pg.keyboard.press('End'); ok(await sel() === 'false,false,true', 'End did not select the last tab');
+  ok(await pg.$$eval('[role=tab][aria-selected=true]', b => b.length) === techBefore, 'another tablist on the page changed selection');
+});
+
+await test('W2 case pages: full write-up renders; unwritten case shows "Case write-up to come" in preview', null, async pg => {
+  await pg.goto(BASE + 'projects/health-network-facility-reporting.html', { waitUntil: 'networkidle' });
+  const h2 = await pg.$$eval('main h2', h => h.map(x => x.textContent.trim()));
+  for (const want of ['The challenge', 'Our approach', 'Deliverables', 'Results'])
+    ok(h2.includes(want), `section "${want}" missing on health-network-facility-reporting`);
+  ok(!h2.includes('Case write-up to come'), 'written case still shows the placeholder');
+  for (const want of ['The challenge', 'Our approach']) {
+    const body = await pg.evaluate(t => { const h = [...document.querySelectorAll('main h2')].find(x => x.textContent.trim() === t); const n = h && (h.nextElementSibling || h.parentElement.nextElementSibling); return n ? n.textContent.trim().length : 0; }, want);
+    ok(body > 20, `section "${want}" has no body text`);
+  }
+  await pg.goto(BASE + 'projects/industrial-park-lidar.html', { waitUntil: 'networkidle' });
+  const h2b = await pg.$$eval('main h2', h => h.map(x => x.textContent.trim()));
+  ok(h2b.includes('Case write-up to come'), 'industrial-park-lidar should show "Case write-up to come" in preview');
+  ok(!h2b.includes('The challenge') && !h2b.includes('Results'), 'unwritten case renders empty challenge/results sections');
+});
+
 await browser.close(); srv.close();
 for (const [n, r] of results) console.log((r === 'pass' ? 'PASS ' : 'FAIL ') + n + (r === 'pass' ? '' : '\n     ' + r));
 const failed = results.filter(r => r[1] !== 'pass').length;
-console.log(`${results.length - failed}/${results.length} passed`);
+console.log(`${ENGINE}: ${results.length - failed}/${results.length} passed`);
 process.exit(failed ? 1 : 0);

@@ -5,7 +5,8 @@
   "description": "QA for the corporate site build. Pinned dev dependencies only; the site itself has none.",
   "scripts": {
     "qa": "node qa.mjs",
-    "interactions": "node interactions.mjs"
+    "interactions": "node interactions.mjs",
+    "matrix": "for b in chromium firefox webkit; do BROWSER=$b node interactions.mjs || exit 1; done"
   },
   "devDependencies": {
     "axe-core": "4.10.2",
