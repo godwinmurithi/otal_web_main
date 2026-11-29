@@ -439,3 +439,17 @@ a.card{text-decoration:none;color:inherit} a.card:hover{border-color:var(--navy)
 .creds{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s4);margin:var(--s5) 0 0}
 .creds div{border-top:3px solid var(--gold);padding-top:var(--s3)}
 .creds dt{font:800 1.75rem/1.1 var(--font-h);color:var(--text)} .creds dd{margin:var(--s1) 0 0;color:var(--muted);font-size:.9375rem}
+.case-story{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s8) var(--s10)}
+.case-block h2{font-size:var(--h3);margin-bottom:var(--s3)} .case-block h3{font-size:1rem;margin:var(--s5) 0 var(--s2)}
+.case-list{margin:0;padding-left:1.2em} .case-list li{margin:var(--s1) 0}
+.case-results{border-top:3px solid var(--green);padding-top:var(--s4)}
+.case-missing{border:1px dashed var(--border);border-radius:var(--radius);padding:var(--s6);max-width:760px}
+@media (max-width:900px){.case-story{grid-template-columns:1fr;gap:var(--s8)}}
+.sg-tabs [role=tablist]{display:flex;gap:var(--s2);border-bottom:1px solid var(--border);margin-bottom:var(--s4)}
+.sg-tabs [role=tab]{background:none;border:0;border-bottom:3px solid transparent;color:var(--muted);font:700 1rem var(--font-h);min-height:48px;padding:0 var(--s4);cursor:pointer;margin-bottom:-1px}
+.sg-tabs [role=tab][aria-selected=true]{color:var(--text);border-bottom-color:var(--green)}
+.pager{display:flex;flex-wrap:wrap;gap:var(--s2)} .pager a{display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;padding:0 var(--s3);border:1px solid var(--border);border-radius:var(--radius);color:var(--text);text-decoration:none}
+.pager a:hover{border-color:var(--navy)} .pager a[aria-current=page]{background:var(--navy);border-color:var(--navy);color:var(--white)}
+.table-wrap{max-width:100%;overflow-x:auto} .data-table{border-collapse:collapse;width:100%;min-width:480px} .data-table caption{text-align:left;font-weight:700;margin-bottom:var(--s2)}
+.data-table th,.data-table td{border-bottom:1px solid var(--border);padding:var(--s3);text-align:left} .data-table thead th{border-bottom:2px solid var(--navy)}
+.hint{color:var(--muted);font-size:.875rem;margin:var(--s1) 0 0}

@@ -69,9 +69,11 @@
     if(m){var a=form.querySelector("textarea[name=message]");if(a&&!a.value)a.value=m.slice(0,1000);}})();
 
   // Product showcase tabs
-  var tabs=[].slice.call(document.querySelectorAll(".show-tabs [role=tab], [data-tabs] [role=tab]"));
+  // Scoped per tablist (R04): several tab sets on one page never affect each other.
+  [].forEach.call(document.querySelectorAll(".show-tabs [role=tablist], [data-tabs] [role=tablist]"),function(list){
+  var tabs=[].slice.call(list.querySelectorAll("[role=tab]"));
   tabs.forEach(function(t){t.addEventListener("click",function(){tabs.forEach(function(x){var on=x===t;x.setAttribute("aria-selected",String(on));x.tabIndex=on?0:-1;document.getElementById(x.getAttribute("aria-controls")).hidden=!on;});});
-    t.addEventListener("keydown",function(e){var i=tabs.indexOf(t);if(e.key==="ArrowDown"||e.key==="ArrowRight"){e.preventDefault();var n=tabs[(i+1)%tabs.length];n.focus();n.click();}if(e.key==="ArrowUp"||e.key==="ArrowLeft"){e.preventDefault();var p=tabs[(i-1+tabs.length)%tabs.length];p.focus();p.click();}});});
+    t.addEventListener("keydown",function(e){var i=tabs.indexOf(t);if(e.key==="ArrowDown"||e.key==="ArrowRight"){e.preventDefault();var n=tabs[(i+1)%tabs.length];n.focus();n.click();}if(e.key==="ArrowUp"||e.key==="ArrowLeft"){e.preventDefault();var p=tabs[(i-1+tabs.length)%tabs.length];p.focus();p.click();}});});});
 
   // Enquiry forms -> OrionGIS contact endpoint
   document.querySelectorAll("form[data-enquiry]").forEach(function(form){

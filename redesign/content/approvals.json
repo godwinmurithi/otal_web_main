@@ -62,5 +62,26 @@
   "evidence": "Listed as approved claims in Orion Brand & Voice Guide v2.0 (May 2026) §1, §9.1",
   "owner": "Management",
   "needs": "Confirm the May 2026 figures are still current (projects, organisations digitised) and supply the ISO certificate (standard, scope, number, expiry) for the trust page"
+ },
+ "case.health-network-facility-reporting": {
+  "status": "review",
+  "claim": "Case write-up: challenge, approach, methodology, deliverables, results",
+  "evidence": "Drafted 2026-11-29 from the published case summary and the platform deployment (forms, roster, dashboards, annual report)",
+  "owner": "Project lead + Management",
+  "needs": "Confirm the 'before' situation (paper/spreadsheets) is accurate and the client is content with the description"
+ },
+ "case.education-department-school-reporting": {
+  "status": "review",
+  "claim": "Case write-up: challenge, approach, methodology, deliverables, results",
+  "evidence": "Drafted 2026-11-29 from the published case summary and the three dashboards (registry, monthly, termly)",
+  "owner": "Project lead + Management",
+  "needs": "Confirm the 'before' situation and that the client is content with the description"
+ },
+ "case.writeups": {
+  "status": "review",
+  "claim": "Case-study write-ups for the other 21 projects",
+  "evidence": "None in the repository: the old site's portfolio-details page is template placeholder text",
+  "owner": "Project leads",
+  "needs": "Fill content/cases.json per project (engagement, country, challenge, approach, methodology, deliverables, results)"
  }
 }

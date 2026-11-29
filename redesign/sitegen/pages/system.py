@@ -62,6 +62,21 @@ def styleguide():
 <div class="form-status ok full">Success message after the server accepts a submission.</div><div class="form-status bad full">Error message that says what to do next.</div></form>
 <h2 style="margin-top:var(--s10)">Notices and approvals</h2><p class="notice">Notice: information the reader should not miss.</p>{gate("styleguide.demo", "<p>Unapproved content: dashed gold outline in preview, omitted in production.</p>")}
 <h2 style="margin-top:var(--s10)">Accordion</h2><details class="faq"><summary>Question</summary><p>Answer.</p></details>
+<h2 style="margin-top:var(--s10)">Tabs</h2>
+<div class="sg-tabs" data-tabs><div role="tablist" aria-label="Example tabs"><button type="button" role="tab" id="sgt-1" aria-controls="sgp-1" aria-selected="true">Overview</button><button type="button" role="tab" id="sgt-2" aria-controls="sgp-2" aria-selected="false" tabindex="-1">Deliverables</button><button type="button" role="tab" id="sgt-3" aria-controls="sgp-3" aria-selected="false" tabindex="-1">FAQs</button></div>
+<div role="tabpanel" id="sgp-1" aria-labelledby="sgt-1" tabindex="0"><p>Arrow keys move between tabs; only the selected tab is in the Tab order.</p></div><div role="tabpanel" id="sgp-2" aria-labelledby="sgt-2" tabindex="0" hidden><p>Second panel.</p></div><div role="tabpanel" id="sgp-3" aria-labelledby="sgt-3" tabindex="0" hidden><p>Third panel.</p></div></div>
+<h2 style="margin-top:var(--s10)">Filters</h2>
+<form class="sg-filters"><fieldset class="pf-group"><legend>Sector</legend><label><input type="checkbox" checked> Health <span class="n">(4)</span></label><label><input type="checkbox"> Infrastructure <span class="n">(9)</span></label><label><input type="checkbox" disabled> Mining <span class="n">(0)</span></label></fieldset>
+<div class="pf-bar"><p class="pf-count" role="status">4 projects</p><button type="button" class="btn btn-secondary btn-sm">Clear all filters</button></div></form>
+<h2 style="margin-top:var(--s10)">Pagination</h2>
+<nav class="pager" aria-label="Pagination example"><a href="#sg-pager" rel="prev">Previous</a><a href="#sg-pager">1</a><a href="#sg-pager" aria-current="page">2</a><a href="#sg-pager">3</a><a href="#sg-pager" rel="next">Next</a></nav>
+<p class="muted" id="sg-pager">For long archives only. Directories with few items (portfolio, vacancies) show everything with filters instead.</p>
+<h2 style="margin-top:var(--s10)">Table</h2>
+<div class="table-wrap" role="region" aria-label="Example table" tabindex="0"><table class="data-table"><caption>Deliverables by method (example)</caption><thead><tr><th scope="col">Method</th><th scope="col">Typical output</th><th scope="col">Format</th></tr></thead><tbody><tr><th scope="row">UAV photogrammetry</th><td>Orthomosaic</td><td>GeoTIFF</td></tr><tr><th scope="row">LiDAR</th><td>DSM, DTM</td><td>LAS, GeoTIFF</td></tr><tr><th scope="row">Topographic survey</th><td>Contours, features</td><td>DWG, SHP</td></tr></tbody></table></div>
+<h2 style="margin-top:var(--s10)">File upload</h2>
+<form class="form" novalidate><div class="field full"><label for="sg-f">CV (PDF or Word, up to 5 MB)</label><input id="sg-f" type="file" accept=".pdf,.doc,.docx" aria-describedby="sg-f-h"><p class="hint" id="sg-f-h">Stored privately and seen only by the hiring team. Upload needs the corporate backend (T02), so the live forms do not offer it yet.</p></div><div class="field full invalid"><label for="sg-g">Upload with error</label><input id="sg-g" type="file" aria-invalid="true" aria-describedby="sg-g-e"><div class="err" id="sg-g-e">That file is over 5 MB. Choose a smaller file.</div></div></form>
+<h2 style="margin-top:var(--s10)">Dialog</h2>
+<p>Dialogs trap focus, close on Escape and return focus to the control that opened them. <button type="button" class="btn btn-secondary btn-sm" data-search>Open the search dialog</button></p>
 <h2 style="margin-top:var(--s10)">Empty state</h2><div class="card"><p style="margin:0"><b>No vacancies are open right now.</b> An empty state says what is missing and what to do instead.</p></div>
 </div></section>'''
     page("styleguide.html", "Style guide", "Design tokens and component states for the Orion TerraMetrics corporate site (preview only).", body, "System", index=False)
