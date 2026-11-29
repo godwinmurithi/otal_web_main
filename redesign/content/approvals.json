@@ -55,5 +55,12 @@
   "evidence": "Explanatory copy written 2026-11-29 from the spec page contracts; no equipment, SLAs or figures",
   "owner": "Technical leads",
   "needs": "Review for accuracy against how Orion actually delivers each service"
+ },
+ "brand.claims": {
+  "status": "review",
+  "claim": "Founding story and credentials: incorporated April 2025; 250+ projects delivered; 20+ years combined founding-team expertise; Kenya, Somalia, Somaliland, Zimbabwe; ISO-certified quality systems; 50+ organisations digitised",
+  "evidence": "Listed as approved claims in Orion Brand & Voice Guide v2.0 (May 2026) §1, §9.1",
+  "owner": "Management",
+  "needs": "Confirm the May 2026 figures are still current (projects, organisations digitised) and supply the ISO certificate (standard, scope, number, expiry) for the trust page"
  }
 }

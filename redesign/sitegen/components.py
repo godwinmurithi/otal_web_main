@@ -93,3 +93,9 @@ def bcard(r, big=False):
     return f'<a class="bcard{" bcard-big" if big else ""}" href="{u("blog/"+r["slug"]+"/")}" data-tags="{"|".join(r["categories"])}"><figure>{cover}</figure><div><span class="tag">{e((r["categories"] or ["Article"])[0])}</span><h3>{e(r["title"])}</h3>{f"<p>{e(r[chr(101)+chr(120)+chr(99)+chr(101)+chr(114)+chr(112)+chr(116)])}</p>" if big else ""}<span class="meta">{fdate(r["date"])} · {r["minutes"]} min read</span></div></a>'
 def news_cards(n):
     return "".join(bcard(r) for r in POSTS[:n])
+
+# Brand & Voice Guide v2 section 9.1 claims, always rendered through gate("brand.claims", ...)
+CREDENTIALS = ('<dl class="creds"><div><dt>250+</dt><dd>projects delivered since April 2025</dd></div>'
+               '<div><dt>20+ years</dt><dd>combined founding-team expertise</dd></div>'
+               '<div><dt>4 countries</dt><dd>Kenya, Somalia, Somaliland and Zimbabwe</dd></div>'
+               '<div><dt>50+</dt><dd>organisations moved from paper to platform</dd></div></dl>')

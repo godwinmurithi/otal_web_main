@@ -2,7 +2,7 @@
 
 Spec: `docs/specs/website-upgrade-2026-11-29/` (01 engineering baseline, 02 design and page contracts, 03 operations and acceptance).
 Branch: `spec-implementation` (not merged; nothing deployed to orionterrametrics.co.ke). Preview: https://orionterrametrics.com/company/ (noindex).
-Baseline evidence: `docs/w0-baseline.md`.
+Baseline evidence: `docs/w0-baseline.md`. Strategy alignment (Brand & Voice Guide v2 and the March marketing documents): `docs/strategy/positioning-digest.md`.
 
 **Latest QA (29 Nov 2026, 18:02 UTC, Chromium, 1440 and 390 px):** `node qa.mjs`: 89 public pages x 2 viewports, 109 internal links, **0 blockers** (baseline on master: 164). `node interactions.mjs`: **7/7 pass**. Homepage initial mobile load 816 KB, 19 KB JS and 38 KB CSS; heaviest page (technology) 1.09 MB. Budgets: 1.5 MB, 100 KB, 60 KB. (The 7.55 MB baseline was measured after forcing every lazy image at desktop width, so the two figures are not like for like.) Reports: `redesign/reports/qa/qa-report.json`.
 

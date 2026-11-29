@@ -2,116 +2,316 @@
  "_doc": "Solution page content per spec 02 §5 (Solutions). Explanatory copy only: no equipment lists, service levels or figures until verified. Gated by approvals key 'solutions.copy'.",
  "surveying": {
   "challenges": [
-   ["Designs built on old or incomplete data", "Engineers and architects need current levels, boundaries and existing services before they commit to a design."],
-   ["Boundary and title disputes", "Lenders, buyers and courts need boundaries established to a standard that stands up to scrutiny."],
-   ["Construction that drifts from design", "Contractors need setting-out and as-built checks at each stage so errors are caught while they are cheap to fix."]
+   [
+    "Designs built on old or incomplete data",
+    "Engineers and architects need current levels, boundaries and existing services before they commit to a design."
+   ],
+   [
+    "Boundary and title disputes",
+    "Lenders, buyers and courts need boundaries established to a standard that stands up to scrutiny."
+   ],
+   [
+    "Construction that drifts from design",
+    "Contractors need setting-out and as-built checks at each stage so errors are caught while they are cheap to fix."
+   ]
   ],
   "methods_title": "Choosing the right survey method",
   "methods": [
-   ["Topographic survey", "Ground levels, features and existing services for design and planning. Total station and GNSS on smaller or obstructed sites."],
-   ["Cadastral and boundary survey", "Establishing and documenting legal boundaries for subdivision, transfer and dispute resolution."],
-   ["Engineering survey", "Control, setting-out, excavation checks and finished-level verification during construction."],
-   ["UAV photogrammetry", "Orthomosaics and surface models over large or hard-to-reach areas where open ground allows a clear view from the air."],
-   ["UAV LiDAR", "Ground models under vegetation, dense corridors and volumes where photogrammetry cannot see the ground."]
+   [
+    "Topographic survey",
+    "Ground levels, features and existing services for design and planning. Total station and GNSS on smaller or obstructed sites."
+   ],
+   [
+    "Cadastral and boundary survey",
+    "Establishing and documenting legal boundaries for subdivision, transfer and dispute resolution."
+   ],
+   [
+    "Engineering survey",
+    "Control, setting-out, excavation checks and finished-level verification during construction."
+   ],
+   [
+    "UAV photogrammetry",
+    "Orthomosaics and surface models over large or hard-to-reach areas where open ground allows a clear view from the air."
+   ],
+   [
+    "UAV LiDAR",
+    "Ground models under vegetation, dense corridors and volumes where photogrammetry cannot see the ground."
+   ]
   ],
-  "deliverables": ["Survey reports with control and method statements", "CAD drawings and GIS layers", "Digital elevation and surface models", "Orthomosaics and point clouds", "As-built and volume reports"],
+  "deliverables": [
+   "Survey reports with control and method statements",
+   "CAD drawings and GIS layers",
+   "Digital elevation and surface models",
+   "Orthomosaics and point clouds",
+   "As-built and volume reports"
+  ],
   "quality": "Every survey is tied to documented ground control and checked independently in the office before delivery.",
   "faqs": [
-   ["Which method do I need?", "It depends on the site, the accuracy you need and what the data is for. We recommend a method after a short site assessment."],
-   ["Can you publish the results online?", "Yes. Deliverables can be published to OrionGIS so your team can view and share them after the project."]
+   [
+    "Which method do I need?",
+    "It depends on the site, the accuracy you need and what the data is for. We recommend a method after a short site assessment."
+   ],
+   [
+    "Can you publish the results online?",
+    "Yes. Deliverables can be published to OrionGIS so your team can view and share them after the project."
+   ]
   ]
  },
  "gis": {
   "challenges": [
-   ["Data in too many places", "Spreadsheets, shapefiles, reports and dashboards that do not agree with each other."],
-   ["Decisions without the location context", "Where to build, invest or deliver a service decided without seeing who and what is affected."],
-   ["Analysis that cannot be repeated", "One-off studies that nobody can update when the data changes."]
+   [
+    "Data in too many places",
+    "Surveys in spreadsheets, imagery in one system, service records in another and field data on flash drives. Nobody sees the full picture until the sources are brought into one spatial layer."
+   ],
+   [
+    "Decisions without the location context",
+    "Where to build, invest or deliver a service decided without seeing who and what is affected."
+   ],
+   [
+    "Analysis that cannot be repeated",
+    "One-off studies that nobody can update when the data changes."
+   ]
   ],
   "methods_title": "How we work",
   "methods": [
-   ["Data integration", "Bringing your records, field data and open datasets into one consistent spatial database."],
-   ["Analysis", "Suitability, accessibility, catchment, risk and change analysis matched to the question you need answered."],
-   ["Maps and dashboards", "Outputs your stakeholders can read, from printed maps to live dashboards."],
-   ["Decision support", "Findings explained with the evidence and assumptions behind them, so they can be defended."]
+   [
+    "Data integration",
+    "Bringing your records, field data and open datasets into one consistent spatial database."
+   ],
+   [
+    "Analysis",
+    "Suitability, accessibility, catchment, risk and change analysis matched to the question you need answered."
+   ],
+   [
+    "Maps and dashboards",
+    "Outputs your stakeholders can read, from printed maps to live dashboards."
+   ],
+   [
+    "Decision support",
+    "Findings explained with the evidence and assumptions behind them, so they can be defended."
+   ]
   ],
-  "deliverables": ["Integrated spatial database", "Analysis report with method and sources", "Maps and map books", "Live dashboards on OrionGIS", "Reusable workflows your team can rerun"],
+  "deliverables": [
+   "Integrated spatial database",
+   "Analysis report with method and sources",
+   "Maps and map books",
+   "Live dashboards on OrionGIS",
+   "Reusable workflows your team can rerun"
+  ],
   "faqs": [
-   ["Do we need our own GIS software?", "No. Results can be delivered on OrionGIS or in formats for the GIS software you already use."],
-   ["Can our team update the analysis later?", "Yes. We document workflows so your analysts can rerun them as data changes."]
+   [
+    "Does OrionGIS replace QGIS or ArcGIS?",
+    "No. It works alongside them. OrionGIS publishes data through open OGC services (WMS and WFS), so your analysts can keep using QGIS or ArcGIS while teams share maps and dashboards in the cloud."
+   ],
+   [
+    "Do we need our own GIS software?",
+    "No. Results can be delivered on OrionGIS or in formats for the GIS software you already use."
+   ],
+   [
+    "Can our team update the analysis later?",
+    "Yes. We document workflows so your analysts can rerun them as data changes."
+   ]
   ]
  },
  "remote-sensing": {
   "challenges": [
-   ["Large areas that cannot be visited often", "Farms, forests, corridors and catchments that change faster than field teams can inspect them."],
-   ["Evidence of change over time", "Programmes and regulators need a consistent record of what changed, where and when."],
-   ["Imagery without answers", "Raw images that need processing and interpretation before anyone can act on them."]
+   [
+    "Large areas that cannot be visited often",
+    "Farms, forests, corridors and catchments that change faster than field teams can inspect them."
+   ],
+   [
+    "Evidence of change over time",
+    "Programmes and regulators need a consistent record of what changed, where and when."
+   ],
+   [
+    "Imagery without answers",
+    "Raw images that need processing and interpretation before anyone can act on them."
+   ]
   ],
   "methods_title": "From imagery to measurement",
   "methods": [
-   ["Imagery selection", "Choosing satellite or drone imagery by resolution, revisit time, spectral bands and cost for the question being asked."],
-   ["Processing", "Correction, mosaicking and indices such as vegetation and moisture, produced the same way every time."],
-   ["Validation", "Checking results against field observations or reference data before they are reported."],
-   ["Outputs", "Maps, statistics and change reports, delivered once or on a regular schedule."]
+   [
+    "Imagery selection",
+    "Choosing satellite or drone imagery by resolution, revisit time, spectral bands and cost for the question being asked."
+   ],
+   [
+    "Processing",
+    "Correction, mosaicking and indices such as vegetation and moisture, produced the same way every time."
+   ],
+   [
+    "Validation",
+    "Checking results against field observations or reference data before they are reported."
+   ],
+   [
+    "Outputs",
+    "Maps, statistics and change reports, delivered once or on a regular schedule."
+   ]
   ],
-  "deliverables": ["Processed imagery and indices", "Land cover and change maps", "Monitoring reports and statistics", "Layers published to OrionGIS"],
+  "deliverables": [
+   "Processed imagery and indices",
+   "Land cover and change maps",
+   "Monitoring reports and statistics",
+   "Layers published to OrionGIS"
+  ],
   "faqs": [
-   ["Satellite or drone?", "Satellite suits large areas and regular monitoring; drones suit small sites that need very high detail. Many programmes use both."]
+   [
+    "Satellite or drone?",
+    "Satellite suits large areas and regular monitoring; drones suit small sites that need very high detail. Many programmes use both."
+   ]
   ]
  },
  "transformation": {
   "challenges": [
-   ["Reporting on paper or in spreadsheets", "Late, inconsistent reports that leadership cannot rely on."],
-   ["Asset records nobody trusts", "Registers that are out of date, incomplete or held by one person."],
-   ["Systems that are not adopted", "Tools bought or built but not used by the teams they were meant for."]
+   [
+    "Reporting on paper or in spreadsheets",
+    "Late, inconsistent reports that leadership cannot rely on."
+   ],
+   [
+    "Asset records nobody trusts",
+    "Registers that are out of date, incomplete or held by one person."
+   ],
+   [
+    "Systems that are not adopted",
+    "Tools bought or built but not used by the teams they were meant for."
+   ]
   ],
   "methods_title": "How a transformation runs",
   "methods": [
-   ["Discovery", "Understanding current workflows, users, data and the decisions the system must support."],
-   ["Workflow design", "Designing forms, registers and dashboards around how your teams actually work."],
-   ["Implementation", "Configuring OrionGIS, migrating data and integrating with existing systems."],
-   ["Adoption", "Training, champions and follow-up so field and office teams use the system."],
-   ["Support", "Ongoing support and improvements after go-live."]
+   [
+    "Discovery",
+    "Understanding current workflows, users, data and the decisions the system must support."
+   ],
+   [
+    "Workflow design",
+    "Designing forms, registers and dashboards around how your teams actually work."
+   ],
+   [
+    "Implementation",
+    "Configuring OrionGIS, migrating data and integrating with existing systems."
+   ],
+   [
+    "Adoption",
+    "Training, champions and follow-up so field and office teams use the system."
+   ],
+   [
+    "Support",
+    "Ongoing support and improvements after go-live."
+   ]
   ],
-  "deliverables": ["Digital field forms (Orion Collect)", "Asset or facility registry", "Live dashboards (Orion Insights)", "Training and user guides", "Support arrangement"],
+  "deliverables": [
+   "Digital field forms (Orion Collect)",
+   "Asset or facility registry",
+   "Live dashboards (Orion Insights)",
+   "Training and user guides",
+   "Support arrangement"
+  ],
   "faqs": [
-   ["Does it work offline?", "Yes. Orion Collect captures data offline on Android and syncs when a connection is available."]
+   [
+    "Does it work in the field without a signal?",
+    "Yes. Orion Collect captures data offline when field conditions require it and syncs to the cloud when a connection is available."
+   ]
   ]
  },
  "data-infrastructure": {
   "challenges": [
-   ["Every department keeps its own copy", "Duplicated, conflicting datasets and no single source of truth."],
-   ["Data that cannot be found", "Valuable datasets nobody knows exist, without descriptions or owners."],
-   ["Sharing without control", "Partners need access, but sensitive data must stay protected."]
+   [
+    "Every department keeps its own copy",
+    "Duplicated, conflicting datasets and no single source of truth."
+   ],
+   [
+    "Data that cannot be found",
+    "Valuable datasets nobody knows exist, without descriptions or owners."
+   ],
+   [
+    "Sharing without control",
+    "Partners need access, but sensitive data must stay protected."
+   ]
   ],
   "methods_title": "What a spatial data infrastructure covers",
   "methods": [
-   ["Cataloguing", "An inventory of datasets with owners, update frequency and location."],
-   ["Metadata", "Standard descriptions so users can judge whether a dataset fits their purpose."],
-   ["Interoperability", "Open standards (OGC services, common formats) so systems can exchange data."],
-   ["Access", "Role-based access for staff, partners and the public."],
-   ["Governance", "Agreed responsibilities, standards and update cycles that keep the data reliable."]
+   [
+    "Cataloguing",
+    "An inventory of datasets with owners, update frequency and location."
+   ],
+   [
+    "Metadata",
+    "Standard descriptions so users can judge whether a dataset fits their purpose."
+   ],
+   [
+    "Interoperability",
+    "Open standards (OGC services, common formats) so systems can exchange data."
+   ],
+   [
+    "Access",
+    "Role-based access for staff, partners and the public."
+   ],
+   [
+    "Governance",
+    "Agreed responsibilities, standards and update cycles that keep the data reliable."
+   ]
   ],
-  "deliverables": ["Data catalogue and geoportal", "Metadata records", "Web services for partner systems", "Access and governance framework"],
+  "deliverables": [
+   "Data catalogue and geoportal",
+   "Metadata records",
+   "Web services for partner systems",
+   "Access and governance framework"
+  ],
   "faqs": [
-   ["Can it run in our own data centre?", "Yes. OrionGIS can be hosted by Orion or deployed on your own infrastructure."]
+   [
+    "Can it run in our own data centre?",
+    "Yes. OrionGIS can be hosted by Orion or deployed on your own infrastructure."
+   ],
+   [
+    "Will it work with the GIS software we already use?",
+    "Yes. Data is published through open OGC services and common formats, so QGIS, ArcGIS and partner systems can connect directly."
+   ]
   ]
  },
  "consulting": {
   "challenges": [
-   ["Unclear where to start", "Many possible uses of location data and limited budget to test them."],
-   ["Procurement risk", "Specifying and buying systems or surveys without independent advice."],
-   ["Programmes that stall", "Initiatives that lose momentum between strategy and delivery."]
+   [
+    "Unclear where to start",
+    "Many possible uses of location data and limited budget to test them."
+   ],
+   [
+    "Procurement risk",
+    "Specifying and buying systems or surveys without independent advice."
+   ],
+   [
+    "Programmes that stall",
+    "Initiatives that lose momentum between strategy and delivery."
+   ]
   ],
   "methods_title": "How an advisory engagement runs",
   "methods": [
-   ["Scope", "Agreeing the questions, stakeholders and constraints."],
-   ["Assessment", "Reviewing current data, systems, skills and processes."],
-   ["Recommendations", "A prioritised, costed plan showing where location data will pay back first."],
-   ["Implementation support", "Help with procurement, specifications and oversight as the plan is delivered."]
+   [
+    "Scope",
+    "Agreeing the questions, stakeholders and constraints."
+   ],
+   [
+    "Assessment",
+    "Reviewing current data, systems, skills and processes."
+   ],
+   [
+    "Recommendations",
+    "A prioritised, costed plan showing where location data will pay back first."
+   ],
+   [
+    "Implementation support",
+    "Help with procurement, specifications and oversight as the plan is delivered."
+   ]
   ],
-  "deliverables": ["Assessment report", "Prioritised roadmap", "Specifications and terms of reference", "Implementation oversight"],
+  "deliverables": [
+   "Assessment report",
+   "Prioritised roadmap",
+   "Specifications and terms of reference",
+   "Implementation oversight"
+  ],
   "faqs": [
-   ["Are you tied to OrionGIS?", "No. Advice covers the options that suit your requirements, including the systems you already run."]
+   [
+    "Are you tied to OrionGIS?",
+    "No. Advice covers the options that suit your requirements, including the systems you already run."
+   ]
   ]
  }
 }

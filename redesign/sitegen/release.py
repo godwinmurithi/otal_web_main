@@ -102,7 +102,7 @@ def _switch(target):
     os.replace(tmp, DIST)                                              # atomic rename over the old symlink
 
 def write():
-    RELEASES.mkdir(exist_ok=True)
+    RELEASES.mkdir(parents=True, exist_ok=True)
     rid = datetime.datetime.now(datetime.timezone.utc).strftime("%Y%m%dT%H%M%S%fZ")
     rel = RELEASES / rid
     try:
