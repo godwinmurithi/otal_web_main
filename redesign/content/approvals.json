@@ -1,0 +1,10 @@
+{
+ "_doc": "Content register (spec A02). Status: draft | review | approved | published. Preview builds show non-approved items with a 'Pending approval' marker; production builds (PREVIEW=0) omit them. Change status only with the named owner's sign-off and record the evidence.",
+ "home.logos": {"status": "review", "claim": "Seven institutional logos shown as 'Clients and partners'", "evidence": "Logos from the current orionterrametrics.co.ke site", "owner": "Management", "needs": "Confirm each relationship, its category (client, partner, collaborator) and permission to display"},
+ "project.metrics": {"status": "review", "claim": "Case-study figures (acres, assets, parcels, households, facilities, capacity, accuracy)", "evidence": "Kept as on the current site (VERIFY.md)", "owner": "Management", "needs": "Verify each figure and attribution (company vs team experience); resolve the 41 vs 42 facility count"},
+ "home.differentiation": {"status": "review", "claim": "Field-to-enterprise delivery, methodology and proprietary technology statements", "evidence": "Links to published case studies, method pages and OrionGIS", "owner": "Management", "needs": "Approve wording"},
+ "company.mission": {"status": "draft", "claim": "Mission, vision and values", "evidence": "Proposed wording", "owner": "Management", "needs": "Approve or replace"},
+ "policies": {"status": "draft", "claim": "Privacy, cookies, terms, accessibility, security and ethics pages", "evidence": "Drafts", "owner": "Legal + management", "needs": "Legal review under the Kenya Data Protection Act, 2019"},
+ "careers.process": {"status": "draft", "claim": "Recruitment process steps", "evidence": "Proposed", "owner": "HR", "needs": "Approve"},
+ "placeholder.images": {"status": "draft", "claim": "18 placeholder photographs (ph-*.webp, Wikimedia Commons)", "evidence": "PLACEHOLDER-IMAGES.md", "owner": "Marketing", "needs": "Replace with approved Orion photography"}
+}

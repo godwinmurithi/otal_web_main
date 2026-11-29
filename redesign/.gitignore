@@ -1,6 +1,9 @@
-dist/
+dist
 __pycache__/
 *.pyc
-reports/w0/shots/
-reports/*/shots/
 .release/
+node_modules/
+releases/
+.dist-next
+reports/qa/shots/
+*-full.png

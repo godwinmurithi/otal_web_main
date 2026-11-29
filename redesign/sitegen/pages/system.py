@@ -30,14 +30,15 @@ def proposal():
 <h2>Built to stay up</h2><ul class="checks"><li>Static pages served straight from nginx: no database or container to fail, and an OrionGIS deploy cannot take the company site down.</li><li>Light pages: system-independent fonts with swap, WebP images with lazy loading, about 10 KB of JavaScript.</li><li>WCAG 2.2 AA target: keyboard menus, visible focus, skip link, labelled forms, reduced-motion support.</li><li>SEO carried over: every indexed URL (index.html, surveying.html, GIS.html, Remote-Sensing.html, Civil-Engineering.html, Utilities.html, portfolio.html, courses.html, enroll.html, Godwin-Murithi.html…) keeps its address; retired template pages redirect.</li></ul>
 <h2>What comes after the design is approved</h2><ol><li>Content sign-off: the verification register in the repository lists every claim that needs management approval.</li><li>Administration: a Company site editor in Orion Central for news, projects, vacancies and enquiries, with roles and an audit log, instead of a separate CMS.</li><li>Recruitment: vacancies with closing dates and secure CV upload.</li><li>Cutover to orionterrametrics.co.ke, with the WordPress blog migrated and 301 redirects.</li></ol>
 </div></section>'''
-    page("proposal.html","Website proposal","Research, structure and engineering decisions behind the new Orion TerraMetrics corporate website.", body, "Proposal")
+    page("proposal.html","Website proposal","Research, structure and engineering decisions behind the new Orion TerraMetrics corporate website.", body, "Proposal", index=False)
 
 def directory():
     groups = {}
     for p in PAGES:
+        if not p[7]: continue
         groups.setdefault(p[3], []).append(p)
     out = "".join(f'<div><h3>{e(g)}</h3><ul>' + "".join(f'<li><a href="{u(p[0])}">{e(p[1])}</a></li>' for p in sorted(ps, key=lambda x: x[1])) + "</ul></div>" for g, ps in groups.items())
     page("directory.html","Site directory","Every page on the Orion TerraMetrics website.", phero("Directory","Site directory","Every page on this website.",[("Directory",None)])+f'<section class="section"><div class="wrap grid g4">{out}</div></section>', "Directory")
 
 def notfound():
-    page("404.html","Page not found","The page you were looking for is not here.", phero("Error 404","We could not find that page.","It may have moved when we rebuilt the site. Try search, the site directory or one of these.",[("Not found",None)])+f'<section class="section"><div class="wrap grid g4"><a class="card" href="{u("solutions.html")}"><h3>Solutions</h3></a><a class="card" href="{u("portfolio.html")}"><h3>Our work</h3></a><a class="card" href="{u("directory.html")}"><h3>Site directory</h3></a><a class="card" href="{u("contact.html")}"><h3>Contact us</h3></a></div></section>', "Error")
+    page("404.html","Page not found","The page you were looking for is not here.", phero("Error 404","We could not find that page.","It may have moved when we rebuilt the site. Try search, the site directory or one of these.",[("Not found",None)])+f'<section class="section"><div class="wrap grid g4"><a class="card" href="{u("solutions.html")}"><h3>Solutions</h3></a><a class="card" href="{u("portfolio.html")}"><h3>Our work</h3></a><a class="card" href="{u("directory.html")}"><h3>Site directory</h3></a><a class="card" href="{u("contact.html")}"><h3>Contact us</h3></a></div></section>', "Error", index=False)

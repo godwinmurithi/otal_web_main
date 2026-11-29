@@ -1,40 +1,116 @@
-// QA: every page loads, no JS errors, no horizontal overflow, no broken internal links/images; screenshots.
-import { chromium } from '/root/shots/node_modules/playwright-core/index.mjs';
-import fs from 'fs';
-const ORIGIN = process.env.ORIGIN || 'https://orionterrametrics.com';
-const BASE = '/company/';
-const SHOTS = process.env.SHOTS || '/tmp/corp-shots';
+// Release QA (spec R07, 03 §3): every page at each viewport. Fails (exit 1) on any release-blocking defect:
+// uncaught JS errors, 4xx/5xx same-origin assets, horizontal overflow, broken internal links,
+// missing/duplicate title, description or H1, axe-core serious/critical violations.
+//
+//   node qa.mjs                         # builds nothing; serves ../dist locally on BASE
+//   ORIGIN=https://orionterrametrics.com BASE=/company/ node qa.mjs   # against a deployed preview
+//
+// Env: ORIGIN (default: local server), BASE (/company/), DIST (../dist), VIEWPORTS ("1440x900,390x844"),
+//      REPORT_DIR (../reports/qa), CHROME (browser executable; default: Playwright's cached headless shell),
+//      SHOT_PAGES (comma list of routes to screenshot; default: one of each page type), AXE (1 = run axe, default 1).
+import { chromium } from 'playwright-core';
+import fs from 'node:fs';
+import path from 'node:path';
+import os from 'node:os';
+import { fileURLToPath } from 'node:url';
+import { start } from './serve.mjs';
+
+const here = path.dirname(fileURLToPath(import.meta.url));
+const BASE = process.env.BASE || '/company/';
+const DIST = path.resolve(here, process.env.DIST || '../dist');
+const REPORT_DIR = path.resolve(here, process.env.REPORT_DIR || '../reports/qa');
+const SHOTS = path.join(REPORT_DIR, 'shots');
+const VIEWPORTS = (process.env.VIEWPORTS || '1440x900,390x844').split(',').map(v => v.split('x').map(Number));
+const AXE = process.env.AXE !== '0';
 fs.mkdirSync(SHOTS, { recursive: true });
-const pages = JSON.parse(fs.readFileSync(new URL('../dist/search-index.json', import.meta.url))).map(p => p.u);
-const browser = await chromium.launch({ executablePath: '/root/.cache/ms-playwright/chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell' });
-const problems = []; const seen = new Set(); const links = new Set();
-for (const [vw, vh, tag] of [[1440, 900, 'd'], [390, 844, 'm']]) {
+
+function findChrome() {
+  if (process.env.CHROME) return process.env.CHROME;
+  const cache = path.join(os.homedir(), '.cache/ms-playwright');
+  for (const d of fs.existsSync(cache) ? fs.readdirSync(cache).sort().reverse() : []) {
+    for (const rel of ['chrome-headless-shell-linux64/chrome-headless-shell', 'chrome-linux/chrome', 'chrome-linux64/chrome']) {
+      const p = path.join(cache, d, rel); if (fs.existsSync(p)) return p;
+    }
+  }
+  return undefined; // let Playwright decide
+}
+
+let server, ORIGIN = process.env.ORIGIN;
+if (!ORIGIN) { server = await start(0); ORIGIN = `http://127.0.0.1:${server.address().port}`; }
+const index = JSON.parse(fs.readFileSync(path.join(DIST, 'search-index.json')));
+const pages = index.map(p => p.u);
+const defaultShots = ['', 'solutions.html', 'surveying.html', 'industries.html', 'health.html', 'portfolio.html', 'technology.html', 'careers.html', 'contact.html', 'about.html', 'blog/', 'privacy.html'];
+const shotPages = new Set(process.env.SHOT_PAGES ? process.env.SHOT_PAGES.split(',') : defaultShots);
+const axeSrc = AXE ? fs.readFileSync(path.join(here, 'node_modules/axe-core/axe.min.js'), 'utf8') : '';
+
+const browser = await chromium.launch({ executablePath: findChrome() });
+const problems = []; const results = []; const links = new Set(); const meta = { title: new Map(), desc: new Map() };
+const add = (sev, where, msg) => problems.push({ sev, where, msg });
+
+for (const [vw, vh] of VIEWPORTS) {
+  const tag = `${vw}`;
   const ctx = await browser.newContext({ viewport: { width: vw, height: vh } });
   for (const p of pages) {
     const pg = await ctx.newPage(); const errs = [];
-    pg.on('pageerror', e => errs.push(e.message));
-    pg.on('response', r => { if (r.status() >= 400 && r.url().startsWith(ORIGIN + BASE)) errs.push(r.status() + ' ' + r.url()); });
-    await pg.goto(ORIGIN + BASE + p, { waitUntil: 'networkidle' });
+    pg.on('pageerror', e => errs.push('JS error: ' + e.message));
+    pg.on('response', r => { if (r.status() >= 400 && r.url().startsWith(ORIGIN + BASE)) errs.push(`HTTP ${r.status()} ${r.url()}`); });
+    const resp = await pg.goto(ORIGIN + BASE + p, { waitUntil: 'networkidle' });
+    if (!resp || resp.status() !== 200) errs.push(`page status ${resp && resp.status()}`);
     await pg.evaluate(() => document.querySelectorAll('img[loading=lazy]').forEach(i => i.loading = 'eager'));
-    await pg.evaluate(async () => { for (let y = 0; y < document.body.scrollHeight; y += 600) { scrollTo(0, y); await new Promise(r => setTimeout(r, 60)); } scrollTo(0, 0); });
+    await pg.evaluate(async () => { for (let y = 0; y < document.body.scrollHeight; y += 700) { scrollTo(0, y); await new Promise(r => setTimeout(r, 40)); } scrollTo(0, 0); });
     await pg.waitForLoadState('networkidle');
-    const ov = await pg.evaluate(() => document.documentElement.scrollWidth - innerWidth);
-    if (ov > 1) problems.push(`${tag} ${p || 'index'}: horizontal overflow ${ov}px`);
-    errs.forEach(e => problems.push(`${tag} ${p || 'index'}: ${e}`));
-    if (tag === 'd') (await pg.$$eval('a[href]', as => as.map(a => a.href))).forEach(h => links.add(h));
-    if (['', 'proposal.html', 'surveying.html', 'health.html', 'portfolio.html', 'projects/athi-water-works-registry.html', 'technology.html', 'careers.html', 'contact.html', 'about.html'].includes(p)) {
-      await pg.screenshot({ path: `${SHOTS}/${tag}-${(p || 'index').replace(/\W+/g, '_')}.png`, fullPage: true });
+    const info = await pg.evaluate(() => ({
+      overflow: document.documentElement.scrollWidth - innerWidth,
+      title: document.title, desc: document.querySelector('meta[name=description]')?.content || '',
+      h1: document.querySelectorAll('h1').length,
+      deadLinks: [...document.querySelectorAll('a')].filter(a => !a.getAttribute('href') || a.getAttribute('href') === '#').length,
+      bytes: performance.getEntriesByType('resource').reduce((s, r) => s + (r.transferSize || 0), 0) + (performance.getEntriesByType('navigation')[0]?.transferSize || 0),
+    }));
+    const where = `${tag} /${p}`;
+    if (info.overflow > 1) add('blocker', where, `horizontal overflow ${info.overflow}px`);
+    errs.forEach(e => add('blocker', where, e));
+    if (info.h1 !== 1) add('blocker', where, `${info.h1} h1 elements (expected 1)`);
+    if (info.deadLinks) add('blocker', where, `${info.deadLinks} links without a real href`);
+    if (tag === String(VIEWPORTS[0][0])) {
+      if (!info.title || !info.desc) add('blocker', where, 'missing title or description');
+      meta.title.set(info.title, [...(meta.title.get(info.title) || []), p]);
+      meta.desc.set(info.desc, [...(meta.desc.get(info.desc) || []), p]);
+      (await pg.$$eval('a[href]', as => as.map(a => a.href))).forEach(h => links.add(h));
     }
+    let axe = [];
+    if (AXE && tag === String(VIEWPORTS[0][0])) {
+      await pg.addScriptTag({ content: axeSrc });
+      axe = await pg.evaluate(async () => (await window.axe.run(document, { runOnly: ['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa'] })).violations.map(v => ({ id: v.id, impact: v.impact, n: v.nodes.length, help: v.help, target: v.nodes[0]?.target?.join(' ') })));
+      axe.filter(v => v.impact === 'serious' || v.impact === 'critical').forEach(v => add('blocker', where, `axe ${v.impact} ${v.id} x${v.n}: ${v.help} (${v.target})`));
+      axe.filter(v => v.impact !== 'serious' && v.impact !== 'critical').forEach(v => add('warning', where, `axe ${v.impact} ${v.id} x${v.n}: ${v.help}`));
+    }
+    if (shotPages.has(p)) {
+      const name = `${tag}-${(p || 'index').replace(/\W+/g, '_')}`;
+      await pg.screenshot({ path: `${SHOTS}/${name}-full.png`, fullPage: true });
+      await pg.screenshot({ path: `${SHOTS}/${name}-first.png` });
+    }
+    results.push({ viewport: tag, page: p, ...info, axe });
     await pg.close();
   }
   await ctx.close();
 }
-// internal link check
+for (const [k, ps] of meta.title) if (ps.length > 1) add('blocker', ps.join(', '), `duplicate title "${k}"`);
+for (const [k, ps] of meta.desc) if (ps.length > 1) add('blocker', ps.join(', '), `duplicate description "${k.slice(0, 60)}…"`);
+
+const checked = new Set();
 for (const h of links) {
   const url = h.split('#')[0].split('?')[0];
-  if (!url.startsWith(ORIGIN + BASE) || seen.has(url)) continue; seen.add(url);
-  const r = await fetch(url); if (r.status >= 400) problems.push('broken link ' + r.status + ' ' + url);
+  if (!url.startsWith(ORIGIN + BASE) || checked.has(url)) continue; checked.add(url);
+  const r = await fetch(url); if (r.status >= 400) add('blocker', url, `broken internal link (HTTP ${r.status})`);
 }
 await browser.close();
-console.log(`pages ${pages.length} x2 viewports, internal links ${seen.size}, problems ${problems.length}`);
-problems.forEach(p => console.log(' - ' + p));
+if (server) server.close();
+
+const blockers = problems.filter(p => p.sev === 'blocker');
+const report = { when: new Date().toISOString(), origin: ORIGIN, base: BASE, viewports: VIEWPORTS, pages: pages.length, internalLinks: checked.size, blockers: blockers.length, warnings: problems.length - blockers.length, problems, results };
+fs.writeFileSync(path.join(REPORT_DIR, 'qa-report.json'), JSON.stringify(report, null, 1));
+console.log(`pages ${pages.length} x ${VIEWPORTS.length} viewports, internal links ${checked.size}, blockers ${blockers.length}, warnings ${problems.length - blockers.length}`);
+const summary = {}; blockers.forEach(b => { const k = b.msg.replace(/\(.*\)|x\d+|\d+px|https?:\S+/g, '').trim().slice(0, 90); summary[k] = (summary[k] || 0) + 1; });
+Object.entries(summary).sort((a, b) => b[1] - a[1]).forEach(([k, n]) => console.log(`  ${String(n).padStart(4)}  ${k}`));
+console.log(`report: ${path.join(REPORT_DIR, 'qa-report.json')}  screenshots: ${SHOTS}`);
+process.exit(blockers.length ? 1 : 0);

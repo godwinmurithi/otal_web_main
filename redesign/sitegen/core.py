@@ -39,3 +39,15 @@ ICON = {
 }
 def ico(k): return f'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{ICON[k]}</svg>'
 SOL_ICON = {"surveying":"survey","gis":"map","remote-sensing":"sat","transformation":"flow","data-infrastructure":"db","consulting":"compass"}
+
+# ------------------------------------------------------------------ content approvals (A02)
+APPROVALS = json.loads((ROOT/"content/approvals.json").read_text())
+def approved(key):
+    return APPROVALS.get(key, {}).get("status") in ("approved", "published")
+def gate(key, html, inline=False):
+    """Approved content renders everywhere. Unapproved content renders only in preview builds, marked;
+    production builds omit it, so nothing unverified reaches orionterrametrics.co.ke."""
+    if approved(key): return html
+    if not PREVIEW: return ""
+    tag = "span" if inline else "div"
+    return f'<{tag} class="pending" data-approval="{e(key)}">{html}<span class="pending-flag">Pending approval</span></{tag}>'

@@ -21,5 +21,5 @@ def solutions():
         body += f'<section class="section soft"><div class="wrap"><div class="xhead"><h2>What we deliver</h2><p>Each engagement is scoped to your programme and delivered by one team.</p></div>{ruled(s["offers"])}</div></section>'
         if rel: body += rail(rel[:8], f"{s['name']} in practice", "", ("All related projects","portfolio.html#"+k))
         body += f'<section class="section soft"><div class="wrap"><div class="xhead"><h2>Sectors</h2></div><div class="chips">{"".join(f"<a href={chr(34)+u(i["file"])+chr(34)}>{e(i["name"])}</a>" for i in inds)}<a href="{u("industries.html")}">All industries →</a></div></div></section>'
-        body += platform_band() + cta(f"Talk to our {s['name'].lower()} team", "Tell us about your project. A specialist will reply within two working days.")
+        body += platform_band() + cta(f"Talk to our {s['name'].lower()} team", "Tell us about your requirements and the right specialist will get back to you.")
         page(s["file"], s["name"], s["lead"][:155], body, "Solution", True, " ".join(a for a,_ in s["offers"]))

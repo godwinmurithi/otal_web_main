@@ -1,78 +1,87 @@
+"""Homepage: spec 01 §4 (H01-H13) and 02 §4, in that order. No marquee, no auto-slider,
+no invented statistics; unverified logos and metrics go through gate() (A02)."""
 from ..core import *
 from ..layout import *
 from ..components import *
 
-HOME_IMG = {"water-agency-asset-registry":"ph-dam"}  # mockup placeholder photography
-HOME_IMG.update(PIMG)
+# H03 / 02 §4.4: four capability cards (heading, outcome, solution page, image from real project work)
+CAPABILITIES = [
+    ("Surveying & field intelligence", "Centimetre-accurate topographic, cadastral, engineering and UAV LiDAR surveys that designers, lenders and regulators can rely on.", "surveying", "roads", "LiDAR point cloud of a road interchange"),
+    ("Earth observation", "Satellite and drone imagery turned into regular, validated measurements of land, crops, water and change over time.", "remote-sensing", "remote-sensing", "Satellite image of farmland and settlements"),
+    ("GIS & spatial analytics", "Analysis that shows where to build, invest or deliver services, and who is affected, with the evidence attached.", "gis", "satellite", "Parcel boundaries mapped over aerial imagery"),
+    ("Digital transformation", "Field reporting, asset registers and dashboards moved off paper and onto one live system your teams keep using.", "transformation", "prod-insights-qa", "Live reporting dashboard in Orion Insights"),
+]
+# H04 / 02 §4.5: six sectors. Proven = we have published projects in the sector.
+SECTORS = [("Government", "government"), ("Infrastructure", "infrastructure"), ("Utilities", "energy"), ("Health", "health"), ("Agriculture", "agriculture"), ("Enterprise", None)]
+# H05: featured case first (split), then two more
+CASES = ["water-agency-asset-registry", "health-network-facility-reporting", "industrial-park-lidar"]
+# H06 / 02 §4.7: tab copy exactly as specified
+TECH_COPY = {"orionai": "AI-assisted spatial discovery, analysis and map creation.",
+             "map-studio": "Create, analyse and share spatial projects.",
+             "forms": "Collect, validate and synchronise field information.",
+             "insights": "Monitor performance through interactive dashboards.",
+             "data-hub": "Discover and access spatial datasets."}
+TECH_ORDER = ["orionai", "map-studio", "forms", "insights", "data-hub"]
+
+def metric(p):
+    return gate("project.metrics", f'<p class="case-metric"><b>{e(p[7])}</b> {e(p[8])}</p>')
 
 def home():
-    # Hero proof strip: real figures from published case studies + the live OrionGIS index.
-    # Platform scale, verified against the live OrionGIS index on 2026-11-27 (published + indexable rows).
-    proof = [("43,000+","Open datasets indexed and ready to map",None),("7M+","Mapped features across those datasets",None),
-             ("1,400+","Data publishers worldwide",None),("200+","Countries and territories covered",None)]
-    proofh = '<p class="proof-k">On the Orion platform today</p>' + "".join(f'<a href="{COM}/data" target="_blank" rel="noopener"><b>{e(n)}</b><span>{e(t)}</span></a>' for n, t, l in proof)
-    # Logo carousel: two identical runs so the CSS loop is seamless; the second run is hidden from assistive tech.
-    run = "".join(f'<li><img src="{u("assets/logos/"+f)}" alt="{e(n)}" loading="eager" height="64"></li>' for f, n in CLIENTS)
-    runb = "".join(f'<li aria-hidden="true"><img src="{u("assets/logos/"+f)}" alt="" loading="eager" height="64"></li>' for f, n in CLIENTS)
-    # Capability rows
-    stages = [("","Field data and imagery","",["surveying","remote-sensing"],"Surveys, drone mapping and satellite monitoring that give you an accurate record of your land, assets and facilities."),
-              ("","Analysis and AI","",["gis","data-infrastructure"],"Spatial analysis and OrionAI to work out where to invest, where risk is rising and which communities a service is missing."),
-              ("","Systems your teams use every day","",["transformation","consulting"],"Field forms, registries and dashboards on OrionGIS, set up for your teams and supported after handover.")]
-    stageh = "".join(f'<li><span class="num">{n}</span><div><h3>{t} <em>{e(s)}</em></h3><p>{e(d)}</p><p class="svc">' + " ".join(f'<a href="{u(SOLUTIONS[k]["file"])}">{e(SOLUTIONS[k]["name"])}</a>' for k in ks) + '</p></div></li>' for n, t, s, ks, d in stages)
-    # Sector index, two groups, image swaps on hover/focus
-    def sec(group):
-        return "".join(f'<li><a href="{u(i["file"])}" data-img="{u("assets/img/"+i["img"]+".webp")}"><b>{e(i["name"])}</b><span>{e(i["short"])}</span></a></li>' for i in INDUSTRIES.values() if i["group"] == group)
-    first = next(iter(INDUSTRIES.values()))
-    # Project carousel
-    feat = ["health-network-facility-reporting","education-department-school-reporting","water-agency-asset-registry","industrial-park-lidar","drone-land-administration","power-line-lidar-thermal","crop-health-monitoring","urban-road-corridor-assets","cement-stockpile-volumes","metropolitan-urban-expansion"]
-    slides = "".join(f'<li><a href="{u("projects/"+P[s][0]+".html")}"><figure>{img(HOME_IMG.get(s, P[s][5]), P[s][1])}</figure>{"<span class=on-og>Built on OrionGIS</span>" if s in ON_ORIONGIS else ""}<div><span class="tag">{e(P[s][2])}</span><h3>{e(P[s][1])}</h3><p class="m"><b>{e(P[s][7])}</b> {e(P[s][8])}</p></div></a></li>' for s in feat)
-    tabs = "".join(f'<button role="tab" id="t-{k}" aria-controls="p-{k}" aria-selected="{str(i==0).lower()}" tabindex="{0 if i==0 else -1}"><img src="{u("assets/logos/"+ic+".png")}" alt=""><span><b>{e(n)}</b><small>{e(d.split(":")[0].split(",")[0])}</small></span></button>' for i,(k,n,ic,sc,d,l) in enumerate(PRODUCTS))
-    panels = "".join(f'<div class="show-panel" role="tabpanel" id="p-{k}" aria-labelledby="t-{k}"{"" if i==0 else " hidden"}><figure><img src="{u("assets/img/"+sc+".webp")}" alt="{e(n)} in OrionGIS" loading="eager" decoding="async"></figure><div class="txt"><p>{e(d)}</p><a class="btn btn-ghost btn-sm" href="{COM}{l}" target="_blank" rel="noopener">See {e(n)} ↗</a></div></div>' for i,(k,n,ic,sc,d,l) in enumerate(PRODUCTS))
-    body = f'''
-<section class="hx"><div class="hx-media">{img("ph-hero","Nairobi skyline at dusk",eager=True)}</div>
-<div class="wrap hx-body"><p class="hx-kicker">Orion TerraMetrics Africa Limited</p>
-<h1>The AI-native geospatial company.</h1>
-<p class="hx-lead">We survey, map and analyse the physical world, and our AI platform OrionGIS turns that data into answers your teams can act on, for governments, utilities, banks, health networks and enterprises.</p>
-<div class="hero-actions"><a class="btn btn-primary" href="{u('contact.html?type=project')}">Discuss a project</a><a class="btn btn-ghost" href="{u('portfolio.html')}">Explore our work</a></div></div>
-<p class="hx-cap">Nairobi at dusk · placeholder photo: Nbi101, CC BY-SA 4.0</p></section>
-
-<section class="marquee" aria-label="Clients and partners"><p>Trusted by</p><div class="marquee-view"><ul class="marquee-track">{run}{runb}</ul></div></section>
-
-<section class="section stmt"><div class="wrap">
-<h2 class="stmt-h">We are building the intelligence layer for land, infrastructure and services.</h2>
-<div class="stmt-grid"><p class="stmt-p">Our surveyors, remote sensing analysts and software engineers work as one company. The data they collect feeds OrionGIS, where OrionAI combines it with more than 43,000 open datasets and returns answers with their sources attached.<br><br><a class="arrow-link" href="{u('solutions.html')}">All solutions</a></p>
-<ol class="stages">{stageh}</ol></div></div></section>
-
-<section class="sectors"><div class="wrap">
-<div class="sectors-head"><h2>Trusted across the public and private sectors</h2><p>Governments, utilities, banks, insurers, retailers, health networks and development partners rely on us to decide where to invest, build and deliver services.</p></div>
-<div class="sectors-grid"><figure class="sectors-img" aria-hidden="true"><img src="{u('assets/img/'+first['img']+'.webp')}" alt="" loading="eager"></figure>
-<div class="sectors-lists"><div><h3>Public sector and infrastructure</h3><ul>{sec("public")}</ul></div><div><h3>Enterprise and markets</h3><ul>{sec("commercial")}</ul></div></div></div>
-<p class="sectors-more">Working in another sector? <a href="{u('contact.html?type=consultation')}">Talk to us about your project.</a></p></div></section>
-
-<section class="section work"><div class="wrap"><div class="work-head"><div><h2>Recent projects</h2><p>{len(PROJECTS)} published projects for national agencies, county governments, utilities, health networks and private companies.</p></div>
-<div class="work-nav"><button class="icon-btn" data-scroll="-1" aria-label="Previous projects">←</button><button class="icon-btn" data-scroll="1" aria-label="Next projects">→</button><a class="arrow-link" href="{u('portfolio.html')}">All projects</a></div></div></div>
-<ul class="rail" tabindex="0" aria-label="Selected projects">{slides}</ul></section>
-
-<section class="platform"><div class="wrap">
-<div class="platform-head"><img src="{u('assets/logos/oriongis-wordmark-tagline-white.png')}" alt="OrionGIS" height="44"><div><h2>The AI-powered geospatial workspace.</h2><p>Ask a question in plain words and get back a finished map, analysis or dashboard. Bring your own data or start from 43,000+ open datasets, collect from the field and share securely across your organisation. One workspace for analysts, field teams and leadership.</p></div><div class="platform-cta"><a class="btn btn-primary" href="{COM}" target="_blank" rel="noopener">Open OrionGIS ↗</a><a class="btn btn-ghost" href="{COM}/signup" target="_blank" rel="noopener">Start free ↗</a></div></div>
-<div class="showcase"><div class="show-tabs" role="tablist" aria-label="OrionGIS products">{tabs}</div><div class="show-stage">{panels}</div></div></div></section>
-
-<section class="spot2"><figure>{img("ph-health","Mother and child at a hospital (placeholder photo)")}</figure><div class="spot2-txt"><p class="hx-kicker">Case study · Health</p><h2>Every health facility in a county, live on one screen.</h2><p>We geo-mapped all 178 facilities across five primary care networks, then connected monthly inpatient and outpatient reporting from mobile forms to executive dashboards on OrionGIS.</p>
-<dl><div><dt>178</dt><dd>Facilities mapped</dd></div><div><dt>5</dt><dd>Primary care networks</dd></div><div><dt>Live</dt><dd>Executive dashboards</dd></div></dl>
-<a class="btn btn-primary" href="{u('projects/county-health-intelligence-platform.html')}">Read the case study</a></div></section>
-
-<section class="section why"><div class="wrap why-grid"><div class="why-photo">{img("about-team","Orion TerraMetrics surveyor with a total station on an engineering survey")}</div>
-<div><h2>Why leading organisations work with us</h2><ol class="why-list">
-<li><h3>We collect the data ourselves</h3><p>Our surveyors and drone pilots capture it, so we can vouch for its accuracy and where it came from.</p></li>
-<li><h3>Our engineers build the software</h3><p>When your programme needs a new capability, our own engineers add it to OrionGIS.</p></li>
-<li><h3>AI your team can check</h3><p>OrionAI drafts maps, forms, dashboards and analysis, and each result lists the data it used.</p></li>
-<li><h3>Your data stays private</h3><p>Access is limited to your organisation, and we can host it for you or install it in your own data centre.</p></li></ol>
-<a class="arrow-link" href="{u('about.html')}">About Orion TerraMetrics</a></div></div></section>
-
-<section class="section soft"><div class="wrap"><div class="section-head"><div><h2>From the blog</h2></div><a class="arrow-link" href="{u('blog/')}">All articles</a></div><div class="bgrid">{news_cards(3)}</div></div></section>
-
-<section class="closer closer-ask"><div class="closer-media">{img("ph-space","The Rift Valley seen from the International Space Station")}</div><div class="wrap closer-ask-grid">
-<div><h2>Start a conversation</h2><p>Describe what you need. We will point you to the right team and the most relevant project, or connect you with a specialist straight away.</p>{channels()}</div>
-{concierge()}</div></section>
-'''
-    page("index.html", "Orion TerraMetrics | The AI-native geospatial company", "Orion TerraMetrics surveys, maps and analyses the physical world, and its AI platform OrionGIS turns that data into answers for governments, utilities, banks, health networks and enterprises.", body, "Home", True)
+    # H01 hero
+    hero = f'''<section class="h-hero"><div class="h-hero-media">{img("ph-space", "The East African Rift Valley in Kenya seen from orbit", eager=True)}</div>
+<div class="wrap h-hero-body"><p class="eyebrow-k">Orion TerraMetrics Africa Limited</p>
+<h1>Spatial intelligence. Real-world impact.</h1>
+<p class="h-lead">We combine geospatial engineering, Earth observation, artificial intelligence and enterprise technology to help organisations understand their world, manage complex operations and make better decisions.</p>
+<div class="actions"><a class="btn btn-primary" href="{u('contact.html?type=project')}">Discuss your project</a><a class="btn btn-secondary btn-on-dark" href="{u('portfolio.html')}">Explore our work</a></div></div>
+<p class="h-hero-cap">East African Rift Valley, Kenya. Illustrative image: NASA, public domain.</p></section>'''
+    # H02 clients and partners: static, balanced, directly after the hero
+    logos = "".join(f'<li><img src="{u("assets/logos/"+f)}" alt="{e(n)}" loading="lazy" height="56"></li>' for f, n in CLIENTS)
+    logos_sec = gate("home.logos", f'<section class="h-logos" aria-labelledby="h-logos-h"><div class="wrap"><h2 id="h-logos-h" class="label">Clients and partners</h2><ul>{logos}</ul></div></section>')
+    # H03 capabilities
+    caps = "".join(f'<li class="cap"><a href="{u(SOLUTIONS[k]["file"])}"><figure>{img(im, alt)}</figure><h3>{e(t)}</h3><p>{e(d)}</p><span class="text-link">Explore {e(t[0].lower() + t[1:] if not t.startswith("GIS") else t)}</span></a></li>' for t, d, k, im, alt in CAPABILITIES)
+    caps_sec = f'<section class="section" aria-labelledby="h-caps"><div class="wrap"><div class="sec-head"><h2 id="h-caps">From the field to the decision</h2><p>One team captures the data, analyses it and builds the systems that put it to work.</p></div><ul class="caps">{caps}</ul></div></section>'
+    # H04 sectors
+    def tile(name, key):
+        if key:
+            i = INDUSTRIES[key]; n = len(projects_for(key, "ind"))
+            note = f"{n} published project{'s' if n != 1 else ''}" if n else "Potential applications"
+            return f'<li><a class="stile" href="{u(i["file"])}">{img(i["img"], "")}<span class="stile-body"><b>{e(name)}</b><small>{e(note)}</small></span></a></li>'
+        return f'<li><a class="stile" href="{u("industries.html#commercial")}">{img("ph-retail", "")}<span class="stile-body"><b>{e(name)}</b><small>Potential applications</small></span></a></li>'
+    sectors_sec = f'<section class="section section-soft" aria-labelledby="h-sec"><div class="wrap"><div class="sec-head"><h2 id="h-sec">Solutions across industries</h2><p>Published projects show where we have delivered; other sectors describe how the same capabilities apply.</p><a class="text-link" href="{u("industries.html")}">All industries</a></div><ul class="stiles">{"".join(tile(n, k) for n, k in SECTORS)}</ul></div></section>'
+    # H05 cases
+    c0 = P[CASES[0]]
+    feat = f'''<article class="case-feature"><figure>{img(c0[5], c0[1] + " deliverable")}</figure><div class="case-feature-body"><p class="meta">{e(INDUSTRIES[c0[4][0]]["name"])} · {e(SOLUTIONS[c0[3][0]]["name"])}</p><h3>{e(c0[1])}</h3>{metric(c0)}
+<dl class="cdl"><dt>Challenge</dt><dd>A national agency needed one reliable record of its dams, treatment plants and service connections to plan maintenance and operations.</dd><dt>Outcome</dt><dd>A GIS asset registry and utility network model that now feeds the agency's dashboards and field operations.</dd></dl>
+<a class="btn btn-secondary" href="{u("projects/"+c0[0]+".html")}">Read case study</a></div></article>'''
+    more = "".join(f'<li><a class="case-card" href="{u("projects/"+P[s][0]+".html")}"><figure>{img(pimg(P[s]), P[s][1])}</figure><p class="meta">{e(INDUSTRIES[P[s][4][0]]["name"])}</p><h3>{e(P[s][1])}</h3>{metric(P[s])}<span class="text-link">Read case study</span></a></li>' for s in CASES[1:])
+    cases_sec = f'<section class="section" aria-labelledby="h-cases"><div class="wrap"><div class="sec-head"><h2 id="h-cases">Engineering measurable impact</h2><a class="text-link" href="{u("portfolio.html")}">All projects</a></div>{feat}<ul class="case-more">{more}</ul></div></section>'
+    # H06 technology tabs (accessible tablist, arrow keys, no autoplay)
+    prods = {p[0]: p for p in PRODUCTS}
+    tabs = "".join(f'<button role="tab" id="t-{k}" aria-controls="p-{k}" aria-selected="{str(i==0).lower()}" tabindex="{0 if i==0 else -1}">{e(prods[k][1])}</button>' for i, k in enumerate(TECH_ORDER))
+    panels = "".join(f'<div class="tech-panel" role="tabpanel" id="p-{k}" aria-labelledby="t-{k}" tabindex="0"{"" if i==0 else " hidden"}><div class="tech-copy"><h3>{e(prods[k][1])}</h3><p class="tech-line">{e(TECH_COPY[k])}</p><p>{e(prods[k][4])}</p><a class="text-link on-dark" href="{COM}{prods[k][5]}" target="_blank" rel="noopener">{e(prods[k][1])} on OrionGIS<span class="sr-only"> (opens in a new tab)</span></a></div><figure class="tech-shot"><img src="{u("assets/img/"+prods[k][3]+".webp")}" alt="{e(prods[k][1])} screen in OrionGIS" loading="lazy" decoding="async"></figure></div>' for i, k in enumerate(TECH_ORDER))
+    tech_sec = f'''<section class="section section-navy" aria-labelledby="h-tech"><div class="wrap"><div class="sec-head on-dark"><h2 id="h-tech">Technology built by Orion</h2><p>OrionGIS is the platform our engineers build and our projects are delivered on.</p><a class="btn btn-primary" href="{COM}" target="_blank" rel="noopener">Explore OrionGIS<span class="sr-only"> (opens in a new tab)</span></a></div>
+<div class="tech" data-tabs><div class="tech-tabs" role="tablist" aria-label="OrionGIS products">{tabs}</div>{panels}</div></div></section>'''
+    # H07 differentiation, each with evidence
+    diff = gate("home.differentiation", f'''<ul class="diff">
+<li><h3>Field-to-enterprise delivery</h3><p>The surveyors who capture the data and the engineers who build the system are one team, so accuracy carries through to the dashboard.</p><a class="text-link" href="{u("projects/county-health-intelligence-platform.html")}">Evidence: facility mapping to live dashboards</a></li>
+<li><h3>Documented methodology</h3><p>Every engagement follows a defined sequence from site assessment and capture to quality checks and certified deliverables.</p><a class="text-link" href="{u("surveying.html")}">Evidence: our survey method</a></li>
+<li><h3>Proprietary technology</h3><p>We design and engineer OrionGIS ourselves, so client programmes are not limited by someone else's product roadmap.</p><a class="text-link" href="{u("technology.html")}">Evidence: the OrionGIS platform</a></li></ul>''')
+    diff_sec = f'<section class="section" aria-labelledby="h-diff"><div class="wrap"><div class="sec-head"><h2 id="h-diff">Why organisations choose Orion</h2></div>{diff}</div></section>'
+    # H08 company introduction
+    about_sec = f'''<section class="section section-soft" aria-labelledby="h-about"><div class="wrap split-media"><figure>{img("about-team", "Orion TerraMetrics surveyor with a total station on an engineering survey")}</figure>
+<div><h2 id="h-about">African expertise. Global perspective.</h2><p>Orion TerraMetrics Africa Limited is a geospatial technology and engineering company headquartered in Nairobi. Our surveyors, remote sensing analysts and software engineers work as one company, from field acquisition to the enterprise systems our clients run on.</p><p>Led by Godwin Murithi, Chief Executive Officer, and Nicholas Mutethia, Chief Operations Officer.</p><a class="btn btn-secondary" href="{u("about.html")}">About our company</a></div></div></section>'''
+    # H09 insights
+    def post(r):
+        cover = f'<img src="{u(r["cover"])}" alt="" loading="lazy">' if r["cover"] else ""
+        return f'<li><a class="post-card" href="{u("blog/"+r["slug"]+"/")}"><figure>{cover}</figure><p class="meta">{e((r["categories"] or ["Article"])[0])} · <time datetime="{r["date"]}">{fdate(r["date"])}</time></p><h3>{e(r["title"])}</h3></a></li>'
+    posts = "".join(post(r) for r in POSTS[:3])
+    insights_sec = f'<section class="section" aria-labelledby="h-ins"><div class="wrap"><div class="sec-head"><h2 id="h-ins">Insights and perspectives</h2><a class="text-link" href="{u("blog/")}">All articles</a></div><ul class="posts">{posts}</ul></div></section>'
+    # H10 careers, H11 partnerships
+    pair = f'''<section class="section section-soft" aria-label="Careers and partnerships"><div class="wrap pair">
+<div><h2>Build what matters</h2><p>We hire surveyors, GIS analysts, software engineers and AI specialists who want their work used on real projects, and we take students on attachment every year.</p><a class="btn btn-secondary" href="{u("careers.html")}">Explore careers</a></div>
+<div><h2>Partner with Orion</h2><p>Technology firms, delivery partners, universities and development organisations work with us to reach new programmes and markets.</p><a class="btn btn-secondary" href="{u("partners.html#become")}">Become a partner</a></div></div></section>'''
+    # H12 final conversion band
+    band = f'''<section class="band" aria-labelledby="h-band"><div class="wrap band-grid"><div><h2 id="h-band">Let's discuss your next project</h2><p>From a single site survey to a national programme, tell us what you need to achieve.</p></div>
+<div class="actions"><a class="btn btn-primary" href="{u("contact.html?type=project")}">Discuss your project</a><a class="btn btn-secondary btn-on-dark" href="{u("contact.html?type=proposal")}">Request a proposal</a></div></div></section>'''
+    body = hero + logos_sec + caps_sec + sectors_sec + cases_sec + tech_sec + diff_sec + about_sec + insights_sec + pair + band
+    page("index.html", "Orion TerraMetrics | Spatial intelligence. Real-world impact.", "Orion TerraMetrics combines geospatial engineering, Earth observation, artificial intelligence and enterprise technology for governments, enterprises and development institutions.", body, "Home", True)

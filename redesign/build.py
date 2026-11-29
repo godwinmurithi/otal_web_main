@@ -25,4 +25,8 @@ def build():
     print(f"built {len(PAGES)} pages into {DIST} (BASE={BASE}, preview={PREVIEW})")
 
 if __name__ == "__main__":
-    build()
+    import sys
+    if "--rollback" in sys.argv:
+        print(f"dist -> {release.rollback()}")
+    else:
+        build()

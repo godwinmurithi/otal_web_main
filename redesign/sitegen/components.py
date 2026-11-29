@@ -10,10 +10,10 @@ def projects_for(key, field):
 def logos_strip():
     return '<div class="logos">' + "".join(f'<figure>{logo(f, n)}</figure>' for f, n in CLIENTS) + '</div>'
 
-def enquiry_form(default="project", heading=None, types=None, extra=""):
+def enquiry_form(default="project", heading=None, types=None, extra="", prefill=False):
     types = types or [("project","Discuss a project"),("proposal","Request a proposal"),("consultation","Book a consultation"),("partnership","Become a partner"),("training","Training enquiry"),("media","Media enquiry"),("careers","Careers"),("general","General enquiry")]
     radios = "".join(f'<label><input type="radio" name="type" value="{e(l)}"{" checked" if k==default else ""} data-k="{k}"> {e(l)}</label>' for k, l in types)
-    return f'''<form class="form" data-enquiry="Enquiry" data-endpoint="{ENDPOINT}" novalidate>
+    return f'''<form class="form" data-enquiry="Enquiry" data-endpoint="{ENDPOINT}"{" data-prefill" if prefill else ""} novalidate>
 {f'<h3 class="full">{e(heading)}</h3>' if heading else ''}
 <fieldset class="full" style="border:0;padding:0;margin:0"><legend class="eyebrow" style="padding:0">What can we help with?</legend><div class="choice">{radios}</div></fieldset>
 <div class="field"><label for="f-name">Full name *</label><input id="f-name" name="name" required autocomplete="name"><div class="err">Enter your name.</div></div>
@@ -35,8 +35,8 @@ def concierge():
           "projects":[{"n":p[1],"u":u("projects/"+p[0]+".html"),"m":p[7]+" "+p[8],"k":" ".join([p[1],p[2],p[6]]+p[3]+p[4]).lower()} for p in PROJECTS],
           "wa":WA,"contact":u("contact.html")}
     chips = ["Where should we open our next 20 branches?","Which farms in our portfolio are drought-stressed?","Map every health facility in our county","Verify land before we lend against it"]
-    return f"""<div class="ask" data-ask><form class="ask-form" autocomplete="off"><label for="ask-q" class="ask-label"><img src="{u('assets/logos/orionai-icon.png')}" alt="" width="26" height="26"> Ask Orion</label>
-<div class="ask-row"><input id="ask-q" name="q" placeholder="Describe the decision you need to make…" maxlength="400"><button class="btn btn-primary" type="submit">Ask</button></div></form>
+    return f"""<div class="ask" data-ask><form class="ask-form" autocomplete="off"><label for="ask-q" class="ask-label">Solution finder</label>
+<div class="ask-row"><input id="ask-q" name="q" placeholder="Describe the decision you need to make…" maxlength="400"><button class="btn btn-primary" type="submit">Find</button></div></form>
 <div class="ask-chips">{"".join(f'<button type="button">{e(c)}</button>' for c in chips)}</div>
 <div class="ask-out" aria-live="polite" hidden></div>
 <div class="ask-alt"><a href="https://wa.me/{WA}?text=Hello%20Orion%20TerraMetrics" target="_blank" rel="noopener">WhatsApp us</a><a href="tel:+254799882124">Call {PHONE1}</a><a href="{u('portfolio.html')}">See our work</a></div>
@@ -55,19 +55,19 @@ def phero(eyebrow, title, lead, trail, image=None, actions=""):
     media = f'<div class="xh-media">{img(image, "", eager=True)}</div>' if image else '<div class="xh-media xh-plain" aria-hidden="true"></div>'
     return f'''<section class="xh{" xh-img" if image else ""}">{media}<div class="wrap xh-body">{crumbs(trail)}<p class="hx-kicker">{e(eyebrow)}</p><h1>{e(title)}</h1><p class="xh-lead">{e(lead)}</p>{actions}</div></section>'''
 
-def cta(title="Talk to us about your project", text="Whether it is one site survey or a national programme, a specialist will reply within two working days.", primary=("Discuss a project","contact.html?type=project"), secondary=("Request a proposal","contact.html?type=proposal"), image="ph-space"):
+def cta(title="Talk to us about your project", text="Whether it is one site survey or a national programme, tell us what you need and the right specialist will get back to you.", primary=("Discuss a project","contact.html?type=project"), secondary=("Request a proposal","contact.html?type=proposal"), image="ph-space"):
     return f'''<section class="closer closer-sm"><div class="closer-media">{img(image, "")}</div><div class="wrap closer-body"><div><h2>{e(title)}</h2><p>{e(text)}</p>{channels()}</div><div class="hero-actions" style="margin:0"><a class="btn btn-primary" href="{u(primary[1])}">{e(primary[0])}</a><a class="btn btn-ghost" href="{u(secondary[1])}">{e(secondary[0])}</a></div></div></section>'''
 
 def pcard(p):
     slug,title,tag,svc,ind,image,summary,m,ml = p
-    return f'<a class="xcard" href="{u("projects/"+slug+".html")}" data-tags="{"|".join(svc+ind)}"><figure>{img(pimg(p), title)}</figure>{'<span class="on-og">Built on OrionGIS</span>' if slug in ON_ORIONGIS else ''}<div><span class="tag">{e(tag)}</span><h3>{e(title)}</h3><p class="m"><b>{e(m)}</b> {e(ml)}</p></div></a>'
+    return f'<a class="xcard" href="{u("projects/"+slug+".html")}" data-tags="{"|".join(svc+ind)}" data-cap="{" ".join(svc)}" data-sector="{" ".join(ind)}" data-tech="{"oriongis" if slug in ON_ORIONGIS else "other"}"><figure>{img(pimg(p), title)}</figure>{'<span class="on-og">Built on OrionGIS</span>' if slug in ON_ORIONGIS else ''}<div><span class="tag">{e(tag)}</span><h3>{e(title)}</h3>{gate("project.metrics", f"<p class=m><b>{e(m)}</b> {e(ml)}</p>")}</div></a>'
 
 def rail(projects, title="Selected projects", sub="", link=("All projects","portfolio.html")):
     slides = "".join(f'<li>{pcard(p)}</li>' for p in projects)
     return f'''<section class="section work"><div class="wrap"><div class="work-head"><div><h2>{e(title)}</h2>{f"<p>{e(sub)}</p>" if sub else ""}</div><div class="work-nav"><button class="icon-btn" data-scroll="-1" aria-label="Previous">←</button><button class="icon-btn" data-scroll="1" aria-label="Next">→</button><a class="arrow-link" href="{u(link[1])}">{e(link[0])}</a></div></div></div><ul class="rail" tabindex="0">{slides}</ul></section>'''
 
-def statement(big, small="", link=None):
-    return f'<section class="section stmt stmt-sm"><div class="wrap stmt-grid"><h2 class="stmt-h">{big}</h2><div class="stmt-p">{f"<p>{e(small)}</p>" if small else ""}{f"<a class=arrow-link href={chr(34)+u(link[1])+chr(34)}>{e(link[0])}</a>" if link else ""}</div></div></section>'
+def statement(big, small="", link=None, id=None):
+    return f'<section class="section stmt stmt-sm"{f" id={id}" if id else ""}><div class="wrap stmt-grid"><h2 class="stmt-h">{big}</h2><div class="stmt-p">{f"<p>{e(small)}</p>" if small else ""}{f"<a class=arrow-link href={chr(34)+u(link[1])+chr(34)}>{e(link[0])}</a>" if link else ""}</div></div></section>'
 
 def ruled(items, cols=2, numbered=True):
     li = "".join(f'<li>{f"<span class=num>{i+1:02d}</span>" if numbered else ""}<div><h3>{e(a)}</h3><p>{e(b)}</p></div></li>' for i,(a,b) in enumerate(items))
