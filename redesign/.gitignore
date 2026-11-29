@@ -1,1 +1,6 @@
 dist/
+__pycache__/
+*.pyc
+reports/w0/shots/
+reports/*/shots/
+.release/
