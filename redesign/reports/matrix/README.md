@@ -43,3 +43,9 @@ These are headless engines on Linux. They are not real Safari on macOS or iOS, F
 
 ## Test flake fixed (2026-11-29 19:36 UTC)
 In one run of 8, under load straight after QA, K1 at 1180 px failed with "skip link did not target #main": the test read the URL right after Enter, before the hash had updated. The check now waits up to 2 s for `location.hash === '#main'`. The check that focus lands inside `main` is unchanged. Six reruns before the change all passed.
+
+## qa.mjs crawl + axe in Firefox and WebKit (2026-12-03)
+`qa.mjs` now takes `BROWSER=chromium|firefox|webkit` like the other suites. Full crawl, 89 pages x 2 viewports (1440x900, 390x844), links, metadata, overflow, JS errors, axe serious/critical, budgets:
+- Firefox 141: **0 blockers, 0 warnings** (`qa-firefox.txt`, `qa-firefox/qa-report.json`)
+- WebKit 26: **0 blockers, 0 warnings** (`qa-webkit.txt`, `qa-webkit/qa-report.json`)
+Screenshots are kept locally under `qa-*/shots/` (not committed, ~140 MB).

@@ -1,0 +1,3 @@
+engine firefox 141.0
+pages 89 x 2 viewports, internal links 109, blockers 0, warnings 0
+report: /root/wt-corp-spec/redesign/reports/matrix/qa-firefox/qa-report.json  screenshots: /root/wt-corp-spec/redesign/reports/matrix/qa-firefox/shots

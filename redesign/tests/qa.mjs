@@ -7,8 +7,8 @@
 //
 // Env: ORIGIN (default: local server), BASE (/company/), DIST (../dist), VIEWPORTS ("1440x900,390x844"),
 //      REPORT_DIR (../reports/qa), CHROME (browser executable; default: Playwright's cached headless shell),
+//      BROWSER (chromium|firefox|webkit, default chromium),
 //      SHOT_PAGES (comma list of routes to screenshot; default: one of each page type), AXE (1 = run axe, default 1).
-import { chromium } from 'playwright-core';
 import fs from 'node:fs';
 import path from 'node:path';
 import os from 'node:os';
@@ -43,7 +43,14 @@ const defaultShots = ['', 'solutions.html', 'surveying.html', 'industries.html',
 const shotPages = new Set(process.env.SHOT_PAGES ? process.env.SHOT_PAGES.split(',') : defaultShots);
 const axeSrc = AXE ? fs.readFileSync(path.join(here, 'node_modules/axe-core/axe.min.js'), 'utf8') : '';
 
-const browser = await chromium.launch({ executablePath: findChrome() });
+// Engine (2026-12-03): BROWSER=chromium|firefox|webkit, same convention as interactions.mjs/keyboard.mjs.
+// Firefox/WebKit come from PLAYWRIGHT_BROWSERS_PATH (default /root/.cache/ms-playwright-corp).
+const ENGINE = process.env.BROWSER || 'chromium';
+if (!['chromium', 'firefox', 'webkit'].includes(ENGINE)) { console.error('BROWSER must be chromium, firefox or webkit'); process.exit(2); }
+if (ENGINE !== 'chromium') process.env.PLAYWRIGHT_BROWSERS_PATH ||= '/root/.cache/ms-playwright-corp';
+const pw = await import('playwright-core');
+const browser = await pw[ENGINE].launch(ENGINE === 'chromium' ? { executablePath: findChrome() } : {});
+console.log(`engine ${ENGINE} ${browser.version()}`);
 const problems = []; const results = []; const links = new Set(); const meta = { title: new Map(), desc: new Map() };
 const add = (sev, where, msg) => problems.push({ sev, where, msg });
 

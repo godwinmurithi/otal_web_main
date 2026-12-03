@@ -1,0 +1,2870 @@
+{
+ "when": "2026-12-03T16:52:17.786Z",
+ "origin": "http://127.0.0.1:35187",
+ "base": "/company/",
+ "viewports": [
+  [
+   1440,
+   900
+  ],
+  [
+   390,
+   844
+  ]
+ ],
+ "pages": 89,
+ "internalLinks": 109,
+ "blockers": 0,
+ "warnings": 0,
+ "problems": [],
+ "results": [
+  {
+   "viewport": "1440",
+   "page": "",
+   "overflow": 0,
+   "title": "Orion TerraMetrics | Spatial intelligence. Real-world impact.",
+   "desc": "Orion TerraMetrics combines geospatial engineering, Earth observation, artificial intelligence and enterprise technology for governments, enterprises and development institutions.",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 1632847,
+   "initial": {
+    "total": 795623,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "1440",
+   "page": "solutions.html",
+   "overflow": 0,
+   "title": "Solutions | Orion TerraMetrics",
+   "desc": "Surveying, GIS and spatial analytics, remote sensing, geospatial digital transformation, spatial data infrastructure and consulting from Orion TerraMetrics.",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 774221,
+   "initial": {
+    "total": 662122,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "1440",
+   "page": "surveying.html",
+   "overflow": 0,
+   "title": "Surveying & field data collection | Orion TerraMetrics",
+   "desc": "Every investment, permit and design starts with the ground truth. Our surveyors and drone pilots measure it to the centimetre, so engineers, lawyers and bo",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 506786,
+   "initial": {
+    "total": 214687,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "1440",
+   "page": "GIS.html",
+   "overflow": 0,
+   "title": "GIS & spatial analytics | Orion TerraMetrics",
+   "desc": "Where should the next branch, clinic or pipeline go? Who is affected, what is changing, what should happen next? We turn location data into clear, defensib",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 599003,
+   "initial": {
+    "total": 458454,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "1440",
+   "page": "Remote-Sensing.html",
+   "overflow": 0,
+   "title": "Remote sensing & Earth observation | Orion TerraMetrics",
+   "desc": "Satellites, drones and airborne LiDAR let you see any place, at any scale, over time. We turn that imagery into early warnings, verified facts and monitori",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 988642,
+   "initial": {
+    "total": 761845,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "1440",
+   "page": "Utilities.html",
+   "overflow": 0,
+   "title": "Geospatial digital transformation | Orion TerraMetrics",
+   "desc": "Paper forms and scattered spreadsheets hide what is really happening. We put field teams, assets and reporting onto one live platform, so leaders see today",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 771738,
+   "initial": {
+    "total": 627173,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "1440",
+   "page": "data-infrastructure.html",
+   "overflow": 0,
+   "title": "Spatial data infrastructure | Orion TerraMetrics",
+   "desc": "When every department keeps its own version of the map, decisions conflict. We build the platforms, registries and governance that give an entire organisat",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 612538,
+   "initial": {
+    "total": 475693,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "1440",
+   "page": "consulting.html",
+   "overflow": 0,
+   "title": "Consulting & advisory | Orion TerraMetrics",
+   "desc": "Before the first survey or system, leaders need a clear plan. We help you find where location intelligence creates the most value, design the programme, bu",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 608266,
+   "initial": {
+    "total": 563843,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "1440",
+   "page": "industries.html",
+   "overflow": 0,
+   "title": "Industries | Orion TerraMetrics",
+   "desc": "Location intelligence for every sector: government, banking, insurance, retail, real estate, telecoms, mining, logistics, utilities, health, agriculture, environment and more.",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 708655,
+   "initial": {
+    "total": 501338,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "1440",
+   "page": "government.html",
+   "overflow": 0,
+   "title": "Government and public sector | Orion TerraMetrics",
+   "desc": "Ministries, counties and agencies use our surveys, registries and platforms to plan, administer land and serve citizens with data they can defend.",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 851133,
+   "initial": {
+    "total": 615942,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "1440",
+   "page": "Civil-Engineering.html",
+   "overflow": 0,
+   "title": "Infrastructure and engineering | Orion TerraMetrics",
+   "desc": "Engineers and contractors rely on our survey control, LiDAR and asset data from feasibility to handover.",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 613657,
+   "initial": {
+    "total": 434194,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "1440",
+   "page": "energy-utilities.html",
+   "overflow": 0,
+   "title": "Energy, water and utilities | Orion TerraMetrics",
+   "desc": "Water, power and gas operators use our asset registries, network models and inspection data to cut losses, plan maintenance and justify capital spend.",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 685448,
+   "initial": {
+    "total": 473517,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "1440",
+   "page": "health.html",
+   "overflow": 0,
+   "title": "Health | Orion TerraMetrics",
+   "desc": "Health departments, faith-based networks and private providers use OrionGIS and our field teams to map facilities, report routinely and see where services ",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 600150,
+   "initial": {
+    "total": 541641,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "1440",
+   "page": "development.html",
+   "overflow": 0,
+   "title": "International development and NGOs | Orion TerraMetrics",
+   "desc": "Development partners and NGOs use our field data collection, spatial targeting and live dashboards to put resources where need is greatest and prove the re",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 566194,
+   "initial": {
+    "total": 477907,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "1440",
+   "page": "environment.html",
+   "overflow": 0,
+   "title": "Environment and climate | Orion TerraMetrics",
+   "desc": "Conservation bodies, researchers and planners use our Earth observation and analysis to track change, quantify climate risk and report against commitments.",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 1021637,
+   "initial": {
+    "total": 914424,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "1440",
+   "page": "education.html",
+   "overflow": 0,
+   "title": "Education and research | Orion TerraMetrics",
+   "desc": "Universities, research groups and education authorities use OrionGIS, the Global Data Index and the Orion Academy for teaching, research and planning where",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 878234,
+   "initial": {
+    "total": 832349,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "1440",
+   "page": "banking.html",
+   "overflow": 0,
+   "title": "Banking and financial services | Orion TerraMetrics",
+   "desc": "Banks, microfinance institutions and fintechs use location intelligence to grow their networks where customers are, price risk on real ground conditions an",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 722685,
+   "initial": {
+    "total": 718552,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "1440",
+   "page": "insurance.html",
+   "overflow": 0,
+   "title": "Insurance | Orion TerraMetrics",
+   "desc": "Insurers and reinsurers use our Earth observation and spatial analysis to understand exposure, design index products and verify claims without sending a te",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 608234,
+   "initial": {
+    "total": 588075,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "1440",
+   "page": "retail.html",
+   "overflow": 0,
+   "title": "Retail and consumer goods | Orion TerraMetrics",
+   "desc": "Retailers, FMCG companies and distributors use location intelligence to choose sites, size catchments, balance sales territories and reach every outlet in ",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 840858,
+   "initial": {
+    "total": 797043,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "1440",
+   "page": "real-estate.html",
+   "overflow": 0,
+   "title": "Real estate and property | Orion TerraMetrics",
+   "desc": "Developers, investors and property managers use our surveys and spatial analysis to buy the right land, plan what it can carry and manage portfolios with c",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 541557,
+   "initial": {
+    "total": 518672,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "1440",
+   "page": "telecoms.html",
+   "overflow": 0,
+   "title": "Telecoms and digital infrastructure | Orion TerraMetrics",
+   "desc": "Mobile operators, tower companies and fibre builders use our surveys and analysis to site infrastructure, plan routes and keep network asset records accura",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 627863,
+   "initial": {
+    "total": 623730,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "1440",
+   "page": "mining.html",
+   "overflow": 0,
+   "title": "Mining and natural resources | Orion TerraMetrics",
+   "desc": "Mining, quarrying and oil and gas operators use our UAV LiDAR, volumetrics and Earth observation to measure production, manage concessions and meet environ",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 492560,
+   "initial": {
+    "total": 467985,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "1440",
+   "page": "logistics.html",
+   "overflow": 0,
+   "title": "Transport and logistics | Orion TerraMetrics",
+   "desc": "Transport authorities, logistics firms and fleet operators use location intelligence to place depots, plan routes and deliver to places that have no formal",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 614438,
+   "initial": {
+    "total": 582725,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "1440",
+   "page": "agriculture.html",
+   "overflow": 0,
+   "title": "Agriculture and food systems | Orion TerraMetrics",
+   "desc": "Agribusinesses, processors and programmes use satellite and drone analysis, farm mapping and field forms to manage land at plot or landscape scale and prov",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 721837,
+   "initial": {
+    "total": 666562,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "1440",
+   "page": "clients.html",
+   "overflow": 0,
+   "title": "Clients and partners | Orion TerraMetrics",
+   "desc": "Institutions Orion TerraMetrics works with: county governments, national agencies, health networks, universities and enterprises.",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 543725,
+   "initial": {
+    "total": 552370,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "1440",
+   "page": "portfolio.html",
+   "overflow": 0,
+   "title": "Project portfolio | Orion TerraMetrics",
+   "desc": "Projects delivered by Orion TerraMetrics: surveys, LiDAR, location analytics, Earth observation, digital operations and data platforms.",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 796593,
+   "initial": {
+    "total": 390588,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "1440",
+   "page": "projects/health-network-facility-reporting.html",
+   "overflow": 0,
+   "title": "Monthly Facility Reporting and Health Dashboards – Faith-Based Health Network | Orion TerraMetrics",
+   "desc": "The 41 hospitals and health centres of a faith-based health network report monthly outpatient and inpatient data on OrionGIS mobile forms. Live dashboards ",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 603149,
+   "initial": {
+    "total": 354550,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "1440",
+   "page": "projects/education-department-school-reporting.html",
+   "overflow": 0,
+   "title": "School Registry and Routine Reporting – Education Department | Orion TerraMetrics",
+   "desc": "A school registry plus monthly and termly routine reporting for a faith-based education department, collected by field staff on OrionGIS forms and summaris",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 838717,
+   "initial": {
+    "total": 666078,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "1440",
+   "page": "projects/industrial-park-lidar.html",
+   "overflow": 0,
+   "title": "UAV LiDAR Mapping – Industrial Park | Orion TerraMetrics",
+   "desc": "Full-area LiDAR and photogrammetric mapping for a 199.98-acre industrial park, delivering DEMs, DSMs, and orthomosaics with RTK/GCP ground control to suppo",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 599447,
+   "initial": {
+    "total": 308800,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "1440",
+   "page": "projects/campus-tree-inventory.html",
+   "overflow": 0,
+   "title": "Tree Inventory & Campus Topographic Survey | Orion TerraMetrics",
+   "desc": "Directed a detailed 12-acre campus tree inventory and topographic survey for a design firm: spatial datasets for environmental management and campus develo",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 971611,
+   "initial": {
+    "total": 679512,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "1440",
+   "page": "projects/residential-engineering-surveys.html",
+   "overflow": 0,
+   "title": "Engineering Surveying – Residential Development | Orion TerraMetrics",
+   "desc": "Construction setting-out and building surveys for residential developments, providing precise control for foundation works, structural alignment, and finis",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 662537,
+   "initial": {
+    "total": 389190,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "1440",
+   "page": "projects/power-line-lidar-thermal.html",
+   "overflow": 0,
+   "title": "Drone LiDAR & Thermal Inspection – 4 km Power Lines | Orion TerraMetrics",
+   "desc": "UAV-based LiDAR and thermal imaging of a 4km high-voltage transmission corridor, identifying heat stress, insulator defects, conductor sagging, and encroac",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 605743,
+   "initial": {
+    "total": 322712,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "1440",
+   "page": "projects/cement-stockpile-volumes.html",
+   "overflow": 0,
+   "title": "Drone LiDAR Stockpile Volume Survey – Cement Plant | Orion TerraMetrics",
+   "desc": "Precision UAV LiDAR surveys with ground control for accurate bulk material stockpile volume computation, supporting production tracking and inventory manag",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 598927,
+   "initial": {
+    "total": 322662,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "1440",
+   "page": "projects/road-sewer-drainage-7km.html",
+   "overflow": 0,
+   "title": "Engineering Surveys – 7 km Road, Sewer & Drainage | Orion TerraMetrics",
+   "desc": "Comprehensive surveys for a 7km industrial road project: OGL topographic surveys, geometric design support, setting-out, excavation control, and finished l",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 579332,
+   "initial": {
+    "total": 300303,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "1440",
+   "page": "projects/urban-road-corridor-assets.html",
+   "overflow": 0,
+   "title": "Urban Road Corridor Asset Survey | Orion TerraMetrics",
+   "desc": "Complete asset inventory and topographic survey of a major urban road corridor for infrastructure planning and capital works programming.",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 855550,
+   "initial": {
+    "total": 607727,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "1440",
+   "page": "projects/drone-land-administration.html",
+   "overflow": 0,
+   "title": "Drone Mapping for Land Administration | Orion TerraMetrics",
+   "desc": "High-resolution UAV mapping for land registration and title adjudication in peri-urban Kenya, enabling systematic land tenure documentation at scale.",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 735672,
+   "initial": {
+    "total": 465099,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "1440",
+   "page": "projects/metropolitan-resettlement-planning.html",
+   "overflow": 0,
+   "title": "Resettlement Action Plans – Metropolitan Improvement Programme | Orion TerraMetrics",
+   "desc": "Spatial analysis and resettlement planning support for a metropolitan services improvement programme, covering thousands of affected households.",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 844296,
+   "initial": {
+    "total": 606831,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "1440",
+   "page": "projects/rural-water-hydrogeology.html",
+   "overflow": 0,
+   "title": "Hydrogeological Study for Rural Water Access | Orion TerraMetrics",
+   "desc": "Comprehensive hydrogeological survey for an international NGO, guiding rural water access infrastructure, supporting underserved communities across Kenya's",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 880548,
+   "initial": {
+    "total": 617865,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "1440",
+   "page": "projects/water-utility-digitization.html",
+   "overflow": 0,
+   "title": "Water Utility Network Digitization | Orion TerraMetrics",
+   "desc": "Full GIS-based asset inventory and network digitization for a major water utility, enabling proactive maintenance and dramatically reducing non-revenue wat",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 599617,
+   "initial": {
+    "total": 342624,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "1440",
+   "page": "projects/water-agency-asset-registry.html",
+   "overflow": 0,
+   "title": "Water Utility Asset Registry – National Water Agency | Orion TerraMetrics",
+   "desc": "Full GIS asset registry and utility network model for a national water development agency, mapping 5 dams (113.1M m³ capacity), 12 treatment plants, and 1,",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 894025,
+   "initial": {
+    "total": 637658,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "1440",
+   "page": "projects/county-health-intelligence-platform.html",
+   "overflow": 0,
+   "title": "County Health Services Intelligence Platform | Orion TerraMetrics",
+   "desc": "Real-time Business Intelligence Platform for a county government health department: baseline survey and geo-mapping of 178 health facilities across 5 PCNs,",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 621104,
+   "initial": {
+    "total": 368411,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "1440",
+   "page": "projects/ngo-health-transformation.html",
+   "overflow": 0,
+   "title": "Health Services Digital Transformation – NGO Network | Orion TerraMetrics",
+   "desc": "Geospatial digital transformation for an NGO health network: 42 facilities geo-mapped and integrated into OrionGIS for streamlined routine reporting, real-",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 452849,
+   "initial": {
+    "total": 329644,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "1440",
+   "page": "projects/national-smart-geoportal.html",
+   "overflow": 0,
+   "title": "National Smart Geoportal | Orion TerraMetrics",
+   "desc": "Nationwide GIS platform integrating IoT sensors, real-time traffic, utilities, and environmental data for smart city management and government decision-mak",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 703842,
+   "initial": {
+    "total": 472509,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "1440",
+   "page": "projects/cross-border-disease-surveillance.html",
+   "overflow": 0,
+   "title": "Cross-Border Disease Surveillance GIS | Orion TerraMetrics",
+   "desc": "Real-time GIS system tracking disease outbreaks across national borders, integrating health, mobility, and climate data for early warning and response.",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 566077,
+   "initial": {
+    "total": 345552,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "1440",
+   "page": "projects/county-sdi.html",
+   "overflow": 0,
+   "title": "County Spatial Data Infrastructure | Orion TerraMetrics",
+   "desc": "Built a full county-level SDI with geoportal, asset registers, and executive dashboards for land, water, and public health management, serving county gover",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 708246,
+   "initial": {
+    "total": 476913,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "1440",
+   "page": "projects/national-land-parcel-registry.html",
+   "overflow": 0,
+   "title": "National Land Parcel Registry | Orion TerraMetrics",
+   "desc": "Secure, spatially-indexed land ownership platform providing transparent parcel records, title history, and boundary data for millions of registered parcels",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 631908,
+   "initial": {
+    "total": 400575,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "1440",
+   "page": "projects/crop-health-monitoring.html",
+   "overflow": 0,
+   "title": "Crop Health Monitoring – Large-Scale Wheat and Maize Farms | Orion TerraMetrics",
+   "desc": "Multi-temporal satellite and UAV analysis of large-scale wheat and maize zones, generating NDVI, NDRE, and soil moisture indices for precision agronomic in",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 521509,
+   "initial": {
+    "total": 315402,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "1440",
+   "page": "projects/metropolitan-urban-expansion.html",
+   "overflow": 0,
+   "title": "Urban Expansion Study – Metropolitan Region | Orion TerraMetrics",
+   "desc": "Multi-decade land cover change detection and urban growth modelling for a fast-growing metropolitan region, informing city-wide planning and infrastructure",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 582961,
+   "initial": {
+    "total": 291000,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "1440",
+   "page": "projects/pipeline-route-lidar-terrain.html",
+   "overflow": 0,
+   "title": "LiDAR Terrain Mapping for Pipeline Route Planning | Orion TerraMetrics",
+   "desc": "Airborne LiDAR data acquisition and processing delivering bare-earth DTMs and high-density point clouds for geological assessment and pipeline route planni",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 569058,
+   "initial": {
+    "total": 308863,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "1440",
+   "page": "research.html",
+   "overflow": 0,
+   "title": "Research and innovation | Orion TerraMetrics",
+   "desc": "Research and innovation at Orion TerraMetrics: GeoAI, automated cartography and open data at scale.",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 754777,
+   "initial": {
+    "total": 763422,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "1440",
+   "page": "technology.html",
+   "overflow": 0,
+   "title": "Technology and OrionGIS | Orion TerraMetrics",
+   "desc": "OrionGIS is an AI-powered geospatial workspace: ask questions in plain words, get finished maps and analysis, collect from the field and run live dashboards.",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 1519346,
+   "initial": {
+    "total": 1086241,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "1440",
+   "page": "insights.html",
+   "overflow": 0,
+   "title": "Insights | Orion TerraMetrics",
+   "desc": "News, articles, research and events from Orion TerraMetrics.",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 964484,
+   "initial": {
+    "total": 973129,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "1440",
+   "page": "newsroom.html",
+   "overflow": 0,
+   "title": "Newsroom | Orion TerraMetrics",
+   "desc": "Company and product announcements, media enquiries and brand assets from Orion TerraMetrics.",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 184036,
+   "initial": {
+    "total": 192681,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "1440",
+   "page": "Godwin-Murithi.html",
+   "overflow": 0,
+   "title": "Godwin Murithi, CEO | Orion TerraMetrics",
+   "desc": "Godwin Murithi, Chief Executive Officer of Orion TerraMetrics Africa Limited.",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 197385,
+   "initial": {
+    "total": 206030,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "1440",
+   "page": "responsibility.html",
+   "overflow": 0,
+   "title": "Corporate responsibility | Orion TerraMetrics",
+   "desc": "Open data, skills and public-interest work at Orion TerraMetrics.",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 258170,
+   "initial": {
+    "total": 266815,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "1440",
+   "page": "about.html",
+   "overflow": 0,
+   "title": "About us | Orion TerraMetrics",
+   "desc": "About Orion TerraMetrics Africa Limited, a geospatial technology company in Nairobi: our founding story, mission, values and leadership.",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 517351,
+   "initial": {
+    "total": 454284,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "1440",
+   "page": "leadership.html",
+   "overflow": 0,
+   "title": "Leadership | Orion TerraMetrics",
+   "desc": "The leadership team of Orion TerraMetrics Africa Limited.",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 621137,
+   "initial": {
+    "total": 629782,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "1440",
+   "page": "internships.html",
+   "overflow": 0,
+   "title": "Internships and attachments | Orion TerraMetrics",
+   "desc": "Internships and industrial attachments at Orion TerraMetrics for geomatics, GIS, surveying and computer science students.",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 443490,
+   "initial": {
+    "total": 452135,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "1440",
+   "page": "careers.html",
+   "overflow": 0,
+   "title": "Careers | Orion TerraMetrics",
+   "desc": "Careers at Orion TerraMetrics: geospatial engineering, software, AI, business development, internships and attachments.",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 196683,
+   "initial": {
+    "total": 205328,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "1440",
+   "page": "partners.html",
+   "overflow": 0,
+   "title": "Partners | Orion TerraMetrics",
+   "desc": "Technology, delivery, institutional and development partnerships with Orion TerraMetrics.",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 412752,
+   "initial": {
+    "total": 421397,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "1440",
+   "page": "courses.html",
+   "overflow": 0,
+   "title": "Orion Academy | Orion TerraMetrics",
+   "desc": "Professional geospatial training from Orion TerraMetrics: GIS, remote sensing, surveying and corporate training.",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 650105,
+   "initial": {
+    "total": 658750,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "1440",
+   "page": "introduction-to-GIS-using-QGIS.html",
+   "overflow": 0,
+   "title": "Introduction to GIS Using QGIS | Orion TerraMetrics",
+   "desc": "A free beginner GIS course in QGIS from the Orion Academy.",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 645277,
+   "initial": {
+    "total": 653922,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "1440",
+   "page": "enroll.html",
+   "overflow": 0,
+   "title": "Enrol | Orion TerraMetrics",
+   "desc": "Enrol in the Orion Academy course Introduction to GIS Using QGIS.",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 185496,
+   "initial": {
+    "total": 194141,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "1440",
+   "page": "contact.html",
+   "overflow": 0,
+   "title": "Contact | Orion TerraMetrics",
+   "desc": "Contact Orion TerraMetrics: discuss a project, request a proposal, book a consultation, partnerships and media.",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 495980,
+   "initial": {
+    "total": 504625,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "1440",
+   "page": "trust.html",
+   "overflow": 0,
+   "title": "Trust and governance | Orion TerraMetrics",
+   "desc": "Security, privacy, ethics and the policies that govern Orion TerraMetrics.",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 184113,
+   "initial": {
+    "total": 192758,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "1440",
+   "page": "privacy.html",
+   "overflow": 0,
+   "title": "Privacy notice | Orion TerraMetrics",
+   "desc": "How Orion TerraMetrics collects, uses and protects personal data under the Kenya Data Protection Act, 2019.",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 184021,
+   "initial": {
+    "total": 192666,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "1440",
+   "page": "cookies.html",
+   "overflow": 0,
+   "title": "Cookie notice | Orion TerraMetrics",
+   "desc": "How the Orion TerraMetrics website uses cookies and analytics.",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 183172,
+   "initial": {
+    "total": 191817,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "1440",
+   "page": "terms.html",
+   "overflow": 0,
+   "title": "Terms of use | Orion TerraMetrics",
+   "desc": "Terms for using the Orion TerraMetrics website.",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 183264,
+   "initial": {
+    "total": 191909,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "1440",
+   "page": "accessibility.html",
+   "overflow": 0,
+   "title": "Accessibility statement | Orion TerraMetrics",
+   "desc": "Our commitment to an accessible website, targeting WCAG 2.2 AA.",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 183296,
+   "initial": {
+    "total": 191941,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "1440",
+   "page": "security.html",
+   "overflow": 0,
+   "title": "Information security | Orion TerraMetrics",
+   "desc": "How Orion TerraMetrics protects client and project data.",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 183359,
+   "initial": {
+    "total": 192004,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "1440",
+   "page": "ethics.html",
+   "overflow": 0,
+   "title": "Business ethics | Orion TerraMetrics",
+   "desc": "The standards Orion TerraMetrics holds itself to.",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 183167,
+   "initial": {
+    "total": 191812,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "1440",
+   "page": "blog/",
+   "overflow": 0,
+   "title": "Blog | Orion TerraMetrics",
+   "desc": "Articles on GIS, surveying, remote sensing and location intelligence from Orion TerraMetrics.",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 1286714,
+   "initial": {
+    "total": 911437,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "1440",
+   "page": "blog/the-shapefile-is-30-years-old-is-it-finally-dead/",
+   "overflow": 0,
+   "title": "The Shapefile Is 30 Years Old. Is It Finally Dead? | Orion TerraMetrics",
+   "desc": "You have probably sent a zipped folder to a colleague with four files inside it — a .shp, a .shx, a .dbf, and a .prj — and then received a panicked message",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 447259,
+   "initial": {
+    "total": 303482,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "1440",
+   "page": "blog/drone-lidar-surveying-for-infrastructure-projects-in-kenya/",
+   "overflow": 0,
+   "title": "Drone LiDAR Surveying for Infrastructure Projects in Kenya | Orion TerraMetrics",
+   "desc": "Introduction to Drone LiDAR Surveying in Kenya Kenya’s infrastructure development faces a persistent challenge: obtaining accurate terrain data across dive",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 428800,
+   "initial": {
+    "total": 361001,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "1440",
+   "page": "blog/core-functions-of-desktop-gis-software/",
+   "overflow": 0,
+   "title": "Core Functions of Desktop GIS Software | Orion TerraMetrics",
+   "desc": "Understanding Desktop GIS Software: Core Functions Desktop GIS software transforms raw geographic data into actionable intelligence, serving as the corners",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 462377,
+   "initial": {
+    "total": 244690,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "1440",
+   "page": "blog/custom-gis-development-opportunities/",
+   "overflow": 0,
+   "title": "Custom GIS Development Opportunities | Orion TerraMetrics",
+   "desc": "Introduction to Custom GIS Development The geographic information systems market stands at a critical inflection point. While global geospatial analytics r",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 457597,
+   "initial": {
+    "total": 299092,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "1440",
+   "page": "blog/purpose-of-sectional-property-survey/",
+   "overflow": 0,
+   "title": "Sectional Property Surveys Explained | Orion TerraMetrics",
+   "desc": "Understanding the Basics of Sectional Property Survey When property owners or developers need to divide a single piece of land into multiple, individually ",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 522449,
+   "initial": {
+    "total": 253286,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "1440",
+   "page": "blog/the-3-main-types-of-surveying/",
+   "overflow": 0,
+   "title": "The 3 Main Types of Surveying | Orion TerraMetrics",
+   "desc": "Introduction: What is Surveying and Why Does It Matter? From the property lines defining your home to the skyscrapers shaping our cities and the roads conn",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 796899,
+   "initial": {
+    "total": 238596,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "1440",
+   "page": "blog/cloud-based-gis-solutions/",
+   "overflow": 0,
+   "title": "Choosing the Best Cloud-Based GIS Solutions: A Comprehensive Buyers Guide | Orion TerraMetrics",
+   "desc": "Introduction: Reshaping Geospatial with Cloud Power The world of Geographic Information Systems (GIS) is undergoing a monumental shift. For decades, geospa",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 443876,
+   "initial": {
+    "total": 227895,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "1440",
+   "page": "blog/essential-gis-skills-every-professional-must-have/",
+   "overflow": 0,
+   "title": "The Essential GIS Skills Every Professional Must Master | Orion TerraMetrics",
+   "desc": "In a world driven by data, location has become the universal key to unlocking deeper insights. From optimizing supply chains to mitigating climate change, ",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 444968,
+   "initial": {
+    "total": 244137,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "1440",
+   "page": "blog/what-is-the-future-of-gis/",
+   "overflow": 0,
+   "title": "What is the Future of GIS: Innovations Shaping Tomorrows Geospatial World | Orion TerraMetrics",
+   "desc": "Introduction: The Evolving Geospatial Landscape Geographic Information Systems (GIS) have moved far beyond the static, two-dimensional maps of the past. On",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 429765,
+   "initial": {
+    "total": 228934,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "1440",
+   "page": "blog/which-software-is-used-for-gis/",
+   "overflow": 0,
+   "title": "Which software is used for GIS: What Tools Professionals Use Today | Orion TerraMetrics",
+   "desc": "Introduction: Navigating the Modern GIS Landscape In a world increasingly driven by data, location is the unifying thread that connects disparate informati",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 445567,
+   "initial": {
+    "total": 244736,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "1440",
+   "page": "blog/is-a-gis-career-good-today-unpacking-the-2025-job-market-future-outlook/",
+   "overflow": 0,
+   "title": "Is a GIS Career Good Today? Unpacking the 2025 Job Market & Future Outlook | Orion TerraMetrics",
+   "desc": "Introduction: The Geospatial Revolution and Your Career In an age where your smartphone knows the fastest route to a new restaurant and global supply chain",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 457470,
+   "initial": {
+    "total": 256639,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "1440",
+   "page": "blog/how-geographic-information-systems-gis-powers-your-world/",
+   "overflow": 0,
+   "title": "How Geographic Information Systems (GIS) Powers Your World: Essential Daily Life Applications of Location Technology | Orion TerraMetrics",
+   "desc": "Geographic Information Systems (GIS) : The Invisible Force Behind Your Connected World From the moment you check the traffic on your morning commute to the",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 480871,
+   "initial": {
+    "total": 280040,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "1440",
+   "page": "blog/the-components-of-geographic-information-systems-gis/",
+   "overflow": 0,
+   "title": "The 5 Main Components of Geographic Information Systems (GIS): Your Ultimate Guide & Complete Breakdown | Orion TerraMetrics",
+   "desc": "Unveiling the Power of Geographic Information Systems (GIS) In a world increasingly driven by data, understanding the “where” is just as critical as the “w",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 480314,
+   "initial": {
+    "total": 279483,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "1440",
+   "page": "blog/what-is-a-gis/",
+   "overflow": 0,
+   "title": "What is a GIS Used For? Complete Guide for Beginners | Orion TerraMetrics",
+   "desc": "Ever wondered how your food delivery app knows exactly where you are, or how emergency responders find the fastest route during a crisis? The answer lies i",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 606220,
+   "initial": {
+    "total": 405389,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "1440",
+   "page": "blog/why-a-gis-career-is-key-to-east-africas-sustainable-future-2/",
+   "overflow": 0,
+   "title": "Why a GIS Career is Key to East Africa’s Sustainable Future | Orion TerraMetrics",
+   "desc": "Learn how a profession in geospatial technology offers impactful opportunities to shape the future of sustainability in the region.",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 265131,
+   "initial": {
+    "total": 215222,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "1440",
+   "page": "blog/the-geospatial-blueprint-for-east-african-development/",
+   "overflow": 0,
+   "title": "The Geospatial Blueprint for East African Development | Orion TerraMetrics",
+   "desc": "Learn how spatial data and mapping technologies are creating a blueprint for sustainable growth and conservation across the region.",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 265941,
+   "initial": {
+    "total": 238106,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "1440",
+   "page": "directory.html",
+   "overflow": 0,
+   "title": "Site directory | Orion TerraMetrics",
+   "desc": "Every page on the Orion TerraMetrics website.",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 191656,
+   "initial": {
+    "total": 200301,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "390",
+   "page": "",
+   "overflow": 0,
+   "title": "Orion TerraMetrics | Spatial intelligence. Real-world impact.",
+   "desc": "Orion TerraMetrics combines geospatial engineering, Earth observation, artificial intelligence and enterprise technology for governments, enterprises and development institutions.",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 1522611,
+   "initial": {
+    "total": 591357,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "390",
+   "page": "solutions.html",
+   "overflow": 0,
+   "title": "Solutions | Orion TerraMetrics",
+   "desc": "Surveying, GIS and spatial analytics, remote sensing, geospatial digital transformation, spatial data infrastructure and consulting from Orion TerraMetrics.",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 485693,
+   "initial": {
+    "total": 333182,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "390",
+   "page": "surveying.html",
+   "overflow": 0,
+   "title": "Surveying & field data collection | Orion TerraMetrics",
+   "desc": "Every investment, permit and design starts with the ground truth. Our surveyors and drone pilots measure it to the centimetre, so engineers, lawyers and bo",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 506786,
+   "initial": {
+    "total": 214687,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "390",
+   "page": "GIS.html",
+   "overflow": 0,
+   "title": "GIS & spatial analytics | Orion TerraMetrics",
+   "desc": "Where should the next branch, clinic or pipeline go? Who is affected, what is changing, what should happen next? We turn location data into clear, defensib",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 346883,
+   "initial": {
+    "total": 234408,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "390",
+   "page": "Remote-Sensing.html",
+   "overflow": 0,
+   "title": "Remote sensing & Earth observation | Orion TerraMetrics",
+   "desc": "Satellites, drones and airborne LiDAR let you see any place, at any scale, over time. We turn that imagery into early warnings, verified facts and monitori",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 472648,
+   "initial": {
+    "total": 245851,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "390",
+   "page": "Utilities.html",
+   "overflow": 0,
+   "title": "Geospatial digital transformation | Orion TerraMetrics",
+   "desc": "Paper forms and scattered spreadsheets hide what is really happening. We put field teams, assets and reporting onto one live platform, so leaders see today",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 348998,
+   "initial": {
+    "total": 249371,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "390",
+   "page": "data-infrastructure.html",
+   "overflow": 0,
+   "title": "Spatial data infrastructure | Orion TerraMetrics",
+   "desc": "When every department keeps its own version of the map, decisions conflict. We build the platforms, registries and governance that give an entire organisat",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 381456,
+   "initial": {
+    "total": 244611,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "390",
+   "page": "consulting.html",
+   "overflow": 0,
+   "title": "Consulting & advisory | Orion TerraMetrics",
+   "desc": "Before the first survey or system, leaders need a clear plan. We help you find where location intelligence creates the most value, design the programme, bu",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 244350,
+   "initial": {
+    "total": 210569,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "390",
+   "page": "industries.html",
+   "overflow": 0,
+   "title": "Industries | Orion TerraMetrics",
+   "desc": "Location intelligence for every sector: government, banking, insurance, retail, real estate, telecoms, mining, logistics, utilities, health, agriculture, environment and more.",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 586445,
+   "initial": {
+    "total": 266536,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "390",
+   "page": "government.html",
+   "overflow": 0,
+   "title": "Government and public sector | Orion TerraMetrics",
+   "desc": "Ministries, counties and agencies use our surveys, registries and platforms to plan, administer land and serve citizens with data they can defend.",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 599013,
+   "initial": {
+    "total": 312768,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "390",
+   "page": "Civil-Engineering.html",
+   "overflow": 0,
+   "title": "Infrastructure and engineering | Orion TerraMetrics",
+   "desc": "Engineers and contractors rely on our survey control, LiDAR and asset data from feasibility to handover.",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 537013,
+   "initial": {
+    "total": 293706,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "390",
+   "page": "energy-utilities.html",
+   "overflow": 0,
+   "title": "Energy, water and utilities | Orion TerraMetrics",
+   "desc": "Water, power and gas operators use our asset registries, network models and inspection data to cut losses, plan maintenance and justify capital spend.",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 572952,
+   "initial": {
+    "total": 294037,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "390",
+   "page": "health.html",
+   "overflow": 0,
+   "title": "Health | Orion TerraMetrics",
+   "desc": "Health departments, faith-based networks and private providers use OrionGIS and our field teams to map facilities, report routinely and see where services ",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 451370,
+   "initial": {
+    "total": 300479,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "390",
+   "page": "development.html",
+   "overflow": 0,
+   "title": "International development and NGOs | Orion TerraMetrics",
+   "desc": "Development partners and NGOs use our field data collection, spatial targeting and live dashboards to put resources where need is greatest and prove the re",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 449960,
+   "initial": {
+    "total": 299379,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "390",
+   "page": "environment.html",
+   "overflow": 0,
+   "title": "Environment and climate | Orion TerraMetrics",
+   "desc": "Conservation bodies, researchers and planners use our Earth observation and analysis to track change, quantify climate risk and report against commitments.",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 465231,
+   "initial": {
+    "total": 319302,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "390",
+   "page": "education.html",
+   "overflow": 0,
+   "title": "Education and research | Orion TerraMetrics",
+   "desc": "Universities, research groups and education authorities use OrionGIS, the Global Data Index and the Orion Academy for teaching, research and planning where",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 417222,
+   "initial": {
+    "total": 319311,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "390",
+   "page": "banking.html",
+   "overflow": 0,
+   "title": "Banking and financial services | Orion TerraMetrics",
+   "desc": "Banks, microfinance institutions and fintechs use location intelligence to grow their networks where customers are, price risk on real ground conditions an",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 358769,
+   "initial": {
+    "total": 286150,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "390",
+   "page": "insurance.html",
+   "overflow": 0,
+   "title": "Insurance | Orion TerraMetrics",
+   "desc": "Insurers and reinsurers use our Earth observation and spatial analysis to understand exposure, design index products and verify claims without sending a te",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 374572,
+   "initial": {
+    "total": 291311,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "390",
+   "page": "retail.html",
+   "overflow": 0,
+   "title": "Retail and consumer goods | Orion TerraMetrics",
+   "desc": "Retailers, FMCG companies and distributors use location intelligence to choose sites, size catchments, balance sales territories and reach every outlet in ",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 402910,
+   "initial": {
+    "total": 315123,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "390",
+   "page": "real-estate.html",
+   "overflow": 0,
+   "title": "Real estate and property | Orion TerraMetrics",
+   "desc": "Developers, investors and property managers use our surveys and spatial analysis to buy the right land, plan what it can carry and manage portfolios with c",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 375115,
+   "initial": {
+    "total": 294068,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "390",
+   "page": "telecoms.html",
+   "overflow": 0,
+   "title": "Telecoms and digital infrastructure | Orion TerraMetrics",
+   "desc": "Mobile operators, tower companies and fibre builders use our surveys and analysis to site infrastructure, plan routes and keep network asset records accura",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 356369,
+   "initial": {
+    "total": 315734,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "390",
+   "page": "mining.html",
+   "overflow": 0,
+   "title": "Mining and natural resources | Orion TerraMetrics",
+   "desc": "Mining, quarrying and oil and gas operators use our UAV LiDAR, volumetrics and Earth observation to measure production, manage concessions and meet environ",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 376816,
+   "initial": {
+    "total": 295769,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "390",
+   "page": "logistics.html",
+   "overflow": 0,
+   "title": "Transport and logistics | Orion TerraMetrics",
+   "desc": "Transport authorities, logistics firms and fleet operators use location intelligence to place depots, plan routes and deliver to places that have no formal",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 388404,
+   "initial": {
+    "total": 302831,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "390",
+   "page": "agriculture.html",
+   "overflow": 0,
+   "title": "Agriculture and food systems | Orion TerraMetrics",
+   "desc": "Agribusinesses, processors and programmes use satellite and drone analysis, farm mapping and field forms to manage land at plot or landscape scale and prov",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 371287,
+   "initial": {
+    "total": 306052,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "390",
+   "page": "clients.html",
+   "overflow": 0,
+   "title": "Clients and partners | Orion TerraMetrics",
+   "desc": "Institutions Orion TerraMetrics works with: county governments, national agencies, health networks, universities and enterprises.",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 543725,
+   "initial": {
+    "total": 417269,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "390",
+   "page": "portfolio.html",
+   "overflow": 0,
+   "title": "Project portfolio | Orion TerraMetrics",
+   "desc": "Projects delivered by Orion TerraMetrics: surveys, LiDAR, location analytics, Earth observation, digital operations and data platforms.",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 722685,
+   "initial": {
+    "total": 316680,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "390",
+   "page": "projects/health-network-facility-reporting.html",
+   "overflow": 0,
+   "title": "Monthly Facility Reporting and Health Dashboards – Faith-Based Health Network | Orion TerraMetrics",
+   "desc": "The 41 hospitals and health centres of a faith-based health network report monthly outpatient and inpatient data on OrionGIS mobile forms. Live dashboards ",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 454369,
+   "initial": {
+    "total": 226812,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "390",
+   "page": "projects/education-department-school-reporting.html",
+   "overflow": 0,
+   "title": "School Registry and Routine Reporting – Education Department | Orion TerraMetrics",
+   "desc": "A school registry plus monthly and termly routine reporting for a faith-based education department, collected by field staff on OrionGIS forms and summaris",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 377705,
+   "initial": {
+    "total": 246818,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "390",
+   "page": "projects/industrial-park-lidar.html",
+   "overflow": 0,
+   "title": "UAV LiDAR Mapping – Industrial Park | Orion TerraMetrics",
+   "desc": "Full-area LiDAR and photogrammetric mapping for a 199.98-acre industrial park, delivering DEMs, DSMs, and orthomosaics with RTK/GCP ground control to suppo",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 525539,
+   "initial": {
+    "total": 234892,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "390",
+   "page": "projects/campus-tree-inventory.html",
+   "overflow": 0,
+   "title": "Tree Inventory & Campus Topographic Survey | Orion TerraMetrics",
+   "desc": "Directed a detailed 12-acre campus tree inventory and topographic survey for a design firm: spatial datasets for environmental management and campus develo",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 510599,
+   "initial": {
+    "total": 244846,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "390",
+   "page": "projects/residential-engineering-surveys.html",
+   "overflow": 0,
+   "title": "Engineering Surveying – Residential Development | Orion TerraMetrics",
+   "desc": "Construction setting-out and building surveys for residential developments, providing precise control for foundation works, structural alignment, and finis",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 514847,
+   "initial": {
+    "total": 221784,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "390",
+   "page": "projects/power-line-lidar-thermal.html",
+   "overflow": 0,
+   "title": "Drone LiDAR & Thermal Inspection – 4 km Power Lines | Orion TerraMetrics",
+   "desc": "UAV-based LiDAR and thermal imaging of a 4km high-voltage transmission corridor, identifying heat stress, insulator defects, conductor sagging, and encroac",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 525691,
+   "initial": {
+    "total": 242660,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "390",
+   "page": "projects/cement-stockpile-volumes.html",
+   "overflow": 0,
+   "title": "Drone LiDAR Stockpile Volume Survey – Cement Plant | Orion TerraMetrics",
+   "desc": "Precision UAV LiDAR surveys with ground control for accurate bulk material stockpile volume computation, supporting production tracking and inventory manag",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 525657,
+   "initial": {
+    "total": 249392,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "390",
+   "page": "projects/road-sewer-drainage-7km.html",
+   "overflow": 0,
+   "title": "Engineering Surveys – 7 km Road, Sewer & Drainage | Orion TerraMetrics",
+   "desc": "Comprehensive surveys for a 7km industrial road project: OGL topographic surveys, geometric design support, setting-out, excavation control, and finished l",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 515758,
+   "initial": {
+    "total": 216025,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "390",
+   "page": "projects/urban-road-corridor-assets.html",
+   "overflow": 0,
+   "title": "Urban Road Corridor Asset Survey | Orion TerraMetrics",
+   "desc": "Complete asset inventory and topographic survey of a major urban road corridor for infrastructure planning and capital works programming.",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 516322,
+   "initial": {
+    "total": 268499,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "390",
+   "page": "projects/drone-land-administration.html",
+   "overflow": 0,
+   "title": "Drone Mapping for Land Administration | Orion TerraMetrics",
+   "desc": "High-resolution UAV mapping for land registration and title adjudication in peri-urban Kenya, enabling systematic land tenure documentation at scale.",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 505812,
+   "initial": {
+    "total": 235239,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "390",
+   "page": "projects/metropolitan-resettlement-planning.html",
+   "overflow": 0,
+   "title": "Resettlement Action Plans – Metropolitan Improvement Programme | Orion TerraMetrics",
+   "desc": "Spatial analysis and resettlement planning support for a metropolitan services improvement programme, covering thousands of affected households.",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 491022,
+   "initial": {
+    "total": 214393,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "390",
+   "page": "projects/rural-water-hydrogeology.html",
+   "overflow": 0,
+   "title": "Hydrogeological Study for Rural Water Access | Orion TerraMetrics",
+   "desc": "Comprehensive hydrogeological survey for an international NGO, guiding rural water access infrastructure, supporting underserved communities across Kenya's",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 560450,
+   "initial": {
+    "total": 233719,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "390",
+   "page": "projects/water-utility-digitization.html",
+   "overflow": 0,
+   "title": "Water Utility Network Digitization | Orion TerraMetrics",
+   "desc": "Full GIS-based asset inventory and network digitization for a major water utility, enabling proactive maintenance and dramatically reducing non-revenue wat",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 499265,
+   "initial": {
+    "total": 215688,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "390",
+   "page": "projects/water-agency-asset-registry.html",
+   "overflow": 0,
+   "title": "Water Utility Asset Registry – National Water Agency | Orion TerraMetrics",
+   "desc": "Full GIS asset registry and utility network model for a national water development agency, mapping 5 dams (113.1M m³ capacity), 12 treatment plants, and 1,",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 516223,
+   "initial": {
+    "total": 248888,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "390",
+   "page": "projects/county-health-intelligence-platform.html",
+   "overflow": 0,
+   "title": "County Health Services Intelligence Platform | Orion TerraMetrics",
+   "desc": "Real-time Business Intelligence Platform for a county government health department: baseline survey and geo-mapping of 178 health facilities across 5 PCNs,",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 472324,
+   "initial": {
+    "total": 224987,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "390",
+   "page": "projects/ngo-health-transformation.html",
+   "overflow": 0,
+   "title": "Health Services Digital Transformation – NGO Network | Orion TerraMetrics",
+   "desc": "Geospatial digital transformation for an NGO health network: 42 facilities geo-mapped and integrated into OrionGIS for streamlined routine reporting, real-",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 357975,
+   "initial": {
+    "total": 223366,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "390",
+   "page": "projects/national-smart-geoportal.html",
+   "overflow": 0,
+   "title": "National Smart Geoportal | Orion TerraMetrics",
+   "desc": "Nationwide GIS platform integrating IoT sensors, real-time traffic, utilities, and environmental data for smart city management and government decision-mak",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 479796,
+   "initial": {
+    "total": 231673,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "390",
+   "page": "projects/cross-border-disease-surveillance.html",
+   "overflow": 0,
+   "title": "Cross-Border Disease Surveillance GIS | Orion TerraMetrics",
+   "desc": "Real-time GIS system tracking disease outbreaks across national borders, integrating health, mobility, and climate data for early warning and response.",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 443867,
+   "initial": {
+    "total": 215580,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "390",
+   "page": "projects/county-sdi.html",
+   "overflow": 0,
+   "title": "County Spatial Data Infrastructure | Orion TerraMetrics",
+   "desc": "Built a full county-level SDI with geoportal, asset registers, and executive dashboards for land, water, and public health management, serving county gover",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 484200,
+   "initial": {
+    "total": 231713,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "390",
+   "page": "projects/national-land-parcel-registry.html",
+   "overflow": 0,
+   "title": "National Land Parcel Registry | Orion TerraMetrics",
+   "desc": "Secure, spatially-indexed land ownership platform providing transparent parcel records, title history, and boundary data for millions of registered parcels",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 484218,
+   "initial": {
+    "total": 222315,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "390",
+   "page": "projects/crop-health-monitoring.html",
+   "overflow": 0,
+   "title": "Crop Health Monitoring – Large-Scale Wheat and Maize Farms | Orion TerraMetrics",
+   "desc": "Multi-temporal satellite and UAV analysis of large-scale wheat and maize zones, generating NDVI, NDRE, and soil moisture indices for precision agronomic in",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 428867,
+   "initial": {
+    "total": 222760,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "390",
+   "page": "projects/metropolitan-urban-expansion.html",
+   "overflow": 0,
+   "title": "Urban Expansion Study – Metropolitan Region | Orion TerraMetrics",
+   "desc": "Multi-decade land cover change detection and urban growth modelling for a fast-growing metropolitan region, informing city-wide planning and infrastructure",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 517637,
+   "initial": {
+    "total": 225676,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "390",
+   "page": "projects/pipeline-route-lidar-terrain.html",
+   "overflow": 0,
+   "title": "LiDAR Terrain Mapping for Pipeline Route Planning | Orion TerraMetrics",
+   "desc": "Airborne LiDAR data acquisition and processing delivering bare-earth DTMs and high-density point clouds for geological assessment and pipeline route planni",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 495150,
+   "initial": {
+    "total": 234955,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "390",
+   "page": "research.html",
+   "overflow": 0,
+   "title": "Research and innovation | Orion TerraMetrics",
+   "desc": "Research and innovation at Orion TerraMetrics: GeoAI, automated cartography and open data at scale.",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 238783,
+   "initial": {
+    "total": 235454,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "390",
+   "page": "technology.html",
+   "overflow": 0,
+   "title": "Technology and OrionGIS | Orion TerraMetrics",
+   "desc": "OrionGIS is an AI-powered geospatial workspace: ask questions in plain words, get finished maps and analysis, collect from the field and run live dashboards.",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 1155430,
+   "initial": {
+    "total": 642179,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "390",
+   "page": "insights.html",
+   "overflow": 0,
+   "title": "Insights | Orion TerraMetrics",
+   "desc": "News, articles, research and events from Orion TerraMetrics.",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 611210,
+   "initial": {
+    "total": 474733,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "390",
+   "page": "newsroom.html",
+   "overflow": 0,
+   "title": "Newsroom | Orion TerraMetrics",
+   "desc": "Company and product announcements, media enquiries and brand assets from Orion TerraMetrics.",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 184036,
+   "initial": {
+    "total": 192681,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "390",
+   "page": "Godwin-Murithi.html",
+   "overflow": 0,
+   "title": "Godwin Murithi, CEO | Orion TerraMetrics",
+   "desc": "Godwin Murithi, Chief Executive Officer of Orion TerraMetrics Africa Limited.",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 197385,
+   "initial": {
+    "total": 193458,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "390",
+   "page": "responsibility.html",
+   "overflow": 0,
+   "title": "Corporate responsibility | Orion TerraMetrics",
+   "desc": "Open data, skills and public-interest work at Orion TerraMetrics.",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 233830,
+   "initial": {
+    "total": 242475,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "390",
+   "page": "about.html",
+   "overflow": 0,
+   "title": "About us | Orion TerraMetrics",
+   "desc": "About Orion TerraMetrics Africa Limited, a geospatial technology company in Nairobi: our founding story, mission, values and leadership.",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 307491,
+   "initial": {
+    "total": 244424,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "390",
+   "page": "leadership.html",
+   "overflow": 0,
+   "title": "Leadership | Orion TerraMetrics",
+   "desc": "The leadership team of Orion TerraMetrics Africa Limited.",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 267863,
+   "initial": {
+    "total": 264534,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "390",
+   "page": "internships.html",
+   "overflow": 0,
+   "title": "Internships and attachments | Orion TerraMetrics",
+   "desc": "Internships and industrial attachments at Orion TerraMetrics for geomatics, GIS, surveying and computer science students.",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 233630,
+   "initial": {
+    "total": 242275,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "390",
+   "page": "careers.html",
+   "overflow": 0,
+   "title": "Careers | Orion TerraMetrics",
+   "desc": "Careers at Orion TerraMetrics: geospatial engineering, software, AI, business development, internships and attachments.",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 196683,
+   "initial": {
+    "total": 205328,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "390",
+   "page": "partners.html",
+   "overflow": 0,
+   "title": "Partners | Orion TerraMetrics",
+   "desc": "Technology, delivery, institutional and development partnerships with Orion TerraMetrics.",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 214298,
+   "initial": {
+    "total": 222943,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "390",
+   "page": "courses.html",
+   "overflow": 0,
+   "title": "Orion Academy | Orion TerraMetrics",
+   "desc": "Professional geospatial training from Orion TerraMetrics: GIS, remote sensing, surveying and corporate training.",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 230845,
+   "initial": {
+    "total": 239490,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "390",
+   "page": "introduction-to-GIS-using-QGIS.html",
+   "overflow": 0,
+   "title": "Introduction to GIS Using QGIS | Orion TerraMetrics",
+   "desc": "A free beginner GIS course in QGIS from the Orion Academy.",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 226017,
+   "initial": {
+    "total": 234662,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "390",
+   "page": "enroll.html",
+   "overflow": 0,
+   "title": "Enrol | Orion TerraMetrics",
+   "desc": "Enrol in the Orion Academy course Introduction to GIS Using QGIS.",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 185496,
+   "initial": {
+    "total": 194141,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "390",
+   "page": "contact.html",
+   "overflow": 0,
+   "title": "Contact | Orion TerraMetrics",
+   "desc": "Contact Orion TerraMetrics: discuss a project, request a proposal, book a consultation, partnerships and media.",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 207452,
+   "initial": {
+    "total": 216097,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "390",
+   "page": "trust.html",
+   "overflow": 0,
+   "title": "Trust and governance | Orion TerraMetrics",
+   "desc": "Security, privacy, ethics and the policies that govern Orion TerraMetrics.",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 184113,
+   "initial": {
+    "total": 192758,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "390",
+   "page": "privacy.html",
+   "overflow": 0,
+   "title": "Privacy notice | Orion TerraMetrics",
+   "desc": "How Orion TerraMetrics collects, uses and protects personal data under the Kenya Data Protection Act, 2019.",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 184021,
+   "initial": {
+    "total": 192666,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "390",
+   "page": "cookies.html",
+   "overflow": 0,
+   "title": "Cookie notice | Orion TerraMetrics",
+   "desc": "How the Orion TerraMetrics website uses cookies and analytics.",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 183172,
+   "initial": {
+    "total": 191817,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "390",
+   "page": "terms.html",
+   "overflow": 0,
+   "title": "Terms of use | Orion TerraMetrics",
+   "desc": "Terms for using the Orion TerraMetrics website.",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 183264,
+   "initial": {
+    "total": 191909,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "390",
+   "page": "accessibility.html",
+   "overflow": 0,
+   "title": "Accessibility statement | Orion TerraMetrics",
+   "desc": "Our commitment to an accessible website, targeting WCAG 2.2 AA.",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 183296,
+   "initial": {
+    "total": 191941,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "390",
+   "page": "security.html",
+   "overflow": 0,
+   "title": "Information security | Orion TerraMetrics",
+   "desc": "How Orion TerraMetrics protects client and project data.",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 183359,
+   "initial": {
+    "total": 192004,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "390",
+   "page": "ethics.html",
+   "overflow": 0,
+   "title": "Business ethics | Orion TerraMetrics",
+   "desc": "The standards Orion TerraMetrics holds itself to.",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 183167,
+   "initial": {
+    "total": 191812,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "390",
+   "page": "blog/",
+   "overflow": 0,
+   "title": "Blog | Orion TerraMetrics",
+   "desc": "Articles on GIS, surveying, remote sensing and location intelligence from Orion TerraMetrics.",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 933440,
+   "initial": {
+    "total": 307057,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "390",
+   "page": "blog/the-shapefile-is-30-years-old-is-it-finally-dead/",
+   "overflow": 0,
+   "title": "The Shapefile Is 30 Years Old. Is It Finally Dead? | Orion TerraMetrics",
+   "desc": "You have probably sent a zipped folder to a colleague with four files inside it — a .shp, a .shx, a .dbf, and a .prj — and then received a panicked message",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 447259,
+   "initial": {
+    "total": 303482,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "390",
+   "page": "blog/drone-lidar-surveying-for-infrastructure-projects-in-kenya/",
+   "overflow": 0,
+   "title": "Drone LiDAR Surveying for Infrastructure Projects in Kenya | Orion TerraMetrics",
+   "desc": "Introduction to Drone LiDAR Surveying in Kenya Kenya’s infrastructure development faces a persistent challenge: obtaining accurate terrain data across dive",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 428800,
+   "initial": {
+    "total": 361001,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "390",
+   "page": "blog/core-functions-of-desktop-gis-software/",
+   "overflow": 0,
+   "title": "Core Functions of Desktop GIS Software | Orion TerraMetrics",
+   "desc": "Understanding Desktop GIS Software: Core Functions Desktop GIS software transforms raw geographic data into actionable intelligence, serving as the corners",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 462377,
+   "initial": {
+    "total": 244690,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "390",
+   "page": "blog/custom-gis-development-opportunities/",
+   "overflow": 0,
+   "title": "Custom GIS Development Opportunities | Orion TerraMetrics",
+   "desc": "Introduction to Custom GIS Development The geographic information systems market stands at a critical inflection point. While global geospatial analytics r",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 457597,
+   "initial": {
+    "total": 299092,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "390",
+   "page": "blog/purpose-of-sectional-property-survey/",
+   "overflow": 0,
+   "title": "Sectional Property Surveys Explained | Orion TerraMetrics",
+   "desc": "Understanding the Basics of Sectional Property Survey When property owners or developers need to divide a single piece of land into multiple, individually ",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 522449,
+   "initial": {
+    "total": 253286,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "390",
+   "page": "blog/the-3-main-types-of-surveying/",
+   "overflow": 0,
+   "title": "The 3 Main Types of Surveying | Orion TerraMetrics",
+   "desc": "Introduction: What is Surveying and Why Does It Matter? From the property lines defining your home to the skyscrapers shaping our cities and the roads conn",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 796899,
+   "initial": {
+    "total": 238596,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "390",
+   "page": "blog/cloud-based-gis-solutions/",
+   "overflow": 0,
+   "title": "Choosing the Best Cloud-Based GIS Solutions: A Comprehensive Buyers Guide | Orion TerraMetrics",
+   "desc": "Introduction: Reshaping Geospatial with Cloud Power The world of Geographic Information Systems (GIS) is undergoing a monumental shift. For decades, geospa",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 443876,
+   "initial": {
+    "total": 227895,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "390",
+   "page": "blog/essential-gis-skills-every-professional-must-have/",
+   "overflow": 0,
+   "title": "The Essential GIS Skills Every Professional Must Master | Orion TerraMetrics",
+   "desc": "In a world driven by data, location has become the universal key to unlocking deeper insights. From optimizing supply chains to mitigating climate change, ",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 444968,
+   "initial": {
+    "total": 244137,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "390",
+   "page": "blog/what-is-the-future-of-gis/",
+   "overflow": 0,
+   "title": "What is the Future of GIS: Innovations Shaping Tomorrows Geospatial World | Orion TerraMetrics",
+   "desc": "Introduction: The Evolving Geospatial Landscape Geographic Information Systems (GIS) have moved far beyond the static, two-dimensional maps of the past. On",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 429765,
+   "initial": {
+    "total": 228934,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "390",
+   "page": "blog/which-software-is-used-for-gis/",
+   "overflow": 0,
+   "title": "Which software is used for GIS: What Tools Professionals Use Today | Orion TerraMetrics",
+   "desc": "Introduction: Navigating the Modern GIS Landscape In a world increasingly driven by data, location is the unifying thread that connects disparate informati",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 445567,
+   "initial": {
+    "total": 244736,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "390",
+   "page": "blog/is-a-gis-career-good-today-unpacking-the-2025-job-market-future-outlook/",
+   "overflow": 0,
+   "title": "Is a GIS Career Good Today? Unpacking the 2025 Job Market & Future Outlook | Orion TerraMetrics",
+   "desc": "Introduction: The Geospatial Revolution and Your Career In an age where your smartphone knows the fastest route to a new restaurant and global supply chain",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 457470,
+   "initial": {
+    "total": 256639,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "390",
+   "page": "blog/how-geographic-information-systems-gis-powers-your-world/",
+   "overflow": 0,
+   "title": "How Geographic Information Systems (GIS) Powers Your World: Essential Daily Life Applications of Location Technology | Orion TerraMetrics",
+   "desc": "Geographic Information Systems (GIS) : The Invisible Force Behind Your Connected World From the moment you check the traffic on your morning commute to the",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 480871,
+   "initial": {
+    "total": 280040,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "390",
+   "page": "blog/the-components-of-geographic-information-systems-gis/",
+   "overflow": 0,
+   "title": "The 5 Main Components of Geographic Information Systems (GIS): Your Ultimate Guide & Complete Breakdown | Orion TerraMetrics",
+   "desc": "Unveiling the Power of Geographic Information Systems (GIS) In a world increasingly driven by data, understanding the “where” is just as critical as the “w",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 480314,
+   "initial": {
+    "total": 279483,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "390",
+   "page": "blog/what-is-a-gis/",
+   "overflow": 0,
+   "title": "What is a GIS Used For? Complete Guide for Beginners | Orion TerraMetrics",
+   "desc": "Ever wondered how your food delivery app knows exactly where you are, or how emergency responders find the fastest route during a crisis? The answer lies i",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 606220,
+   "initial": {
+    "total": 245831,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "390",
+   "page": "blog/why-a-gis-career-is-key-to-east-africas-sustainable-future-2/",
+   "overflow": 0,
+   "title": "Why a GIS Career is Key to East Africa’s Sustainable Future | Orion TerraMetrics",
+   "desc": "Learn how a profession in geospatial technology offers impactful opportunities to shape the future of sustainability in the region.",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 265131,
+   "initial": {
+    "total": 215222,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "390",
+   "page": "blog/the-geospatial-blueprint-for-east-african-development/",
+   "overflow": 0,
+   "title": "The Geospatial Blueprint for East African Development | Orion TerraMetrics",
+   "desc": "Learn how spatial data and mapping technologies are creating a blueprint for sustainable growth and conservation across the region.",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 265941,
+   "initial": {
+    "total": 238106,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  },
+  {
+   "viewport": "390",
+   "page": "directory.html",
+   "overflow": 0,
+   "title": "Site directory | Orion TerraMetrics",
+   "desc": "Every page on the Orion TerraMetrics website.",
+   "h1": 1,
+   "deadLinks": 0,
+   "bytes": 191656,
+   "initial": {
+    "total": 200301,
+    "js": 20189,
+    "css": 39862
+   },
+   "axe": []
+  }
+ ]
+}
