@@ -1,6 +1,6 @@
 {
- "when": "2026-11-29T19:54:31.545Z",
- "origin": "http://127.0.0.1:44521",
+ "when": "2026-12-03T21:10:27.220Z",
+ "origin": "http://127.0.0.1:43579",
  "base": "/company/",
  "viewports": [
   [
@@ -202,9 +202,9 @@
    "desc": "Water, power and gas operators use our asset registries, network models and inspection data to cut losses, plan maintenance and justify capital spend.",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 685448,
+   "bytes": 673304,
    "initial": {
-    "total": 685448,
+    "total": 673304,
     "js": 20189,
     "css": 39862
    },
@@ -236,7 +236,7 @@
    "deadLinks": 0,
    "bytes": 566194,
    "initial": {
-    "total": 566194,
+    "total": 522758,
     "js": 20189,
     "css": 39862
    },
@@ -250,9 +250,9 @@
    "desc": "Conservation bodies, researchers and planners use our Earth observation and analysis to track change, quantify climate risk and report against commitments.",
    "h1": 1,
    "deadLinks": 0,
-   "bytes": 981225,
+   "bytes": 1021637,
    "initial": {
-    "total": 981225,
+    "total": 1021637,
     "js": 20189,
     "css": 39862
    },

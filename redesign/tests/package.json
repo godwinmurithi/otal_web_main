@@ -6,7 +6,9 @@
   "scripts": {
     "qa": "node qa.mjs",
     "interactions": "node interactions.mjs",
-    "matrix": "for b in chromium firefox webkit; do BROWSER=$b node interactions.mjs || exit 1; done"
+    "matrix": "for b in chromium firefox webkit; do BROWSER=$b node interactions.mjs || exit 1; done",
+    "visual": "node visual.mjs",
+    "visual:update": "UPDATE=1 node visual.mjs"
   },
   "devDependencies": {
     "axe-core": "4.10.2",

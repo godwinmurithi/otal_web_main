@@ -7,3 +7,4 @@ releases/
 .next-dist
 reports/qa/shots/
 *-full.png
+reports/visual/
