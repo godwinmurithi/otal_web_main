@@ -1,0 +1,9 @@
+pages 91 x 2 viewports, internal links 110, blockers 164, warnings 0
+    91  axe serious color-contrast : Elements must meet minimum color contrast ratio thresholds
+    46  3 links without a real href
+    22  axe serious link-in-text-block : Links must be distinguishable without relying on color
+     2  2 links without a real href
+     2  axe serious link-name : Links must have discernible text
+     1  axe serious scrollable-region-focusable : Scrollable region must have keyboard access
+report: /root/wt-corp-spec/redesign/reports/w0/strict/qa-report.json  screenshots: /root/wt-corp-spec/redesign/reports/w0/strict/shots
+exit=1

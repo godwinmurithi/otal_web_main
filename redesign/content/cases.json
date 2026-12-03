@@ -1,0 +1,23 @@
+{
+ "_readme": "Case-study write-ups (02 §5 Portfolio and case studies). One entry per project slug in data.py. Fields: engagement, location (country or region only, never an identifying place), challenge, approach, methodology (list), deliverables (list), results. Every entry renders through gate('case.<slug>'): preview shows it marked 'Pending approval', production omits it until approvals.json marks that key approved. Never name clients. Write only what the project team can evidence.",
+ "health-network-facility-reporting": {
+  "status": "draft",
+  "engagement": "Platform deployment and ongoing reporting support",
+  "location": "Kenya",
+  "challenge": "Monthly outpatient and inpatient figures from 41 hospitals and health centres reached the network's head office on paper and in spreadsheets, so leaders could not see maternal and newborn red flags, disease trends or facility performance until long after the month closed.",
+  "approach": "Orion moved monthly reporting onto OrionGIS mobile forms that facility staff complete themselves, and built live dashboards on the same submissions so the network reads one set of numbers.",
+  "methodology": ["Monthly outpatient and inpatient reporting forms, mirroring the network's existing returns", "Facility roster so every submission is tied to one facility and one month", "Dashboards for maternal and newborn red flags, disease trends and facility performance", "Annual report to facility leaders produced from the deduplicated data"],
+  "deliverables": ["Mobile reporting forms", "Live dashboards", "Annual report to facility leaders"],
+  "results": "All 41 facilities report monthly on OrionGIS, and the network's annual report to facility leaders was produced from the same data."
+ },
+ "education-department-school-reporting": {
+  "status": "draft",
+  "engagement": "Platform deployment",
+  "location": "Kenya",
+  "challenge": "The department had no single registry of its schools and no regular, comparable picture of what was happening in them each month and each term.",
+  "approach": "Orion set up a school registry and routine reporting on OrionGIS forms collected by field staff, and summarised the results in dashboards for the department's leadership.",
+  "methodology": ["School registry form", "Monthly and termly routine reporting forms", "Three dashboards: registry, monthly and termly"],
+  "deliverables": ["School registry", "Monthly and termly reporting forms", "Three live dashboards"],
+  "results": "Leadership follows the registry, monthly and termly reporting in three live dashboards."
+ }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "orion-corporate-site-tests",
+  "private": true,
+  "type": "module",
+  "description": "QA for the corporate site build. Pinned dev dependencies only; the site itself has none.",
+  "scripts": {
+    "qa": "node qa.mjs",
+    "interactions": "node interactions.mjs",
+    "matrix": "for b in chromium firefox webkit; do BROWSER=$b node interactions.mjs || exit 1; done",
+    "visual": "node visual.mjs",
+    "visual:update": "UPDATE=1 node visual.mjs"
+  },
+  "devDependencies": {
+    "axe-core": "4.10.2",
+    "playwright-core": "1.55.0"
+  }
+}
