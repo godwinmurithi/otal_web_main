@@ -17,6 +17,8 @@ from sitegen import release
 PRODUCTION_REQUIRED = ["policies", "placeholder.images"]
 
 def build():
+    from sitegen.validate import check_or_exit
+    check_or_exit()  # T01: schemas, slugs, relationships, images; refuses to build on errors
     if not PREVIEW:
         import os
         from sitegen.core import approved, APPROVALS
