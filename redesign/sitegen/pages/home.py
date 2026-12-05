@@ -20,7 +20,7 @@ TECH_COPY = {"orionai": "AI-assisted spatial discovery, analysis and map creatio
              "map-studio": "Create, analyse and share spatial projects.",
              "forms": "Collect, validate and synchronise field information.",
              "insights": "Monitor performance through interactive dashboards.",
-             "data-hub": "Discover and access spatial datasets."}
+             "data-hub": "Open and premium datasets, indexed and profiled for your projects."}
 TECH_ORDER = ["orionai", "map-studio", "forms", "insights", "data-hub"]
 
 def metric(p):
