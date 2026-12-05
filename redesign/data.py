@@ -110,7 +110,7 @@ INDUSTRIES = {
 PRODUCTS = [
  ("orionai","Orion AI","orionai-icon","prod-orionai-peru","Ask a question the way you would ask an analyst. Get back a finished map, table or dashboard, explained in plain language and showing its sources.","/product/orion-ai"),
  ("map-studio","Map Studio","map-studio-icon","wf-map","Turn any data into a map your stakeholders understand at a glance, then share it with a single link.","/product/map-studio"),
- ("data-hub","Orion SDH","data-hub-icon","wf-discover","Start with the world's open data already found for you: tens of thousands of datasets, ready to put on a map.","/product/data-explorer"),
+ ("data-hub","Orion Data","data-hub-icon","wf-discover","The global geospatial data index: open and premium datasets, indexed and profiled for your projects.","/global-geospatial-data-index"),
  ("forms","Orion Collect","forms-icon","prod-forms-draft","Collect from the field, even offline, and see every submission land on the map the moment it syncs.","/product/orion-collect"),
  ("insights","Orion Insights","insights-icon","prod-insights-qa","Live dashboards for programmes and operations, so leadership sees today's numbers instead of last quarter's report.","/product/orion-insights"),
 ]
