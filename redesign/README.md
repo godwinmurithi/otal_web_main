@@ -7,6 +7,7 @@ Static, dependency-free build of the new orionterrametrics.co.ke. The legacy sit
 - `src/site.css`, `src/site.js`: design system (navy #07334f, green #0e9637, gold #d4af37; Nunito Sans + Roboto) and behaviour (mega menus, search, filters, tabs, forms).
 - `assets/`: WebP images converted from the repo's real project photos and OrionGIS screenshots; client and product logos.
 - `tests/qa.mjs`: Playwright crawl of every page at 1440 px and 390 px: JS errors, 4xx assets, horizontal overflow, broken internal links, screenshots.
+- `tests/visual.mjs`: visual regression. It screenshots the first screen of 14 page types at 1440 and 390 px and compares each one with `tests/visual/baseline/<browser>/`. A shot fails when more than 0.5% of its pixels change. The current and diff images go to `reports/visual/`. After a reviewed, intended design change, refresh the baselines with `UPDATE=1 node tests/visual.mjs`. The corp pipeline runs it before publishing.
 
 ## Build and preview
 

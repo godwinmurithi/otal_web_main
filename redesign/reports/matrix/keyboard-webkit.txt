@@ -1,0 +1,29 @@
+engine webkit 26.0
+PASS K1 skip link is first stop, visible on focus, moves focus to main @1440
+PASS K2 header tab order follows visual order, every stop visible with a focus ring @1440
+PASS K3 mega menu by keyboard: Enter opens, Tab enters links, Escape closes to button, Tab out closes @1440
+PASS K4 search dialog by keyboard: Enter opens, focus in input, results reachable, trap, Escape returns @1440
+PASS K5 contact form by keyboard: every field reachable with label, arrow keys pick type, empty submit focuses first invalid @1440
+PASS K6 portfolio filters by keyboard: Space toggles, URL updates, clear-all reachable @1440
+PASS K7 tabs by keyboard: Tab lands on the selected tab only, arrows switch, Tab moves into the panel @1440
+PASS K8 rails by keyboard: arrows and rail reachable, Enter scrolls only that rail, arrows hidden when it fits @1440
+PASS K9 no keyboard trap: Tab walks the whole home page and wraps without getting stuck @1440
+PASS K1 skip link is first stop, visible on focus, moves focus to main @1180
+PASS K2 header tab order follows visual order, every stop visible with a focus ring @1180
+PASS K3 drawer by keyboard: Enter opens, focus moves in, items reachable, sub-menu opens, Escape returns focus @1180
+PASS K4 search dialog by keyboard: Enter opens, focus in input, results reachable, trap, Escape returns @1180
+PASS K5 contact form by keyboard: every field reachable with label, arrow keys pick type, empty submit focuses first invalid @1180
+PASS K6 portfolio filters by keyboard: Space toggles, URL updates, clear-all reachable @1180
+PASS K7 tabs by keyboard: Tab lands on the selected tab only, arrows switch, Tab moves into the panel @1180
+PASS K8 rails by keyboard: arrows and rail reachable, Enter scrolls only that rail, arrows hidden when it fits @1180
+PASS K9 no keyboard trap: Tab walks the whole home page and wraps without getting stuck @1180
+PASS K1 skip link is first stop, visible on focus, moves focus to main @1024
+PASS K2 header tab order follows visual order, every stop visible with a focus ring @1024
+PASS K3 drawer by keyboard: Enter opens, focus moves in, items reachable, sub-menu opens, Escape returns focus @1024
+PASS K4 search dialog by keyboard: Enter opens, focus in input, results reachable, trap, Escape returns @1024
+PASS K5 contact form by keyboard: every field reachable with label, arrow keys pick type, empty submit focuses first invalid @1024
+PASS K6 portfolio filters by keyboard: Space toggles, URL updates, clear-all reachable @1024
+PASS K7 tabs by keyboard: Tab lands on the selected tab only, arrows switch, Tab moves into the panel @1024
+PASS K8 rails by keyboard: arrows and rail reachable, Enter scrolls only that rail, arrows hidden when it fits @1024
+PASS K9 no keyboard trap: Tab walks the whole home page and wraps without getting stuck @1024
+webkit keyboard: 27/27 passed

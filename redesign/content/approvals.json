@@ -1,0 +1,87 @@
+{
+ "_doc": "Content register (spec A02). Status: draft | review | approved | published. Preview builds show non-approved items with a 'Pending approval' marker; production builds (PREVIEW=0) omit them. Change status only with the named owner's sign-off and record the evidence.",
+ "home.logos": {
+  "status": "review",
+  "claim": "Seven institutional logos shown as 'Clients and partners'",
+  "evidence": "Logos from the current orionterrametrics.co.ke site",
+  "owner": "Management",
+  "needs": "Confirm each relationship, its category (client, partner, collaborator) and permission to display"
+ },
+ "project.metrics": {
+  "status": "review",
+  "claim": "Case-study figures (acres, assets, parcels, households, facilities, capacity, accuracy)",
+  "evidence": "Kept as on the current site (VERIFY.md)",
+  "owner": "Management",
+  "needs": "Verify each figure and attribution (company vs team experience); resolve the 41 vs 42 facility count"
+ },
+ "home.differentiation": {
+  "status": "review",
+  "claim": "Field-to-enterprise delivery, methodology and proprietary technology statements",
+  "evidence": "Links to published case studies, method pages and OrionGIS",
+  "owner": "Management",
+  "needs": "Approve wording"
+ },
+ "company.mission": {
+  "status": "draft",
+  "claim": "Mission, vision and values",
+  "evidence": "Proposed wording",
+  "owner": "Management",
+  "needs": "Approve or replace"
+ },
+ "policies": {
+  "status": "draft",
+  "claim": "Privacy, cookies, terms, accessibility, security and ethics pages",
+  "evidence": "Drafts",
+  "owner": "Legal + management",
+  "needs": "Legal review under the Kenya Data Protection Act, 2019"
+ },
+ "careers.process": {
+  "status": "draft",
+  "claim": "Recruitment process steps",
+  "evidence": "Proposed",
+  "owner": "HR",
+  "needs": "Approve"
+ },
+ "placeholder.images": {
+  "status": "draft",
+  "claim": "18 placeholder photographs (ph-*.webp, Wikimedia Commons)",
+  "evidence": "PLACEHOLDER-IMAGES.md",
+  "owner": "Marketing",
+  "needs": "Replace with approved Orion photography"
+ },
+ "solutions.copy": {
+  "status": "review",
+  "claim": "Solution page challenges, method guidance, deliverables and FAQs (content/solutions.json)",
+  "evidence": "Explanatory copy written 2026-11-29 from the spec page contracts; no equipment, SLAs or figures",
+  "owner": "Technical leads",
+  "needs": "Review for accuracy against how Orion actually delivers each service"
+ },
+ "brand.claims": {
+  "status": "review",
+  "claim": "Founding story and credentials: incorporated April 2025; 250+ projects delivered; 20+ years combined founding-team expertise; Kenya, Somalia, Somaliland, Zimbabwe; ISO-certified quality systems; 50+ organisations digitised",
+  "evidence": "Listed as approved claims in Orion Brand & Voice Guide v2.0 (May 2026) §1, §9.1",
+  "owner": "Management",
+  "needs": "Confirm the May 2026 figures are still current (projects, organisations digitised) and supply the ISO certificate (standard, scope, number, expiry) for the trust page"
+ },
+ "case.health-network-facility-reporting": {
+  "status": "review",
+  "claim": "Case write-up: challenge, approach, methodology, deliverables, results",
+  "evidence": "Drafted 2026-11-29 from the published case summary and the platform deployment (forms, roster, dashboards, annual report)",
+  "owner": "Project lead + Management",
+  "needs": "Confirm the 'before' situation (paper/spreadsheets) is accurate and the client is content with the description"
+ },
+ "case.education-department-school-reporting": {
+  "status": "review",
+  "claim": "Case write-up: challenge, approach, methodology, deliverables, results",
+  "evidence": "Drafted 2026-11-29 from the published case summary and the three dashboards (registry, monthly, termly)",
+  "owner": "Project lead + Management",
+  "needs": "Confirm the 'before' situation and that the client is content with the description"
+ },
+ "case.writeups": {
+  "status": "review",
+  "claim": "Case-study write-ups for the other 21 projects",
+  "evidence": "None in the repository: the old site's portfolio-details page is template placeholder text",
+  "owner": "Project leads",
+  "needs": "Fill content/cases.json per project (engagement, country, challenge, approach, methodology, deliverables, results)"
+ }
+}

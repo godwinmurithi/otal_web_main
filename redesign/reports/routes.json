@@ -1,0 +1,809 @@
+{
+ "live_origin": "https://orionterrametrics.co.ke/",
+ "live_pages": [
+  {
+   "url": "https://orionterrametrics.co.ke/",
+   "status": 200,
+   "final": "https://orionterrametrics.co.ke/",
+   "title": "Orion Terrametrics Africa Limited",
+   "path": "/",
+   "new_build": "index.html"
+  },
+  {
+   "url": "https://orionterrametrics.co.ke/index.html",
+   "status": 200,
+   "final": "https://orionterrametrics.co.ke/index.html",
+   "title": "Orion Terrametrics Africa Limited",
+   "path": "/index.html",
+   "new_build": "index.html"
+  },
+  {
+   "url": "https://orionterrametrics.co.ke/surveying.html",
+   "status": 200,
+   "final": "https://orionterrametrics.co.ke/surveying.html",
+   "title": "Professional Land Surveying Services in Kenya | Cadastral, Engineering & Topographic Surveys | Orion Terrametrics",
+   "path": "/surveying.html",
+   "new_build": "surveying.html"
+  },
+  {
+   "url": "https://orionterrametrics.co.ke/GIS.html",
+   "status": 200,
+   "final": "https://orionterrametrics.co.ke/GIS.html",
+   "title": "Professional GIS Solutions & Geospatial Services in Kenya | Orion Terrametrics Africa",
+   "path": "/GIS.html",
+   "new_build": "GIS.html"
+  },
+  {
+   "url": "https://orionterrametrics.co.ke/Remote-Sensing.html",
+   "status": 200,
+   "final": "https://orionterrametrics.co.ke/Remote-Sensing.html",
+   "title": "Remote Sensing &amp; Earth Observation Services in Kenya | UAV, Satellite &amp; LiDAR | Orion Terrametrics",
+   "path": "/Remote-Sensing.html",
+   "new_build": "Remote-Sensing.html"
+  },
+  {
+   "url": "https://orionterrametrics.co.ke/Utilities.html",
+   "status": 200,
+   "final": "https://orionterrametrics.co.ke/Utilities.html",
+   "title": "Geospatial Digital Transformation Services in Kenya | Workflow Digitization &amp; Spatial Automation | Orion Terrametric",
+   "path": "/Utilities.html",
+   "new_build": "Utilities.html"
+  },
+  {
+   "url": "https://orionterrametrics.co.ke/CloudGIS.html",
+   "status": 200,
+   "final": "https://orionterrametrics.co.ke/CloudGIS.html",
+   "title": "OrionGIS - Cloud GIS Platform | Orion Terrametrics",
+   "path": "/CloudGIS.html",
+   "new_build": "redirect:technology.html"
+  },
+  {
+   "url": "https://orionterrametrics.co.ke/OrionSpatialDataHub.html",
+   "status": 200,
+   "final": "https://orionterrametrics.co.ke/OrionSpatialDataHub.html",
+   "title": "Orion Spatial Data Hub - Africa's Open Geospatial Infrastructure",
+   "path": "/OrionSpatialDataHub.html",
+   "new_build": "redirect:technology.html#data-hub"
+  },
+  {
+   "url": "https://orionterrametrics.co.ke/courses.html",
+   "status": 200,
+   "final": "https://orionterrametrics.co.ke/courses.html",
+   "title": "Orion Academy \u2014 Geospatial Courses | Orion Terrametrics Africa",
+   "path": "/courses.html",
+   "new_build": "courses.html"
+  },
+  {
+   "url": "https://orionterrametrics.co.ke/portfolio.html",
+   "status": 200,
+   "final": "https://orionterrametrics.co.ke/portfolio.html",
+   "title": "Projects &amp; Portfolio | Orion Terrametrics Africa",
+   "path": "/portfolio.html",
+   "new_build": "portfolio.html"
+  },
+  {
+   "url": "https://orionterrametrics.co.ke/blog/",
+   "status": 200,
+   "final": "https://orionterrametrics.co.ke/blog/",
+   "title": "Orion Terrametrics Spatial Inisghts - GIS &amp; Surveying Insights",
+   "path": "/blog/",
+   "new_build": "blog/index.html"
+  },
+  {
+   "url": "https://orionterrametrics.co.ke/${categoryLink}",
+   "status": 404,
+   "final": "https://orionterrametrics.co.ke/${categoryLink}",
+   "title": "",
+   "path": "/${categoryLink}",
+   "new_build": null
+  },
+  {
+   "url": "https://orionterrametrics.co.ke/${post.link}",
+   "status": 404,
+   "final": "https://orionterrametrics.co.ke/${post.link}",
+   "title": "",
+   "path": "/${post.link}",
+   "new_build": null
+  },
+  {
+   "url": "https://orionterrametrics.co.ke/${authorLink}",
+   "status": 404,
+   "final": "https://orionterrametrics.co.ke/${authorLink}",
+   "title": "",
+   "path": "/${authorLink}",
+   "new_build": null
+  },
+  {
+   "url": "https://orionterrametrics.co.ke/CloudGIS",
+   "status": 404,
+   "final": "https://orionterrametrics.co.ke/CloudGIS",
+   "title": "",
+   "path": "/CloudGIS",
+   "new_build": null
+  },
+  {
+   "url": "https://orionterrametrics.co.ke/introduction-to-GIS-using-QGIS.html",
+   "status": 200,
+   "final": "https://orionterrametrics.co.ke/introduction-to-GIS-using-QGIS.html",
+   "title": "Gentle Introduction to GIS in QGIS | Orion Terrametrics Africa",
+   "path": "/introduction-to-GIS-using-QGIS.html",
+   "new_build": "introduction-to-GIS-using-QGIS.html"
+  },
+  {
+   "url": "https://orionterrametrics.co.ke/blog/page/2/",
+   "status": 200,
+   "final": "https://orionterrametrics.co.ke/blog/page/2/",
+   "title": "Orion Terrametrics Spatial Inisghts - Page 2 of 2 - GIS &amp; Surveying Insights",
+   "path": "/blog/page/2/",
+   "new_build": null
+  },
+  {
+   "url": "https://orionterrametrics.co.ke/blog/events/",
+   "status": 200,
+   "final": "https://orionterrametrics.co.ke/blog/events/",
+   "title": "Upcoming Events &#8211; Orion Terrametrics Spatial Inisghts",
+   "path": "/blog/events/",
+   "new_build": null
+  },
+  {
+   "url": "https://orionterrametrics.co.ke/blog/category/gis-and-mapping/",
+   "status": 200,
+   "final": "https://orionterrametrics.co.ke/blog/category/gis-and-mapping/",
+   "title": "GIS &amp; Mapping Archives - Orion Terrametrics Spatial Inisghts",
+   "path": "/blog/category/gis-and-mapping/",
+   "new_build": null
+  },
+  {
+   "url": "https://orionterrametrics.co.ke/blog/category/land-surveying/",
+   "status": 200,
+   "final": "https://orionterrametrics.co.ke/blog/category/land-surveying/",
+   "title": "Land Surveying Archives - Orion Terrametrics Spatial Inisghts",
+   "path": "/blog/category/land-surveying/",
+   "new_build": null
+  },
+  {
+   "url": "https://orionterrametrics.co.ke/blog/category/remote-sensing/",
+   "status": 200,
+   "final": "https://orionterrametrics.co.ke/blog/category/remote-sensing/",
+   "title": "Remote Sensing &amp; Earth Observation Archives - Orion Terrametrics Spatial Inisghts",
+   "path": "/blog/category/remote-sensing/",
+   "new_build": null
+  },
+  {
+   "url": "https://orionterrametrics.co.ke/blog/category/learning-hub-gis-resources/",
+   "status": 200,
+   "final": "https://orionterrametrics.co.ke/blog/category/learning-hub-gis-resources/",
+   "title": "Learning Hub &amp; GIS Resources Archives - Orion Terrametrics Spatial Inisghts",
+   "path": "/blog/category/learning-hub-gis-resources/",
+   "new_build": null
+  },
+  {
+   "url": "https://orionterrametrics.co.ke/blog/category/gis-and-surveying-industry-insights-orion-terrametrics/",
+   "status": 200,
+   "final": "https://orionterrametrics.co.ke/blog/category/gis-and-surveying-industry-insights-orion-terrametrics/",
+   "title": "GIS &amp; Surveying Industry Insights on Emerging Trends - Orion Terrametrics Spatial Inisghts",
+   "path": "/blog/category/gis-and-surveying-industry-insights-orion-terrametrics/",
+   "new_build": null
+  },
+  {
+   "url": "https://orionterrametrics.co.ke/blog/category/technology/",
+   "status": 200,
+   "final": "https://orionterrametrics.co.ke/blog/category/technology/",
+   "title": "Technology Archives - Orion Terrametrics Spatial Inisghts",
+   "path": "/blog/category/technology/",
+   "new_build": null
+  },
+  {
+   "url": "https://orionterrametrics.co.ke/blog/the-shapefile-is-30-years-old-is-it-finally-dead/",
+   "status": 200,
+   "final": "https://orionterrametrics.co.ke/blog/the-shapefile-is-30-years-old-is-it-finally-dead/",
+   "title": "The Shapefile Is 30 Years Old. Is It Finally Dead? - Orion Terrametrics Spatial Inisghts",
+   "path": "/blog/the-shapefile-is-30-years-old-is-it-finally-dead/",
+   "new_build": "blog/the-shapefile-is-30-years-old-is-it-finally-dead/index.html"
+  },
+  {
+   "url": "https://orionterrametrics.co.ke/blog/core-functions-of-desktop-gis-software/",
+   "status": 200,
+   "final": "https://orionterrametrics.co.ke/blog/core-functions-of-desktop-gis-software/",
+   "title": "Core Functions of GIS Software Explained",
+   "path": "/blog/core-functions-of-desktop-gis-software/",
+   "new_build": "blog/core-functions-of-desktop-gis-software/index.html"
+  },
+  {
+   "url": "https://orionterrametrics.co.ke/blog/purpose-of-sectional-property-survey/",
+   "status": 200,
+   "final": "https://orionterrametrics.co.ke/blog/purpose-of-sectional-property-survey/",
+   "title": "Sectional Property Surveys Explained",
+   "path": "/blog/purpose-of-sectional-property-survey/",
+   "new_build": "blog/purpose-of-sectional-property-survey/index.html"
+  },
+  {
+   "url": "https://orionterrametrics.co.ke/blog/custom-gis-development-opportunities/",
+   "status": 200,
+   "final": "https://orionterrametrics.co.ke/blog/custom-gis-development-opportunities/",
+   "title": "Custom GIS Development Opportunities - Orion Terrametrics Spatial Inisghts",
+   "path": "/blog/custom-gis-development-opportunities/",
+   "new_build": "blog/custom-gis-development-opportunities/index.html"
+  },
+  {
+   "url": "https://orionterrametrics.co.ke/blog/the-3-main-types-of-surveying/",
+   "status": 200,
+   "final": "https://orionterrametrics.co.ke/blog/the-3-main-types-of-surveying/",
+   "title": "The 3 Main Types of Surveying - Orion Terrametrics Spatial Inisghts",
+   "path": "/blog/the-3-main-types-of-surveying/",
+   "new_build": "blog/the-3-main-types-of-surveying/index.html"
+  },
+  {
+   "url": "https://orionterrametrics.co.ke/blog/what-is-the-future-of-gis/",
+   "status": 200,
+   "final": "https://orionterrametrics.co.ke/blog/what-is-the-future-of-gis/",
+   "title": "What is the Future of GIS",
+   "path": "/blog/what-is-the-future-of-gis/",
+   "new_build": "blog/what-is-the-future-of-gis/index.html"
+  },
+  {
+   "url": "https://orionterrametrics.co.ke/blog/essential-gis-skills-every-professional-must-have/",
+   "status": 200,
+   "final": "https://orionterrametrics.co.ke/blog/essential-gis-skills-every-professional-must-have/",
+   "title": "The Essential GIS Skills Every Professional Must Have",
+   "path": "/blog/essential-gis-skills-every-professional-must-have/",
+   "new_build": "blog/essential-gis-skills-every-professional-must-have/index.html"
+  },
+  {
+   "url": "https://orionterrametrics.co.ke/blog/drone-lidar-surveying-for-infrastructure-projects-in-kenya/",
+   "status": 200,
+   "final": "https://orionterrametrics.co.ke/blog/drone-lidar-surveying-for-infrastructure-projects-in-kenya/",
+   "title": "Drone LiDAR Surveying for Infrastructure Project",
+   "path": "/blog/drone-lidar-surveying-for-infrastructure-projects-in-kenya/",
+   "new_build": "blog/drone-lidar-surveying-for-infrastructure-projects-in-kenya/index.html"
+  },
+  {
+   "url": "https://orionterrametrics.co.ke/blog/cloud-based-gis-solutions/",
+   "status": 200,
+   "final": "https://orionterrametrics.co.ke/blog/cloud-based-gis-solutions/",
+   "title": "Cloud-Based GIS Solutions",
+   "path": "/blog/cloud-based-gis-solutions/",
+   "new_build": "blog/cloud-based-gis-solutions/index.html"
+  },
+  {
+   "url": "https://orionterrametrics.co.ke/blog/latest/",
+   "status": 200,
+   "final": "https://orionterrametrics.co.ke/blog/latest/",
+   "title": "Latest - Orion Terrametrics Spatial Inisghts",
+   "path": "/blog/latest/",
+   "new_build": null
+  },
+  {
+   "url": "https://orionterrametrics.co.ke/blog/the-components-of-geographic-information-systems-gis/",
+   "status": 200,
+   "final": "https://orionterrametrics.co.ke/blog/the-components-of-geographic-information-systems-gis/",
+   "title": "The 5 main Components of Geographic Information Systems (GIS)",
+   "path": "/blog/the-components-of-geographic-information-systems-gis/",
+   "new_build": "blog/the-components-of-geographic-information-systems-gis/index.html"
+  },
+  {
+   "url": "https://orionterrametrics.co.ke/blog/is-a-gis-career-good-today-unpacking-the-2025-job-market-future-outlook/",
+   "status": 200,
+   "final": "https://orionterrametrics.co.ke/blog/is-a-gis-career-good-today-unpacking-the-2025-job-market-future-outlook/",
+   "title": "Is a GIS Career Good Today for Future Prospects - Orion Terrametrics Spatial Inisghts",
+   "path": "/blog/is-a-gis-career-good-today-unpacking-the-2025-job-market-future-outlook/",
+   "new_build": "blog/is-a-gis-career-good-today-unpacking-the-2025-job-market-future-outlook/index.html"
+  },
+  {
+   "url": "https://orionterrametrics.co.ke/blog/which-software-is-used-for-gis/",
+   "status": 200,
+   "final": "https://orionterrametrics.co.ke/blog/which-software-is-used-for-gis/",
+   "title": "Which software is used for GIS",
+   "path": "/blog/which-software-is-used-for-gis/",
+   "new_build": "blog/which-software-is-used-for-gis/index.html"
+  },
+  {
+   "url": "https://orionterrametrics.co.ke/blog/what-is-a-gis/",
+   "status": 200,
+   "final": "https://orionterrametrics.co.ke/blog/what-is-a-gis/",
+   "title": "What is GISWhat is a GIS Used For? Complete Guide for Beginners - Orion Terrametrics Spatial Inisghts",
+   "path": "/blog/what-is-a-gis/",
+   "new_build": "blog/what-is-a-gis/index.html"
+  },
+  {
+   "url": "https://orionterrametrics.co.ke/blog",
+   "status": 200,
+   "final": "https://orionterrametrics.co.ke/blog/",
+   "title": "Orion Terrametrics Spatial Inisghts - GIS &amp; Surveying Insights",
+   "path": "/blog",
+   "new_build": "blog/index.html"
+  },
+  {
+   "url": "https://orionterrametrics.co.ke/enroll.html",
+   "status": 200,
+   "final": "https://orionterrametrics.co.ke/enroll.html",
+   "title": "Enroll \u2014 Gentle Introduction to GIS in QGIS | Orion Terrametrics Africa",
+   "path": "/enroll.html",
+   "new_build": "enroll.html"
+  },
+  {
+   "url": "https://orionterrametrics.co.ke",
+   "status": 200,
+   "final": "https://orionterrametrics.co.ke",
+   "title": "Orion Terrametrics Africa Limited",
+   "path": "",
+   "new_build": "index.html"
+  },
+  {
+   "url": "https://orionterrametrics.co.ke/cdn-cgi/l/email-protection",
+   "status": 404,
+   "final": "https://orionterrametrics.co.ke/cdn-cgi/l/email-protection",
+   "title": "",
+   "path": "/cdn-cgi/l/email-protection",
+   "new_build": null
+  },
+  {
+   "url": "https://orionterrametrics.co.ke/blog/how-geographic-information-systems-gis-powers-your-world/",
+   "status": 200,
+   "final": "https://orionterrametrics.co.ke/blog/how-geographic-information-systems-gis-powers-your-world/",
+   "title": "How Geographic Information Systems (GIS) Powers Your World - Orion Terrametrics Spatial Inisghts",
+   "path": "/blog/how-geographic-information-systems-gis-powers-your-world/",
+   "new_build": "blog/how-geographic-information-systems-gis-powers-your-world/index.html"
+  },
+  {
+   "url": "https://orionterrametrics.co.ke/blog/events/month/",
+   "status": 200,
+   "final": "https://orionterrametrics.co.ke/blog/events/month/",
+   "title": "Events for November 2026 &#8211; Orion Terrametrics Spatial Inisghts",
+   "path": "/blog/events/month/",
+   "new_build": null
+  },
+  {
+   "url": "https://orionterrametrics.co.ke/blog/events/today/",
+   "status": 200,
+   "final": "https://orionterrametrics.co.ke/blog/events/today/",
+   "title": "Events for November 29, 2026 &#8211; Orion Terrametrics Spatial Inisghts",
+   "path": "/blog/events/today/",
+   "new_build": null
+  },
+  {
+   "url": "https://orionterrametrics.co.ke/blog/events/list/",
+   "status": 404,
+   "final": "https://orionterrametrics.co.ke/blog/events/list/",
+   "title": "",
+   "path": "/blog/events/list/",
+   "new_build": null
+  },
+  {
+   "url": "https://orionterrametrics.co.ke/blog/event/editing-tin-surfaces-with-boundaries-breakline/",
+   "status": 200,
+   "final": "https://orionterrametrics.co.ke/blog/event/editing-tin-surfaces-with-boundaries-breakline/",
+   "title": "Editing Tin Surfaces With Boundaries &amp; Breakline - Orion Terrametrics Spatial Inisghts",
+   "path": "/blog/event/editing-tin-surfaces-with-boundaries-breakline/",
+   "new_build": null
+  },
+  {
+   "url": "https://orionterrametrics.co.ke/blog/event/autocad-training/",
+   "status": 200,
+   "final": "https://orionterrametrics.co.ke/blog/event/autocad-training/",
+   "title": "AUTOCAD TRAINING - Orion Terrametrics Spatial Inisghts",
+   "path": "/blog/event/autocad-training/",
+   "new_build": null
+  },
+  {
+   "url": "https://orionterrametrics.co.ke/blog/event/automating-gis-workflows-in-qgis/",
+   "status": 200,
+   "final": "https://orionterrametrics.co.ke/blog/event/automating-gis-workflows-in-qgis/",
+   "title": "Automating GIS Workflows in QGIS - Orion Terrametrics Spatial Inisghts",
+   "path": "/blog/event/automating-gis-workflows-in-qgis/",
+   "new_build": null
+  },
+  {
+   "url": "https://orionterrametrics.co.ke/blog/category/gis-and-mapping/page/2/",
+   "status": 200,
+   "final": "https://orionterrametrics.co.ke/blog/category/gis-and-mapping/page/2/",
+   "title": "GIS &amp; Mapping Archives - Page 2 of 2 - Orion Terrametrics Spatial Inisghts",
+   "path": "/blog/category/gis-and-mapping/page/2/",
+   "new_build": null
+  },
+  {
+   "url": "https://orionterrametrics.co.ke/blog/author/godwin/",
+   "status": 200,
+   "final": "https://orionterrametrics.co.ke/blog/author/godwin/",
+   "title": "Godwin Murithi",
+   "path": "/blog/author/godwin/",
+   "new_build": null
+  },
+  {
+   "url": "https://orionterrametrics.co.ke/blog/author/orion/",
+   "status": 200,
+   "final": "https://orionterrametrics.co.ke/blog/author/orion/",
+   "title": "orion, Author at Orion Terrametrics Spatial Inisghts",
+   "path": "/blog/author/orion/",
+   "new_build": null
+  },
+  {
+   "url": "https://orionterrametrics.co.ke/blog/the-geospatial-blueprint-for-east-african-development/",
+   "status": 200,
+   "final": "https://orionterrametrics.co.ke/blog/the-geospatial-blueprint-for-east-african-development/",
+   "title": "Geospatial Blueprint for East African Development",
+   "path": "/blog/the-geospatial-blueprint-for-east-african-development/",
+   "new_build": "blog/the-geospatial-blueprint-for-east-african-development/index.html"
+  },
+  {
+   "url": "https://orionterrametrics.co.ke/blog/tag/arcgis/",
+   "status": 200,
+   "final": "https://orionterrametrics.co.ke/blog/tag/arcgis/",
+   "title": "arcgis Archives - Orion Terrametrics Spatial Inisghts",
+   "path": "/blog/tag/arcgis/",
+   "new_build": null
+  },
+  {
+   "url": "https://orionterrametrics.co.ke/blog/tag/data/",
+   "status": 200,
+   "final": "https://orionterrametrics.co.ke/blog/tag/data/",
+   "title": "data Archives - Orion Terrametrics Spatial Inisghts",
+   "path": "/blog/tag/data/",
+   "new_build": null
+  },
+  {
+   "url": "https://orionterrametrics.co.ke/blog/tag/future/",
+   "status": 200,
+   "final": "https://orionterrametrics.co.ke/blog/tag/future/",
+   "title": "future Archives - Orion Terrametrics Spatial Inisghts",
+   "path": "/blog/tag/future/",
+   "new_build": null
+  },
+  {
+   "url": "https://orionterrametrics.co.ke/blog/tag/gis/",
+   "status": 200,
+   "final": "https://orionterrametrics.co.ke/blog/tag/gis/",
+   "title": "gis Archives - Orion Terrametrics Spatial Inisghts",
+   "path": "/blog/tag/gis/",
+   "new_build": null
+  },
+  {
+   "url": "https://orionterrametrics.co.ke/blog/tag/mapping/",
+   "status": 200,
+   "final": "https://orionterrametrics.co.ke/blog/tag/mapping/",
+   "title": "mapping Archives - Orion Terrametrics Spatial Inisghts",
+   "path": "/blog/tag/mapping/",
+   "new_build": null
+  },
+  {
+   "url": "https://orionterrametrics.co.ke/blog/tag/qgis/",
+   "status": 200,
+   "final": "https://orionterrametrics.co.ke/blog/tag/qgis/",
+   "title": "qgis Archives - Orion Terrametrics Spatial Inisghts",
+   "path": "/blog/tag/qgis/",
+   "new_build": null
+  },
+  {
+   "url": "https://orionterrametrics.co.ke/blog/tag/skills/",
+   "status": 200,
+   "final": "https://orionterrametrics.co.ke/blog/tag/skills/",
+   "title": "skills Archives - Orion Terrametrics Spatial Inisghts",
+   "path": "/blog/tag/skills/",
+   "new_build": null
+  },
+  {
+   "url": "https://orionterrametrics.co.ke/blog/tag/software/",
+   "status": 200,
+   "final": "https://orionterrametrics.co.ke/blog/tag/software/",
+   "title": "software Archives - Orion Terrametrics Spatial Inisghts",
+   "path": "/blog/tag/software/",
+   "new_build": null
+  },
+  {
+   "url": "https://orionterrametrics.co.ke/blog/tag/woman/",
+   "status": 200,
+   "final": "https://orionterrametrics.co.ke/blog/tag/woman/",
+   "title": "woman Archives - Orion Terrametrics Spatial Inisghts",
+   "path": "/blog/tag/woman/",
+   "new_build": null
+  },
+  {
+   "url": "https://orionterrametrics.co.ke/blog/tag/young/",
+   "status": 200,
+   "final": "https://orionterrametrics.co.ke/blog/tag/young/",
+   "title": "young Archives - Orion Terrametrics Spatial Inisghts",
+   "path": "/blog/tag/young/",
+   "new_build": null
+  },
+  {
+   "url": "https://orionterrametrics.co.ke/blog/category/gis-and-surveying-industry-insights-orion-terrametrics/page/2/",
+   "status": 200,
+   "final": "https://orionterrametrics.co.ke/blog/category/gis-and-surveying-industry-insights-orion-terrametrics/page/2/",
+   "title": "GIS &amp; Surveying Industry Insights on Emerging Trends - Page 2 of 2 - Orion Terrametrics Spatial Inisghts",
+   "path": "/blog/category/gis-and-surveying-industry-insights-orion-terrametrics/page/2/",
+   "new_build": null
+  },
+  {
+   "url": "https://orionterrametrics.co.ke/blog/young-blonde-woman-looking-around-on-terrace/",
+   "status": 200,
+   "final": "https://orionterrametrics.co.ke/blog/young-blonde-woman-looking-around-on-terrace/",
+   "title": "Young Blonde Woman Looking Around on Terrace - Orion Terrametrics Spatial Inisghts",
+   "path": "/blog/young-blonde-woman-looking-around-on-terrace/",
+   "new_build": null
+  },
+  {
+   "url": "https://orionterrametrics.co.ke/blog/why-a-gis-career-is-key-to-east-africas-sustainable-future-2/",
+   "status": 200,
+   "final": "https://orionterrametrics.co.ke/blog/why-a-gis-career-is-key-to-east-africas-sustainable-future-2/",
+   "title": "Why GIS Career is Key",
+   "path": "/blog/why-a-gis-career-is-key-to-east-africas-sustainable-future-2/",
+   "new_build": "blog/why-a-gis-career-is-key-to-east-africas-sustainable-future-2/index.html"
+  },
+  {
+   "url": "http://orionterrametrics.co.ke/blog/",
+   "status": 200,
+   "final": "http://orionterrametrics.co.ke/blog/",
+   "title": "Orion Terrametrics Spatial Inisghts - GIS &amp; Surveying Insights",
+   "path": "/blog/",
+   "new_build": "blog/index.html"
+  },
+  {
+   "url": "https://orionterrametrics.co.ke/blog/latest/page/2/",
+   "status": 200,
+   "final": "https://orionterrametrics.co.ke/blog/latest/page/2/",
+   "title": "Latest - Orion Terrametrics Spatial Inisghts",
+   "path": "/blog/latest/page/2/",
+   "new_build": null
+  },
+  {
+   "url": "https://orionterrametrics.co.ke/blog/what-is-a-gis-used-for-complete-guide-for-beginners/",
+   "status": 200,
+   "final": "https://orionterrametrics.co.ke/blog/what-is-a-gis/",
+   "title": "What is GISWhat is a GIS Used For? Complete Guide for Beginners - Orion Terrametrics Spatial Inisghts",
+   "path": "/blog/what-is-a-gis-used-for-complete-guide-for-beginners/",
+   "new_build": null
+  },
+  {
+   "url": "https://orionterrametrics.co.ke/blog/the-5-components-of-gis/",
+   "status": 200,
+   "final": "https://orionterrametrics.co.ke/blog/the-components-of-geographic-information-systems-gis/",
+   "title": "The 5 main Components of Geographic Information Systems (GIS)",
+   "path": "/blog/the-5-components-of-gis/",
+   "new_build": null
+  },
+  {
+   "url": "https://orionterrametrics.co.ke/blog/how-gis-powers-your-world/",
+   "status": 200,
+   "final": "https://orionterrametrics.co.ke/blog/how-geographic-information-systems-gis-powers-your-world/",
+   "title": "How Geographic Information Systems (GIS) Powers Your World - Orion Terrametrics Spatial Inisghts",
+   "path": "/blog/how-gis-powers-your-world/",
+   "new_build": null
+  },
+  {
+   "url": "https://orionterrametrics.co.ke/orion-gis-course.html",
+   "status": 404,
+   "final": "https://orionterrametrics.co.ke/orion-gis-course.html",
+   "title": "",
+   "path": "/orion-gis-course.html",
+   "new_build": null
+  },
+  {
+   "url": "https://orionterrametrics.co.ke/blog/events/month/2026-10/",
+   "status": 404,
+   "final": "https://orionterrametrics.co.ke/blog/events/month/2026-10/",
+   "title": "",
+   "path": "/blog/events/month/2026-10/",
+   "new_build": null
+  },
+  {
+   "url": "https://orionterrametrics.co.ke/blog/events/month/2026-12/",
+   "status": 404,
+   "final": "https://orionterrametrics.co.ke/blog/events/month/2026-12/",
+   "title": "",
+   "path": "/blog/events/month/2026-12/",
+   "new_build": null
+  },
+  {
+   "url": "https://orionterrametrics.co.ke/blog/events/2026-11-29/",
+   "status": 404,
+   "final": "https://orionterrametrics.co.ke/blog/events/2026-11-29/",
+   "title": "",
+   "path": "/blog/events/2026-11-29/",
+   "new_build": null
+  },
+  {
+   "url": "https://orionterrametrics.co.ke/blog/events/2026-11-28/",
+   "status": 404,
+   "final": "https://orionterrametrics.co.ke/blog/events/2026-11-28/",
+   "title": "",
+   "path": "/blog/events/2026-11-28/",
+   "new_build": null
+  },
+  {
+   "url": "https://orionterrametrics.co.ke/blog/category/sustainable-development/",
+   "status": 200,
+   "final": "https://orionterrametrics.co.ke/blog/category/sustainable-development/",
+   "title": "Sustainable Development Archives - Orion Terrametrics Spatial Inisghts",
+   "path": "/blog/category/sustainable-development/",
+   "new_build": null
+  },
+  {
+   "url": "https://orionterrametrics.co.ke/blog/category/business/",
+   "status": 200,
+   "final": "https://orionterrametrics.co.ke/blog/category/business/",
+   "title": "Business Archives - Orion Terrametrics Spatial Inisghts",
+   "path": "/blog/category/business/",
+   "new_build": null
+  },
+  {
+   "url": "https://orionterrametrics.co.ke/service-details.html",
+   "status": 404,
+   "final": "https://orionterrametrics.co.ke/service-details.html",
+   "title": "",
+   "path": "/service-details.html",
+   "new_build": "redirect:solutions.html"
+  },
+  {
+   "url": "https://orionterrametrics.co.ke/Civil-Engineering.html",
+   "status": 404,
+   "final": "https://orionterrametrics.co.ke/Civil-Engineering.html",
+   "title": "",
+   "path": "/Civil-Engineering.html",
+   "new_build": "Civil-Engineering.html"
+  }
+ ],
+ "repo_legacy_files": [
+  "CloudGIS.html",
+  "GIS.html",
+  "Godwin-Murithi.html",
+  "OrionSpatialDataHub.html",
+  "Remote-Sensing.html",
+  "Utilities.html",
+  "courses.html",
+  "enroll.html",
+  "index.html",
+  "index01.html",
+  "introduction-to-GIS-using-QGIS.html",
+  "portfolio-details_v1.html",
+  "portfolio.html",
+  "service-details.html",
+  "starter-page.html",
+  "surveying.html"
+ ],
+ "new_build_pages": [
+  "404.html",
+  "Civil-Engineering.html",
+  "CloudGIS.html",
+  "GIS.html",
+  "Godwin-Murithi.html",
+  "OrionSpatialDataHub.html",
+  "Remote-Sensing.html",
+  "SpatialDataHub.html",
+  "Utilities.html",
+  "about.html",
+  "accessibility.html",
+  "agriculture.html",
+  "banking.html",
+  "blog/cloud-based-gis-solutions/index.html",
+  "blog/core-functions-of-desktop-gis-software/index.html",
+  "blog/custom-gis-development-opportunities/index.html",
+  "blog/drone-lidar-surveying-for-infrastructure-projects-in-kenya/index.html",
+  "blog/essential-gis-skills-every-professional-must-have/index.html",
+  "blog/how-geographic-information-systems-gis-powers-your-world/index.html",
+  "blog/index.html",
+  "blog/is-a-gis-career-good-today-unpacking-the-2025-job-market-future-outlook/index.html",
+  "blog/purpose-of-sectional-property-survey/index.html",
+  "blog/the-3-main-types-of-surveying/index.html",
+  "blog/the-components-of-geographic-information-systems-gis/index.html",
+  "blog/the-geospatial-blueprint-for-east-african-development/index.html",
+  "blog/the-shapefile-is-30-years-old-is-it-finally-dead/index.html",
+  "blog/what-is-a-gis/index.html",
+  "blog/what-is-the-future-of-gis/index.html",
+  "blog/which-software-is-used-for-gis/index.html",
+  "blog/why-a-gis-career-is-key-to-east-africas-sustainable-future-2/index.html",
+  "careers.html",
+  "clients.html",
+  "consulting.html",
+  "contact.html",
+  "cookies.html",
+  "courses.html",
+  "data-infrastructure.html",
+  "development.html",
+  "directory.html",
+  "education.html",
+  "energy-utilities.html",
+  "enroll.html",
+  "environment.html",
+  "ethics.html",
+  "government.html",
+  "health.html",
+  "index.html",
+  "index01.html",
+  "industries.html",
+  "insights.html",
+  "insurance.html",
+  "internships.html",
+  "introduction-to-GIS-using-QGIS.html",
+  "leadership.html",
+  "logistics.html",
+  "mining.html",
+  "newsroom.html",
+  "partners.html",
+  "portfolio-details_v1.html",
+  "portfolio.html",
+  "privacy.html",
+  "projects/campus-tree-inventory.html",
+  "projects/cement-stockpile-volumes.html",
+  "projects/county-health-intelligence-platform.html",
+  "projects/county-sdi.html",
+  "projects/crop-health-monitoring.html",
+  "projects/cross-border-disease-surveillance.html",
+  "projects/drone-land-administration.html",
+  "projects/education-department-school-reporting.html",
+  "projects/health-network-facility-reporting.html",
+  "projects/industrial-park-lidar.html",
+  "projects/metropolitan-resettlement-planning.html",
+  "projects/metropolitan-urban-expansion.html",
+  "projects/national-land-parcel-registry.html",
+  "projects/national-smart-geoportal.html",
+  "projects/ngo-health-transformation.html",
+  "projects/pipeline-route-lidar-terrain.html",
+  "projects/power-line-lidar-thermal.html",
+  "projects/residential-engineering-surveys.html",
+  "projects/road-sewer-drainage-7km.html",
+  "projects/rural-water-hydrogeology.html",
+  "projects/urban-road-corridor-assets.html",
+  "projects/water-agency-asset-registry.html",
+  "projects/water-utility-digitization.html",
+  "proposal.html",
+  "real-estate.html",
+  "research.html",
+  "responsibility.html",
+  "retail.html",
+  "security.html",
+  "service-details.html",
+  "solutions.html",
+  "starter-page.html",
+  "surveying.html",
+  "technology.html",
+  "telecoms.html",
+  "terms.html",
+  "trust.html"
+ ],
+ "redirects": {
+  "index01.html": "index.html",
+  "service-details.html": "solutions.html",
+  "starter-page.html": "index.html",
+  "portfolio-details_v1.html": "portfolio.html",
+  "CloudGIS.html": "technology.html",
+  "OrionSpatialDataHub.html": "technology.html#data-hub",
+  "SpatialDataHub.html": "technology.html#data-hub"
+ },
+ "legacy_without_destination": [
+  "/blog/author/godwin/",
+  "/blog/author/orion/",
+  "/blog/category/business/",
+  "/blog/category/gis-and-mapping/",
+  "/blog/category/gis-and-mapping/page/2/",
+  "/blog/category/gis-and-surveying-industry-insights-orion-terrametrics/",
+  "/blog/category/gis-and-surveying-industry-insights-orion-terrametrics/page/2/",
+  "/blog/category/land-surveying/",
+  "/blog/category/learning-hub-gis-resources/",
+  "/blog/category/remote-sensing/",
+  "/blog/category/sustainable-development/",
+  "/blog/category/technology/",
+  "/blog/event/autocad-training/",
+  "/blog/event/automating-gis-workflows-in-qgis/",
+  "/blog/event/editing-tin-surfaces-with-boundaries-breakline/",
+  "/blog/events/",
+  "/blog/events/month/",
+  "/blog/events/today/",
+  "/blog/how-gis-powers-your-world/",
+  "/blog/latest/",
+  "/blog/latest/page/2/",
+  "/blog/page/2/",
+  "/blog/tag/arcgis/",
+  "/blog/tag/data/",
+  "/blog/tag/future/",
+  "/blog/tag/gis/",
+  "/blog/tag/mapping/",
+  "/blog/tag/qgis/",
+  "/blog/tag/skills/",
+  "/blog/tag/software/",
+  "/blog/tag/woman/",
+  "/blog/tag/young/",
+  "/blog/the-5-components-of-gis/",
+  "/blog/what-is-a-gis-used-for-complete-guide-for-beginners/",
+  "/blog/young-blonde-woman-looking-around-on-terrace/"
+ ]
+}

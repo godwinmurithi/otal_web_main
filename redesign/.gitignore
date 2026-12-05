@@ -1,1 +1,10 @@
-dist/
+dist
+__pycache__/
+*.pyc
+.release/
+node_modules/
+releases/
+.next-dist
+reports/qa/shots/
+*-full.png
+reports/visual/
